@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Estudo · operacionalização</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="nav">
+      <button id="nav-dash" class="tab active">Painel</button>
+      <button id="nav-fila" class="tab">Fila</button>
+    </div>
+    <h1 class="brand">📚 Estudo</h1>
+    <div class="actions">
+      <button id="theme-toggle" class="icon" aria-label="Alternar tema">🌙</button>
+      <button id="nav-config" class="icon" aria-label="Configurações">⚙️</button>
+    </div>
+  </header>
+
+  <main id="app" class="container"><!-- as views renderizam aqui --></main>
+
+  <footer class="footer">camada fina sobre contrato JSON · sem login · dados locais · sem relógio</footer>
+
+  <!-- dados embutidos: fallback para abrir via file:// (gerado por data/build_seed.py) -->
+  <script src="data/seed.js"></script>
+  <!-- lógica (ordem de dependência) -->
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/leitner.js"></script>
+  <script src="js/queue.js"></script>
+  <script src="js/grade.js"></script>
+  <script src="js/llm.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
