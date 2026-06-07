@@ -1,0 +1,1172 @@
+[
+  {
+    "atomId": "port-1",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-5",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-6",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-7",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-9",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "port-10",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ing-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ing-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ing-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "rac-1",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "rac-2",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "rac-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-4",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-6",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ctrl-ext-9",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-4",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "adm-pub-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-5",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-7",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-9",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-10",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-11",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-12",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-13",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-const-14",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-3",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-9",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-10",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-11",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "dir-adm-12",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "audit-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "afo-1",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "afo-2",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "afo-3",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "afo-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "afo-5",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "afo-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-1",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-2",
+    "nivel": 2,
+    "pct": 40,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-3",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-4",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-5",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "infra-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-2",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-dados-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-3",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "eng-soft-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-6",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-9",
+    "nivel": 1,
+    "pct": 20,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-10",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "seg-11",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-4",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-7",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-8",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-9",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "nuvem-10",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ia-1",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ia-2",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ia-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ia-4",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ia-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "ia-6",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "contrat-1",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "contrat-2",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "contrat-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "contrat-4",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "contrat-5",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "contrat-6",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "gestao-ti-1",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "gestao-ti-2",
+    "nivel": 3,
+    "pct": 60,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  },
+  {
+    "atomId": "gestao-ti-3",
+    "nivel": 4,
+    "pct": 80,
+    "box": 1,
+    "status": "fila",
+    "last_seen": null,
+    "history": []
+  }
+]
