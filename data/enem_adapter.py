@@ -59,6 +59,7 @@ USO
 import re
 import sys
 import json
+import time
 import argparse
 import urllib.request
 import urllib.parse
@@ -82,10 +83,12 @@ _UA = {"User-Agent": "Mozilla/5.0 (compatible; enem-adapter/1.0)"}
 
 
 def fetch_questions(ano: int, limit: int = 50, offset: int = 0,
-                    language: str | None = None) -> dict:
+                    language: str | None = None,
+                    max_retries: int = 4) -> dict:
     """
     GET /exams/{ano}/questions?limit=N&offset=N[&language=ingles]
     Retorna o dict completo da API (metadata + questions).
+    Retry automático em HTTP 429 com backoff exponencial (5 s, 10 s, 20 s…).
     """
     params: dict = {"limit": limit, "offset": offset}
     if language:
@@ -93,16 +96,24 @@ def fetch_questions(ano: int, limit: int = 50, offset: int = 0,
 
     qs  = urllib.parse.urlencode(params)
     url = f"{ENEM_BASE}/exams/{ano}/questions?{qs}"
-
     req = urllib.request.Request(url, headers=_UA)
-    try:
-        with urllib.request.urlopen(req, timeout=15) as r:
-            return json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        if e.code == 404:
-            print(f"  [enem.dev] Ano {ano} não encontrado (404).", file=sys.stderr)
-            return {"metadata": {}, "questions": []}
-        raise
+
+    wait = 5  # segundos de espera inicial para 429
+    for attempt in range(max_retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                print(f"  [enem.dev] Ano {ano} não encontrado (404).", file=sys.stderr)
+                return {"metadata": {}, "questions": []}
+            if e.code == 429 and attempt < max_retries:
+                print(f"  [enem.dev] 429 Too Many Requests — aguardando {wait}s "
+                      f"(tentativa {attempt+1}/{max_retries})...", file=sys.stderr)
+                time.sleep(wait)
+                wait *= 2  # backoff exponencial
+                continue
+            raise
 
 
 def fetch_all_questions(ano: int, disciplina: str | None = None,
@@ -263,21 +274,27 @@ def main():
                     help="Acrescenta ao items.json existente em vez de criar novo")
     ap.add_argument("--dry-run", action="store_true",
                     help="Mostra estatísticas sem salvar")
+    ap.add_argument("--sleep", type=float, default=4.0, metavar="SEG",
+                    help="Pausa (s) entre cada par (ano × disciplina) para evitar 429 "
+                         "(default: 4.0)")
     args = ap.parse_args()
 
     sys.stdout.reconfigure(encoding="utf-8")
 
     all_items: list[dict] = []
-    for ano in args.ano:
-        for disc in args.disciplina:
-            lang = args.language if disc == "linguagens" else None
-            print(f"  Buscando ENEM {ano} / {disc}{' ('+lang+')' if lang else ''} ...",
-                  file=sys.stderr)
-            qs = fetch_all_questions(ano, disciplina=disc, language=lang,
-                                     max_questions=args.limit)
-            print(f"    {len(qs)} questões encontradas.", file=sys.stderr)
-            for q in qs:
-                all_items.extend(question_to_items(q, max_alt=args.max_alt))
+    combos = [(a, d) for a in args.ano for d in args.disciplina]
+    for i, (ano, disc) in enumerate(combos):
+        if i > 0 and args.sleep > 0:
+            print(f"  [sleep] {args.sleep}s entre batches...", file=sys.stderr)
+            time.sleep(args.sleep)
+        lang = args.language if disc == "linguagens" else None
+        print(f"  Buscando ENEM {ano} / {disc}{' ('+lang+')' if lang else ''} ...",
+              file=sys.stderr)
+        qs = fetch_all_questions(ano, disciplina=disc, language=lang,
+                                 max_questions=args.limit)
+        print(f"    {len(qs)} questões encontradas.", file=sys.stderr)
+        for q in qs:
+            all_items.extend(question_to_items(q, max_alt=args.max_alt))
 
     print(f"\n  Total itens C/E gerados: {len(all_items)}", file=sys.stderr)
 
@@ -308,12 +325,15 @@ def main():
         out_data = all_items
 
     out_json = json.dumps(out_data, ensure_ascii=False, indent=2)
-    if args.out == "-":
+    # se --append-to foi usado e --out não foi explicitamente sobrescrito,
+    # salva de volta no mesmo arquivo (comportamento esperado)
+    out_path = args.append_to if (args.append_to and args.out == "-") else args.out
+    if out_path == "-":
         print(out_json)
     else:
-        with open(args.out, "w", encoding="utf-8") as f:
+        with open(out_path, "w", encoding="utf-8") as f:
             f.write(out_json)
-        print(f"  Salvo em {args.out}", file=sys.stderr)
+        print(f"  Salvo em {out_path}", file=sys.stderr)
 
 
 if __name__ == "__main__":
