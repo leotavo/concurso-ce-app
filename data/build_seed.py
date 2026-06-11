@@ -69,6 +69,13 @@ def main():
     # Relatório de sanidade (verificação da materialização)
     ids = [a["id"] for a in atoms]
     assert len(ids) == len(set(ids)), "IDs de átomos duplicados!"
+    # Unicidade global de id de ITEM — o validador do app (data.js) só checa shape
+    # por-item, então duplicatas de id passam despercebidas (ex.: ENEM Q150 2022/2023,
+    # mesma questão emitida 2x numa execução do enem_adapter). Trava o gate aqui.
+    item_ids = [i["id"] for i in items]
+    from collections import Counter
+    item_dups = {k: n for k, n in Counter(item_ids).items() if n > 1}
+    assert not item_dups, f"IDs de itens duplicados: {item_dups}"
     blocos_atoms = sorted({a["bloco"] for a in atoms})
     blocos_items = {i["bloco"] for i in items}
     orfaos = blocos_items - set(blocos_atoms)

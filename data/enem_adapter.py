@@ -296,6 +296,23 @@ def main():
         for q in qs:
             all_items.extend(question_to_items(q, max_alt=args.max_alt))
 
+    # Dedup INTERNO por id (causa-raiz dos 4 ids ENEM Q150 duplicados): a mesma
+    # questão pode chegar 2x à conversão numa única execução (combos de disciplina
+    # sobrepostos, ou a API retornando a questão repetida). O dedup do --append-to
+    # só compara contra ids JÁ no arquivo, não contra os itens deste mesmo lote —
+    # então duplicatas internas passavam. Colapsa aqui, preservando a 1ª ocorrência.
+    seen_ids: set[str] = set()
+    deduped: list[dict] = []
+    for it in all_items:
+        if it["id"] in seen_ids:
+            continue
+        seen_ids.add(it["id"])
+        deduped.append(it)
+    if len(deduped) != len(all_items):
+        print(f"  [dedup] {len(all_items) - len(deduped)} item(ns) com id repetido "
+              f"no lote — mantida a 1ª ocorrência.", file=sys.stderr)
+    all_items = deduped
+
     print(f"\n  Total itens C/E gerados: {len(all_items)}", file=sys.stderr)
 
     # estatísticas de bloco

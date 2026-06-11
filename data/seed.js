@@ -2902,36 +2902,6 @@ window.__SEED__ = {
       }
     },
     {
-      "id": "enem-2022-150-d",
-      "bloco": "Raciocínio Analítico",
-      "key": "C",
-      "subtopic": "Em jogos de voleibol, um saque é invalidado se a bola atingir o teto do ginásio",
-      "statement": "[Questão 150 — ENEM 2022 / matematica] (O saque desse atleta foi invalidado) A alternativa correta é a letra D: \"Apenas nos ginásios I, II, III e IV.\".",
-      "justification": null,
-      "source": {
-        "banca": "INEP/ENEM",
-        "concurso": "ENEM_2022",
-        "ano": 2022,
-        "cargo": null,
-        "caderno": "matematica"
-      }
-    },
-    {
-      "id": "enem-2022-150-a",
-      "bloco": "Raciocínio Analítico",
-      "key": "E",
-      "subtopic": "Em jogos de voleibol, um saque é invalidado se a bola atingir o teto do ginásio",
-      "statement": "[Questão 150 — ENEM 2022 / matematica] (O saque desse atleta foi invalidado) A alternativa A é a resposta correta para a questão: \"Apenas no ginásio I.\".",
-      "justification": "Errado. A alternativa correta é a letra D: \"Apenas nos ginásios I, II, III e IV.\"",
-      "source": {
-        "banca": "INEP/ENEM",
-        "concurso": "ENEM_2022",
-        "ano": 2022,
-        "cargo": null,
-        "caderno": "matematica"
-      }
-    },
-    {
       "id": "enem-2022-151-c",
       "bloco": "Raciocínio Analítico",
       "key": "C",
@@ -5233,36 +5203,6 @@ window.__SEED__ = {
       "subtopic": null,
       "statement": "[Questão 147 — ENEM 2023 / matematica] (Alguns estudos comprovam que os carboidratos fornecem energia ao corpo, preservam as proteínas estruturais dos músculos durante a prática de atividade física e ainda dão força para o cérebro coordenar os movimentos, o que de fato tem impacto positivo no desenvolvimento do praticante. O ideal é consumir 1 grama de carboidrato para cada minuto de caminhada.\nCIRINO, C. Boa pergunta: consumir carboidratos antes dos exercícios melhora o desempenho do atleta? Revista Saúde! É Vital, n. 330, nov. 2010 (adaptado).\nUm casal realizará diariamente 30 minutos de caminhada, ingerindo, antes dessa atividade, a quantidade ideal de carboidratos recomendada. Para ter o consumo ideal apenas por meio do consumo de pão de fôrma integral, o casal planeja garantir o suprimento de pães para um período de 30 dias ininterruptos. Sabe-se que cada pacote desse pão vem com 18 fatias, e que cada uma delas tem 15 gramas de carboidratos.\nA quantidade mínima de pacotes de pão de fôrma necessários para prover o suprimento a esse casal é) A alternativa A é a resposta correta para a questão: \"1\".",
       "justification": "Errado. A alternativa correta é a letra D: \"7\"",
-      "source": {
-        "banca": "INEP/ENEM",
-        "concurso": "ENEM_2023",
-        "ano": 2023,
-        "cargo": null,
-        "caderno": "matematica"
-      }
-    },
-    {
-      "id": "enem-2023-150-a",
-      "bloco": "Raciocínio Analítico",
-      "key": "C",
-      "subtopic": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma",
-      "statement": "[Questão 150 — ENEM 2023 / matematica] (Nessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por) A alternativa correta é a letra A: \"C = 0,9q\".",
-      "justification": null,
-      "source": {
-        "banca": "INEP/ENEM",
-        "concurso": "ENEM_2023",
-        "ano": 2023,
-        "cargo": null,
-        "caderno": "matematica"
-      }
-    },
-    {
-      "id": "enem-2023-150-b",
-      "bloco": "Raciocínio Analítico",
-      "key": "E",
-      "subtopic": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma",
-      "statement": "[Questão 150 — ENEM 2023 / matematica] (Nessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por) A alternativa B é a resposta correta para a questão: \"C = 0,1q\".",
-      "justification": "Errado. A alternativa correta é a letra A: \"C = 0,9q\"",
       "source": {
         "banca": "INEP/ENEM",
         "concurso": "ENEM_2023",
