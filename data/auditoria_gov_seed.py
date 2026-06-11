@@ -198,7 +198,7 @@ def build():
 def main():
     seed_common.run_cli(
         BLOCO, build(),
-        "Banco curado C/E — bloco Auditoria Governamental.",
+        "Banco curado C/E - bloco Auditoria Governamental.",
     )
 
 

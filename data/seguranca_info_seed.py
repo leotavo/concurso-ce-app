@@ -196,7 +196,7 @@ def build():
 def main():
     seed_common.run_cli(
         BLOCO, build(),
-        "Banco curado C/E — bloco Segurança da Informação.",
+        "Banco curado C/E - bloco Segurança da Informação.",
     )
 
 

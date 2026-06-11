@@ -177,14 +177,13 @@ ITEMS = [
 
 
 def build():
-    """Materializa os itens com o campo `bloco` fixo."""
     return [dict(bloco=BLOCO, **it) for it in ITEMS]
 
 
 def main():
     seed_common.run_cli(
         BLOCO, build(),
-        "Banco curado C/E — bloco Controle Externo.",
+        "Banco curado C/E - bloco Controle Externo.",
     )
 
 
