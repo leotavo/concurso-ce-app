@@ -31,13 +31,14 @@ CONCURSO = "TCU 2025 AUFC TI (CEBRASPE)"
 
 # Classificação por palavra-chave (primeira que casar). Blocos = átomos do app.
 CLASSIF = [
-    (r"\bITIL\b|\bCOBIT\b|gerenciamento de servi|gest[aã]o de servi|scrum\b|kanban", "Gestão de TI"),
+    (r"\bITIL\b|\bCOBIT\b|gerenciamento de servi|gest[aã]o de servi|scrum\b|kanban|"
+     r"metodologias? [áa]geis|m[ée]todos? [áa]geis|\b[áa]geis\b|\b[áa]gil\b", "Gestão de TI"),
     (r"data warehouse|data lake|data mesh|\bETL\b|governan[çc]a de dados|\bSQL\b|"
-     r"banco de dados|MongoDB|NoSQL|\bParquet\b|PolyBase|modelagem dimensional|"
-     r"data ?mart|business intelligence|\bBI\b", "Engenharia de Dados"),
+     r"bancos? de dados|MongoDB|NoSQL|elasticsearch|\bParquet\b|PolyBase|"
+     r"modelagem dimensional|data ?mart|business intelligence|\bBI\b", "Engenharia de Dados"),
     (r"PNL|linguagem natural|multiagente|aprendizado de m[aá]quina|rede neural|"
-     r"intelig[êe]ncia artificial|machine learning|deep learning|\bLLM\b|"
-     r"generativ", "Inteligência Artificial"),
+     r"intelig[êe]ncia artificial|machine learning|deep learning|\bLLM\b|generativ|"
+     r"uso de IA|respons[áa]vel.{0,20}IA|[ée]tica.{0,20}\bIA\b", "Inteligência Artificial"),
     (r"contrata[çc]|licita[çc]|14\.133|IN SGD|\bSLA\b|fiscal do contrato|"
      r"termo de refer[êe]ncia|estudo t[ée]cnico preliminar", "Contratações de TI"),
     (r"\bnuvem\b|\bcloud\b|multicloud|\bS3\b|\bIaaS\b|\bPaaS\b|\bSaaS\b|serverless|"
@@ -49,8 +50,9 @@ CLASSIF = [
      r"infraestrutura|virtualiza[çc]|\bRAID\b|servidor|Linux|Windows Server|"
      r"\bcluster\b|backup|alta disponibilidade|data center", "Infraestrutura de TI"),
     (r"\bREST\b|\bJWT\b|microsservi|microservi|service mesh|\bAPI\b|CI/CD|pipeline|"
-     r"\bJava\b|design pattern|kubernetes|cont[êe]iner|DevOps|versionamento|"
-     r"\bSOLID\b|\bCQRS\b|\bTDD\b|teste de software|arquitetura de software",
+     r"\bJava\b|design pattern|kubernetes|cont[êe]iner|\bdocker\b|devsecops|devops|"
+     r"github actions|grafana|versionamento|\bSOLID\b|\bCQRS\b|\bTDD\b|\bDDD\b|"
+     r"orientado ao dom[íi]nio|teste de software|arquitetura de software",
      "Engenharia de Software"),
 ]
 
@@ -121,15 +123,22 @@ def parse_prova(txt, lo, hi):
     return items
 
 
-def classify(stmt, header=None, by_header=False):
-    table = HEADER_CLASSIF if by_header else CLASSIF
-    text = header if (by_header and header) else stmt
+def _match(text, table):
     if not text:
         return None
     for pat, bloco in table:
         if re.search(pat, text, re.IGNORECASE):
             return bloco
     return None
+
+
+def classify(stmt, header=None, by_header=False):
+    """by_header (básicos): classifica pelo comando de seção.
+    keyword (específicos): tenta o enunciado e, se falhar, cai no header da
+    seção (que costuma nomear o tema: 'Acerca de data warehouse... julgue')."""
+    if by_header:
+        return _match(header, HEADER_CLASSIF)
+    return _match(stmt, CLASSIF) or _match(header, CLASSIF)
 
 
 def build(caderno):

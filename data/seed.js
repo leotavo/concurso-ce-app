@@ -10461,6 +10461,422 @@ window.__SEED__ = {
         "caderno": "001",
         "questao": 90
       }
+    },
+    {
+      "id": "aufc25-102",
+      "bloco": "Infraestrutura de TI",
+      "subtopic": "questão 102 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "As arquiteturas hiperconvergentes utilizam um modelo de controlador centralizado, o que permite a simplificação do gerenciamento e da escalabilidade ao serem integrados todos os componentes de hardware e software, de forma eficiente, em um sistema único.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 102. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 102
+      }
+    },
+    {
+      "id": "aufc25-111",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 111 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "SVC (service value chain), que não é um processo linear nem rígido, define como atividades e componentes de uma organização atuam para converter a demanda e a oportunidade em valor.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 111. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 111
+      }
+    },
+    {
+      "id": "aufc25-113",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 113 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Arquivos do tipo CSV podem ser utilizados para representar informações de tabelas, incluindo os rótulos de suas colunas.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 113. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 113
+      }
+    },
+    {
+      "id": "aufc25-131",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 131 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Na instalação via Docker, o modelo NER (Named Entity Recognition) pode ser carregado no ElasticSearch por meio",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 131. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 131
+      }
+    },
+    {
+      "id": "aufc25-133",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 133 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O seguinte trecho do arquivo de workflow do GitHub Actions faz que o workflow seja acionado em duas situações distintas: quando uma nova etiqueta é criada no repositório e quando ocorre um push especificamente para a branch main.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 133. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 133
+      }
+    },
+    {
+      "id": "aufc25-134",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 134 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O parâmetro http_addr define a interface em que o Grafana realiza a escuta, sendo um valor equivalente a 127.0.0.1, e expõe o serviço apenas na interface local (localhost), enquanto o http_port, cujo padrão é 8080, especifica a porta de escuta.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 134. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 134
+      }
+    },
+    {
+      "id": "aufc25-139",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 139 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A adoção de privacidade por padrão em um serviço digital legitima que as configurações iniciais favoreçam a coleta ampliada de dados, desde que os mecanismos de segurança por padrão estejam habilitados para proteger essas informações.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 139. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 139
+      }
+    },
+    {
+      "id": "aufc25-140",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 140 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Um keylogger fileless depende da instalação prévia de um rootkit no sistema para registrar com sucesso os eventos de teclado, devido à necessidade de persistência em nível de kernel.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 140. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 140
+      }
+    },
+    {
+      "id": "aufc25-145",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 145 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No MITRE ATT&CK, as técnicas associadas à fase de exfiltração são classificadas como táticas do domínio Enterprise que representam objetivos estratégicos e substituem a necessidade de técnicas específicas na matriz.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 145. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 145
+      }
+    },
+    {
+      "id": "aufc25-146",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 146 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em um cenário corporativo no qual o framework NIST CSF é utilizado para organização das funções de segurança, a implementação de inventário e controle de ativos prevista nos CIS controls pode apoiar diretamente a função Identify do framework, já que ambos exigem visibilidade consistente de recursos tecnológicos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 146. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 146
+      }
+    },
+    {
+      "id": "aufc25-147",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 147 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Durante o tratamento de um incidente cibernético, a fase de contenção pode incluir o isolamento temporário de ativos afetados, para limitar o impacto do incidente.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 147. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 147
+      }
+    },
+    {
+      "id": "aufc25-159",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 159 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O AWS IAM (Identity and Access Management) restringe o controle de permissões a configurações gerais aplicadas de maneira uniforme a todos os usuários, sem oferecer mecanismos para detalhamento de acesso por recurso ou por entidade específica.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 159. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 159
+      }
+    },
+    {
+      "id": "aufc25-164",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 164 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Há discriminação algorítmica quando um sistema de IA usa, para uma tomada de decisão, sem justificativa válida, a informação de que alguém pertence a um grupo social (ou características que funcionam como proxies), de modo a gerar desvantagens sistemáticas para esse grupo em contextos em que esse critério não deveria influenciar a decisão.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 164. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 164
+      }
+    },
+    {
+      "id": "aufc25-167",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 167 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Modelos supervisionados de reconhecimento de entidades nomeadas dependem de textos previamente anotados com categorias como pessoa, organização e local para que o algoritmo aprenda a identificar esses tipos de informação em novos textos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 167. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 167
+      }
+    },
+    {
+      "id": "aufc25-168",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 168 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Modelos de PLN como transformers eliminam a necessidade de pré-processamento do texto, pois operam diretamente sobre o texto original.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 168. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 168
+      }
+    },
+    {
+      "id": "aufc25-170",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 170 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O Word2Vec é um modelo de aprendizado profundo que utiliza redes neurais com várias camadas e mecanismos de atenção para aprender representações distribuídas de palavras a partir de grandes corpora textuais.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 170. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 170
+      }
+    },
+    {
+      "id": "aufc25-171",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 171 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A orquestração em MLOps concentra-se principalmente na etapa de treinamento dos modelos, não tendo relação direta com o deploy nem com o monitoramento de serviços em produção.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 171. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 171
+      }
+    },
+    {
+      "id": "aufc25-174",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 174 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O aprendizado por reforço é essencialmente uma forma de aprendizagem não supervisionada, pois seu objetivo principal é descobrir padrões ocultos e agrupamento nos dados, sem uso de rótulos; nesse paradigma, a recompensa funciona como um critério secundário de avaliação.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 174. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 174
+      }
+    },
+    {
+      "id": "aufc25-175",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 175 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A aprendizagem por reforço se diferencia da aprendizagem supervisionada, pois se baseia em feedback avaliativo, em vez de exemplos rotulados ou especificação da ação correta por um supervisor externo, para julgar a qualidade das ações.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 175. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 175
+      }
+    },
+    {
+      "id": "aufc25-176",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 176 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Modelos preditivos dispensam validação em um conjunto separado de dados porque a acurácia calculada durante o treinamento já representa a capacidade real do modelo de prever eventos futuros.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 176. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 176
+      }
+    },
+    {
+      "id": "aufc25-182",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 182 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A responsabilização do licitante que der causa à inexecução parcial do contrato ocorrerá apenas na esfera judicial.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 182. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 182
+      }
+    },
+    {
+      "id": "aufc25-185",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 185 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O reequilíbrio econômico-financeiro poderá ser concedido de forma automática sempre que houver aumento de custos do contratado.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 185. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 185
+      }
+    },
+    {
+      "id": "aufc25-186",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 186 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A administração pública contratante goza de total discricionariedade para definir, em edital, o valor das multas aplicáveis em função do cometimento de infrações administrativas pelo contratado, de acordo com o impacto da penalidade para a instituição.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 186. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 186
+      }
+    },
+    {
+      "id": "aufc25-189",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 189 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No que tange ao tratamento de dados pessoais em contratos de TI, o controlador e o operador devem manter o registro das operações de tratamento de dados pessoais que realizarem, além de adotar medidas de segurança contra acessos não autorizados a tais dados.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 189. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 189
+      }
+    },
+    {
+      "id": "aufc25-197",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 197 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No desenvolvimento orientado ao domínio (DDD, na sigla em inglês), o contexto delimitado (bounded context) busca estabelecer a regra de que toda a lógica de negócio do sistema deve ser implementada em um único modelo coeso e global para garantir a consistência de todos os termos e definições de domínio.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 197. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 197
+      }
+    },
+    {
+      "id": "aufc25-199",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 199 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O desenvolvimento orientado ao comportamento (BDD, na sigla em inglês) estende o conceito do desenvolvimento orientado a testes, focando a colaboração e a comunicação entre desenvolvedores e stakeholders, por meio da definição de especificações executáveis escritas em linguagem ubíqua no formato Gherkin.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 199. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 199
+      }
     }
   ],
   "state": [
