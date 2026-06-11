@@ -6545,6 +6545,141 @@ window.__SEED__ = {
       "statement": "A Emenda Constitucional nº 103/2019 promoveu a reforma da Previdência, estabelecendo, entre outras mudanças, idade mínima para aposentadoria no Regime Geral e nos regimes próprios de previdência social.",
       "justification": "Correto. A EC 103/2019 instituiu, em regra, idade mínima e novas regras de cálculo e transição.",
       "source": "EC 103/2019 — Reforma da Previdência"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i1",
+      "subtopic": "requisitos do ato administrativo",
+      "key": "C",
+      "statement": "São requisitos do ato administrativo a competência, a finalidade, a forma, o motivo e o objeto; os três primeiros são, em regra, vinculados, ao passo que motivo e objeto podem comportar discricionariedade (mérito).",
+      "justification": "Correto. Competência, finalidade e forma tendem a ser vinculados; motivo e objeto compõem o mérito (juízo de conveniência e oportunidade).",
+      "source": "Doutrina — elementos do ato administrativo (CO-FI-FO-MO-OB)"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i2",
+      "subtopic": "teoria dos motivos determinantes",
+      "key": "E",
+      "statement": "Pela teoria dos motivos determinantes, ainda que os motivos declarados sejam falsos ou inexistentes, o ato permanece válido quando a lei não exigia motivação.",
+      "justification": "Falso. Uma vez motivado, o ato vincula-se aos motivos expostos; se forem falsos ou inexistentes, o ato é inválido, ainda que a motivação não fosse obrigatória.",
+      "source": "Teoria dos motivos determinantes"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i3",
+      "subtopic": "poder de polícia",
+      "key": "C",
+      "statement": "O poder de polícia é a atividade pela qual a Administração limita o exercício de direitos individuais em benefício do interesse público, podendo manifestar-se por atos normativos e concretos, preventivos ou repressivos.",
+      "justification": "Correto. O poder de polícia condiciona/limita direitos em prol do interesse público e abrange atuação normativa e concreta.",
+      "source": "Doutrina — poder de polícia"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i4",
+      "subtopic": "poder hierárquico",
+      "key": "E",
+      "statement": "O poder hierárquico autoriza a Administração a aplicar sanções a particulares que descumpram normas administrativas, independentemente de vínculo especial.",
+      "justification": "Falso. O poder hierárquico é interno (ordenar, fiscalizar, rever, delegar/avocar) na estrutura administrativa; sancionar particulares sem vínculo especial é exercício do poder de polícia.",
+      "source": "Doutrina — poderes hierárquico, disciplinar e de polícia"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i5",
+      "subtopic": "responsabilidade civil — risco administrativo",
+      "key": "C",
+      "statement": "A responsabilidade civil do Estado por danos que seus agentes causarem a terceiros é, em regra, objetiva, na modalidade do risco administrativo, admitindo excludentes como culpa exclusiva da vítima e força maior.",
+      "justification": "Correto. O art. 37, §6º, da CF/88 adota a responsabilidade objetiva sob a teoria do risco administrativo (que admite excludentes/atenuantes).",
+      "source": "CF/88, art. 37, §6º — risco administrativo"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i6",
+      "subtopic": "responsabilidade civil — risco integral",
+      "key": "E",
+      "statement": "O Brasil adota, como regra geral, a teoria do risco integral, de modo que o Estado responde por todo dano sem qualquer possibilidade de excludente de responsabilidade.",
+      "justification": "Falso. A regra é o risco administrativo (com excludentes); o risco integral é excepcional (p. ex. dano nuclear e dano ambiental).",
+      "source": "Risco administrativo (regra) x risco integral (exceção)"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i7",
+      "subtopic": "estabilidade (Lei 8.112/90)",
+      "key": "C",
+      "statement": "O servidor nomeado para cargo de provimento efetivo em virtude de concurso público adquire estabilidade após três anos de efetivo exercício, condicionada à aprovação em avaliação especial de desempenho.",
+      "justification": "Correto. Art. 41 da CF/88 c/c Lei 8.112/90: estabilidade em 3 anos, dependente de avaliação especial de desempenho.",
+      "source": "CF/88, art. 41; Lei 8.112/90"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i8",
+      "subtopic": "cargo em comissão",
+      "key": "E",
+      "statement": "A nomeação para cargo em comissão, declarado em lei de livre nomeação e exoneração, depende de prévia aprovação em concurso público.",
+      "justification": "Falso. O cargo em comissão é de livre nomeação e exoneração, destinado a atribuições de direção, chefia e assessoramento, e dispensa concurso público.",
+      "source": "CF/88, art. 37, II e V"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i9",
+      "subtopic": "desconcentração x descentralização",
+      "key": "C",
+      "statement": "Na desconcentração há distribuição interna de competências dentro de uma mesma pessoa jurídica, com hierarquia; na descentralização, a competência é transferida a outra pessoa jurídica, sem subordinação hierárquica, mas sujeita a controle finalístico.",
+      "justification": "Correto. Desconcentração é interna (com hierarquia); descentralização envolve outra pessoa, com vinculação (controle finalístico), não hierarquia.",
+      "source": "Doutrina — desconcentração x descentralização"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i10",
+      "subtopic": "autarquias",
+      "key": "E",
+      "statement": "As autarquias são pessoas jurídicas de direito privado, criadas mediante autorização legal para a prestação de serviços públicos e integrantes da Administração direta.",
+      "justification": "Falso. A autarquia é pessoa jurídica de direito PÚBLICO, CRIADA diretamente por lei (não apenas autorizada) e integra a Administração INDIRETA.",
+      "source": "DL 200/67; CF/88, art. 37, XIX"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i11",
+      "subtopic": "autotutela e decadência (Lei 9.784/99)",
+      "key": "C",
+      "statement": "A Administração tem o dever de anular seus atos ilegais e a faculdade de revogar os inoportunos; o direito de anular atos de que decorram efeitos favoráveis aos destinatários decai em cinco anos, salvo comprovada má-fé.",
+      "justification": "Correto. Lei 9.784/99, arts. 53 (anular/revogar) e 54 (decadência quinquenal, ressalvada a má-fé).",
+      "source": "Lei 9.784/99, arts. 53 e 54"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i12",
+      "subtopic": "modalidades de licitação (Lei 14.133/2021)",
+      "key": "C",
+      "statement": "A Lei 14.133/2021 prevê as modalidades pregão, concorrência, concurso, leilão e diálogo competitivo, tendo extinguido as modalidades tomada de preços e convite.",
+      "justification": "Correto. A nova lei manteve/criou cinco modalidades e extinguiu tomada de preços e convite.",
+      "source": "Lei 14.133/2021, art. 28"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i13",
+      "subtopic": "pregão (Lei 14.133/2021)",
+      "key": "E",
+      "statement": "Na Lei 14.133/2021, o pregão é a modalidade obrigatória para a contratação de serviços técnicos especializados de natureza predominantemente intelectual, como projetos de engenharia.",
+      "justification": "Falso. O pregão destina-se a bens e serviços COMUNS e é VEDADO para serviços técnicos de natureza predominantemente intelectual.",
+      "source": "Lei 14.133/2021, art. 29 (vedação do pregão)"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i14",
+      "subtopic": "continuidade do serviço público",
+      "key": "E",
+      "statement": "Pelo princípio da continuidade do serviço público, é absolutamente vedada a interrupção do fornecimento ao usuário, mesmo em caso de inadimplemento, após prévio aviso.",
+      "justification": "Falso. Admite-se a interrupção, após aviso prévio, por inadimplemento do usuário ou por razões de ordem técnica e de segurança; a continuidade não é absoluta.",
+      "source": "Lei 8.987/95, art. 6º, §3º"
+    },
+    {
+      "bloco": "Direito Administrativo",
+      "id": "diradm-i15",
+      "subtopic": "regime jurídico-administrativo",
+      "key": "C",
+      "statement": "O regime jurídico-administrativo assenta-se sobre dois pilares: a supremacia do interesse público sobre o particular e a indisponibilidade do interesse público pela Administração.",
+      "justification": "Correto. É o binômio (supremacia + indisponibilidade) que estrutura o regime jurídico-administrativo.",
+      "source": "Doutrina — binômio do regime jurídico-administrativo"
     }
   ],
   "state": [
