@@ -10093,6 +10093,374 @@ window.__SEED__ = {
         "cargo": "TEFC",
         "caderno": "CB1"
       }
+    },
+    {
+      "id": "tcu25tefc-51",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 51 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A primeira experiência de reforma de longo alcance da administração pública brasileira originou a criação do Departamento Administrativo do Serviço Público (DASP), que funcionava apenas no âmbito da União, sem interferência ou influência nas unidades federadas.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 51. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 51
+      }
+    },
+    {
+      "id": "tcu25tefc-52",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 52 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Dentro de um sistema burocrático, a mudança deve operar-se de baixo para cima e ser universal, isto é, deve afetar o conjunto da organização como um todo.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 52. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 52
+      }
+    },
+    {
+      "id": "tcu25tefc-54",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 54 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A autoridade legal, típica da organização burocrática, é um tipo de dominação legítima que depende da criação de normas legais no seio de um grupo e do acordo entre os membros do grupo para sujeitá-los aos ditames do sistema legal.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 54. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 54
+      }
+    },
+    {
+      "id": "tcu25tefc-55",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 55 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A estratégia da melhoria contínua da gestão, também conhecida como melhoria contínua ou ciclo PDCA, baseia-se em uma atividade cíclica e constante que segue estas quatro etapas consecutivas: elaboração do plano de melhoria da gestão; avaliação da gestão; acompanhamento e avaliação do plano de melhoria da gestão; e reavaliação da gestão.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 55. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 55
+      }
+    },
+    {
+      "id": "tcu25tefc-57",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 57 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "BPMN (Business Process Modeling Notation) é um padrão para a modelagem de processos que possui um modelo único de diagrama no qual estão dispostos apenas quatro elementos de modelagem: atividades, eventos, decisões e rotas.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 57. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 57
+      }
+    },
+    {
+      "id": "tcu25tefc-58",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 58 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "No BPMN (Business Process Modeling Notation), a figura de um círculo representa uma atividade, que consiste no trabalho a ser executado em um processo, enquanto a figura de um losango representa um evento, ou seja, algo que ocorre durante um processo.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 58. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 58
+      }
+    },
+    {
+      "id": "tcu25tefc-59",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 59 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Segundo Luiz Carlos Bresser-Pereira, protagonista da implementação da nova administração pública no Brasil, esse novo modelo se diferencia da administração pública burocrática por seguir princípios do gerencialismo, visando, entre outros objetivos, à melhoria das decisões estratégicas do governo e da burocracia e à garantia da democracia por meio da prestação de serviços públicos orientados para o cidadão-cliente e controlados pela sociedade.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 59. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 59
+      }
+    },
+    {
+      "id": "tcu25tefc-60",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 60 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Para as pessoas cujo principal norteador de comportamento motivacional é o da ação, é importante ter autonomia, porém elas não se sentem motivadas quando desafiadas a comprovar a própria eficiência ou quando postas para desenvolver atividades variadas.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 60. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 60
+      }
+    },
+    {
+      "id": "tcu25tefc-61",
+      "bloco": "Administração Pública",
+      "subtopic": "questão 61 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Para os indivíduos com orientação motivacional participativa, a promoção do desenvolvimento dos talentos das pessoas com as quais trabalha consiste em situação geradora de satisfação, enquanto o tratamento impessoal se traduz em insatisfação motivacional.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 61. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 61
+      }
+    },
+    {
+      "id": "tcu25tefc-62",
+      "bloco": "Controle Externo",
+      "subtopic": "questão 62 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Em alguns ambientes de projeto, o cliente ou usuário final se envolve com a equipe do projeto para revisão e feedback periódicos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 62. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 62
+      }
+    },
+    {
+      "id": "tcu25tefc-63",
+      "bloco": "Controle Externo",
+      "subtopic": "questão 63 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Tendo em vista que as organizações esperam que os projetos entreguem resultados, além de produtos e artefatos, os gerentes de projeto devem entregar projetos que criem valor para a organização e as partes interessadas, no contexto do sistema por entrega de valor da organização.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 63. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 63
+      }
+    },
+    {
+      "id": "tcu25tefc-64",
+      "bloco": "Controle Externo",
+      "subtopic": "questão 64 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "O controle deve ser desenvolvido por todos os órgãos do aparelho do Estado e pela iniciativa privada, quando no exercício de função estatal, mesmo que em regime de colaboração.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 64. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 64
+      }
+    },
+    {
+      "id": "tcu25tefc-65",
+      "bloco": "Controle Externo",
+      "subtopic": "questão 65 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Uma estrutura adequada de controle pode prescindir da ação individual do cidadão, desde que seu sistema esteja bem consistente e preparado para o exercício de tal função.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 65. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 65
+      }
+    },
+    {
+      "id": "tcu25tefc-81",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 81 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "O princípio da motivação nas licitações públicas associa-se à necessidade de se substituírem a improvisação e o empirismo por métodos planejados e testados, com vistas à otimização do uso de recursos e à minimização de riscos.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 81. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 81
+      }
+    },
+    {
+      "id": "tcu25tefc-82",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 82 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Embora não se aplique à concessão e permissão de uso de bens públicos, a referida lei é aplicável à alienação e concessão de direito real de uso de bens.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 82. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 82
+      }
+    },
+    {
+      "id": "tcu25tefc-83",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 83 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Na contratação de instituição sem fins lucrativos, o serviço contratado deve ser executado obrigatoriamente pelos profissionais integrantes dos quadros funcionais da instituição.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 83. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 83
+      }
+    },
+    {
+      "id": "tcu25tefc-84",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 84 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "É vedada aos servidores públicos a prática de atos de ingerência na administração da contratada, a exemplo do direcionamento da contratação de pessoas para a composição de sua equipe de trabalho.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 84. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 84
+      }
+    },
+    {
+      "id": "tcu25tefc-85",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 85 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Para definir a produtividade de referência contratual, deve-se atentar para os fatores que estejam fora do controle do prestador e que possam interferir no atendimento das metas, bem como para o uso de indicadores complexos e sobrepostos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 85. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 85
+      }
+    },
+    {
+      "id": "tcu25tefc-86",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 86 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A execução dos contratos deve ser acompanhada e fiscalizada por meio de instrumentos de controle que compreendam os recursos humanos empregados em função da quantidade e da formação profissional exigidas.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 86. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 86
+      }
+    },
+    {
+      "id": "tcu25tefc-87",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 87 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Conforme a natureza dos serviços, pode-se exigir a manutenção do preposto da contratada no local da execução do objeto, bem como estabelecer sistema de escala semanal ou mensal.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 87. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 87
+      }
+    },
+    {
+      "id": "tcu25tefc-88",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 88 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Para o exercício da função de fiscalização, são suficientes as cópias dos estudos preliminares, do edital e seus anexos, fornecidos pelo setor de licitação e contratos da organização aos fiscais do contrato.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 88. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 88
+      }
+    },
+    {
+      "id": "tcu25tefc-89",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 89 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "O descumprimento das obrigações trabalhistas ou a não manutenção das condições de habilitação pela contratada pode ensejar a rescisão contratual, sem prejuízo das demais sanções.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 89. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 89
+      }
+    },
+    {
+      "id": "tcu25tefc-90",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 90 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Em caso de indício de irregularidade no recolhimento da contribuição para o FGTS, os fiscais ou gestores de contratos de serviços com regime de dedicação exclusiva de mão de obra devem oficiar, precipuamente, o Ministério da Fazenda.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 90. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 90
+      }
     }
   ],
   "state": [

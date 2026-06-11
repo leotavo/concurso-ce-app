@@ -81,19 +81,26 @@ def parse_gabarito(txt):
 # têm keyword de TI). Foco nos blocos de alto valor; Português/Inglês → None.
 HEADER_CLASSIF = [
     (r"tribunais de contas|formas de controle|TCU.*TCE|controle externo|"
-     r"controle parlamentar", "Controle Externo"),
+     r"controle parlamentar|fun[çc][aã]o de controle", "Controle Externo"),
     (r"auditoria governamental|tipos de auditoria|evid[êe]ncias de auditoria|"
      r"planejamento e (a )?execu[çc][aã]o da auditoria|instrumentos de fiscaliza",
      "Auditoria Governamental"),
     (r"poder constituinte|muta[çc][aã]o constitucional|organiza[çc][aã]o do Estado|"
      r"reparti[çc][aã]o de compet[êe]ncias|licen[çc]a-paternidade|direitos? (sociais|"
      r"fundamentais|pol[íi]ticos)|controle de constitucionalidade", "Direito Constitucional"),
-    (r"improbidade|8\.429|14\.133|11\.462|contencioso administrativo|"
-     r"controle jurisdicional|agentes p[úu]blicos|processo administrativo disciplinar|"
-     r"organiza[çc][aã]o administrativa", "Direito Administrativo"),
-    (r"nova gest[aã]o p[úu]blica|fun[çc][õo]es administrativas|gest[aã]o de pessoas|"
-     r"lideran[çc]a|mapeamento de processos|administra[çc][aã]o de materiais|\bESG\b|"
-     r"estrutura organizacional", "Administração Pública"),
+    # Contratações: licitações, contratos administrativos, fiscalização (Lei 14.133/IN SGD/IN 5)
+    (r"14\.133|11\.462|instru[çc][aã]o normativa n\.?.? ?5|IN n\.?.? ?5/2017|"
+     r"execu[çc][aã]o d[eo]s? contratos|fiscalizador do contrato|preposto|"
+     r"gest[aã]o (e fiscaliza|de contrato)|notifica[çc][aã]o de irregularidades",
+     "Contratações de TI"),
+    (r"improbidade|8\.429|contencioso administrativo|controle jurisdicional|"
+     r"agentes p[úu]blicos|processo administrativo disciplinar|organiza[çc][aã]o administrativa",
+     "Direito Administrativo"),
+    (r"abordagens.*administra|evolu[çc][aã]o da administra[çc][aã]o p[úu]blica|"
+     r"nova gest[aã]o p[úu]blica|fun[çc][õo]es administrativas|gest[aã]o de pessoas|"
+     r"lideran[çc]a|mapeamento de processos|gest[aã]o de processos|gest[aã]o da qualidade|"
+     r"modelos de excel[êe]ncia|estilos motivacionais|administra[çc][aã]o de materiais|"
+     r"\bESG\b|estrutura organizacional", "Administração Pública"),
 ]
 
 
@@ -126,15 +133,19 @@ def classify(stmt, header=None, by_header=False):
 
 
 def build(caderno):
-    by_header = (caderno == "cb1")
-    if caderno == "espec":
-        gab = parse_gabarito(read("p4_gab.txt"))
-        prova = parse_prova(read("p1_espec.txt"), 101, 200)
-        cad = "001"
-    else:
-        gab = parse_gabarito(read("p5_gab.txt"))
-        prova = parse_prova(read("p2_basic.txt"), 1, 100)
-        cad = "CB1"
+    # presets AUFC + genérico (qualquer caderno via args)
+    PRESETS = {
+        # prova_f, gab_f, lo, hi, by_header, caderno, cargo, concurso, id_prefix, label
+        "espec":      ("p1_espec.txt", "p4_gab.txt", 101, 200, False, "001", "AUFC-TI",
+                       "TCU25AUFC", "aufc25-", "TCU 2025 AUFC TI (CEBRASPE)"),
+        "cb1":        ("p2_basic.txt", "p5_gab.txt", 1, 100, True, "CB1", "AUFC-TI",
+                       "TCU25AUFC", "aufc25-", "TCU 2025 AUFC TI (CEBRASPE)"),
+        "tefc-espec": ("tc_001.txt", "t2_gab.txt", 51, 90, True, "001", "TEFC",
+                       "TCU25TEFC", "tcu25tefc-", "TCU 2025 TEFC (CEBRASPE)"),
+    }
+    prova_f, gab_f, lo, hi, by_header, cad, cargo, conc, idp, label = PRESETS[caderno]
+    gab = parse_gabarito(read(gab_f))
+    prova = parse_prova(read(prova_f), lo, hi)
 
     itens, sem_key, anulados, sem_bloco = [], [], [], []
     for num, (stmt, header) in sorted(prova.items()):
@@ -147,17 +158,16 @@ def build(caderno):
         if not bloco:
             sem_bloco.append(num); continue
         itens.append({
-            "id": f"aufc25-{num}",
+            "id": f"{idp}{num}",
             "bloco": bloco,
-            "subtopic": f"questão {num} — {CONCURSO}",
+            "subtopic": f"questão {num} — {label}",
             "statement": stmt,
             "key": key,
-            "justification": f"Item oficial {CONCURSO}, questão {num}. "
+            "justification": f"Item oficial {label}, questão {num}. "
                              f"Gabarito definitivo: {key}.",
-            "source": {"banca": "CEBRASPE", "concurso": "TCU25AUFC",
-                       "ano": 2025, "cargo": "AUFC-TI",
-                       "caderno": "001" if caderno == "espec" else "CB1",
-                       "questao": num},
+            "source": {"banca": "CEBRASPE", "concurso": conc,
+                       "ano": 2025, "cargo": cargo,
+                       "caderno": cad, "questao": num},
         })
     return itens, {"sem_key": sem_key, "anulados": anulados, "sem_bloco": sem_bloco,
                    "gab_total": len(gab), "prova_total": len(prova)}
@@ -165,7 +175,7 @@ def build(caderno):
 
 def main():
     ap = argparse.ArgumentParser(description="Parser itens reais TCU 2025 AUFC.")
-    ap.add_argument("--caderno", choices=["espec", "cb1"], default="espec")
+    ap.add_argument("--caderno", choices=["espec", "cb1", "tefc-espec"], default="espec")
     ap.add_argument("--append-to", metavar="ITEMS_JSON")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--sample", type=int, default=0, help="mostra N itens p/ conferência")
