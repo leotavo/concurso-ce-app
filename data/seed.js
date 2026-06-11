@@ -6005,6 +6005,141 @@ window.__SEED__ = {
       "statement": "As normas constitucionais relativas ao TCU não se aplicam aos Tribunais de Contas dos Estados, que se organizam segundo regramento integralmente próprio de cada ente federativo.",
       "justification": "Falso. O art. 75 da CF/88 determina que as normas sobre o TCU se aplicam, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do DF.",
       "source": "CF/88, art. 75"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i7",
+      "subtopic": "criptografia simétrica vs assimétrica",
+      "key": "E",
+      "statement": "Na criptografia simétrica utiliza-se um par de chaves distintas (pública e privada): cifra-se com a chave pública e decifra-se com a chave privada.",
+      "justification": "Falso. A simétrica usa a MESMA chave secreta para cifrar e decifrar; o par de chaves pública/privada é característico da criptografia assimétrica.",
+      "source": "Criptografia simétrica (AES) vs assimétrica (RSA) — fundamentos"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i8",
+      "subtopic": "ICP/PKI — AC e AR",
+      "key": "C",
+      "statement": "Em uma Infraestrutura de Chaves Públicas, a Autoridade Certificadora (AC) emite e assina digitalmente os certificados, enquanto a Autoridade de Registro (AR) realiza a identificação e a validação dos solicitantes.",
+      "justification": "Correto. Separação clássica de papéis na ICP/PKI (ex.: ICP-Brasil): a AR valida a identidade; a AC emite/assina.",
+      "source": "ICP-Brasil / PKI — papéis de AC e AR"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i9",
+      "subtopic": "funções de hash",
+      "key": "C",
+      "statement": "Funções de hash criptográfico, como o SHA-256, são unidirecionais e devem ser resistentes a colisão, não se prestando a recuperar a mensagem original a partir do resumo.",
+      "justification": "Correto. Hash é mão única (não reversível) e a resistência a colisão é propriedade essencial.",
+      "source": "Propriedades de funções de hash (NIST FIPS 180-4)"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i10",
+      "subtopic": "certificado X.509",
+      "key": "E",
+      "statement": "O certificado digital no padrão X.509 contém a chave privada do seu titular, que é distribuída para que terceiros possam cifrar mensagens destinadas a ele.",
+      "justification": "Falso. O certificado X.509 contém a chave PÚBLICA do titular; a chave privada é secreta e jamais é distribuída.",
+      "source": "X.509 — estrutura do certificado (RFC 5280)"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i11",
+      "subtopic": "dados em trânsito e em repouso",
+      "key": "C",
+      "statement": "O TLS protege os dados em trânsito; a proteção dos dados em repouso exige mecanismos adicionais, como a criptografia de disco ou de banco de dados.",
+      "justification": "Correto. São camadas distintas: TLS cobre o transporte; dados em repouso demandam cifragem própria do armazenamento.",
+      "source": "Proteção de dados em trânsito (TLS) x em repouso"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i12",
+      "subtopic": "OAuth 2.0 vs OpenID Connect",
+      "key": "E",
+      "statement": "O OAuth 2.0 é um protocolo de autenticação que comprova a identidade do usuário, ao passo que o OpenID Connect cuida apenas da autorização de acesso a recursos.",
+      "justification": "Falso (invertido). OAuth 2.0 é framework de AUTORIZAÇÃO; o OpenID Connect é a camada de AUTENTICAÇÃO construída sobre o OAuth 2.0.",
+      "source": "OAuth 2.0 (RFC 6749) e OpenID Connect Core 1.0"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i13",
+      "subtopic": "autenticação multifator (MFA)",
+      "key": "C",
+      "statement": "A autenticação multifator combina fatores de categorias distintas — algo que se sabe, algo que se tem e algo que se é —, de modo que o uso de dois fatores da mesma categoria (p. ex., duas senhas) não caracteriza MFA.",
+      "justification": "Correto. MFA exige fatores de categorias diferentes; repetir a mesma categoria não aumenta o número de fatores.",
+      "source": "NIST SP 800-63B — fatores de autenticação"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i14",
+      "subtopic": "NIST Cybersecurity Framework",
+      "key": "C",
+      "statement": "Nas versões 1.x do NIST Cybersecurity Framework, o núcleo organiza-se em cinco funções: Identificar, Proteger, Detectar, Responder e Recuperar.",
+      "justification": "Correto. O CSF 1.1 define essas cinco funções (a versão 2.0 de 2024 acrescentou a função Governar).",
+      "source": "NIST CSF 1.1 (cinco funções)"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i15",
+      "subtopic": "MITRE ATT&CK",
+      "key": "E",
+      "statement": "O MITRE ATT&CK é um framework de gestão de riscos que estabelece um conjunto mínimo de controles de segurança de implementação obrigatória pelas organizações.",
+      "justification": "Falso. O ATT&CK é uma base de conhecimento de táticas e técnicas (TTPs) de adversários; não é catálogo de controles obrigatórios (papel mais próximo do CIS Controls).",
+      "source": "MITRE ATT&CK — base de conhecimento de TTPs"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i16",
+      "subtopic": "ciclo de tratamento de incidentes",
+      "key": "C",
+      "statement": "Segundo o NIST SP 800-61, o tratamento de incidentes compreende as fases de preparação; detecção e análise; contenção, erradicação e recuperação; e atividade pós-incidente (lições aprendidas).",
+      "justification": "Correto. É o ciclo de quatro fases do NIST SP 800-61.",
+      "source": "NIST SP 800-61 — Computer Security Incident Handling Guide"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i17",
+      "subtopic": "XSS vs SQL Injection",
+      "key": "E",
+      "statement": "O ataque de Cross-Site Scripting (XSS) consiste em injetar comandos SQL para manipular o banco de dados da aplicação.",
+      "justification": "Falso. Injeção de comandos SQL é SQL Injection; o XSS injeta scripts (ex.: JavaScript) executados no navegador da vítima.",
+      "source": "OWASP — XSS e SQL Injection"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i18",
+      "subtopic": "DoS/DDoS",
+      "key": "C",
+      "statement": "Um ataque DDoS atinge primordialmente a disponibilidade do serviço, sobrecarregando o alvo a partir de múltiplas origens (botnet), e não a confidencialidade dos dados.",
+      "justification": "Correto. DDoS é ataque distribuído contra a disponibilidade (pilar do CID), tipicamente via botnet.",
+      "source": "DDoS — pilar da disponibilidade (CID)"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i19",
+      "subtopic": "SIEM e PAM",
+      "key": "C",
+      "statement": "Uma solução SIEM centraliza e correlaciona eventos e logs de múltiplas fontes para detecção e resposta, ao passo que o PAM foca o controle e o monitoramento de contas privilegiadas.",
+      "justification": "Correto. SIEM = correlação de eventos/logs; PAM = gestão de acesso privilegiado. Funções complementares e distintas.",
+      "source": "SIEM x PAM — funções de operação de segurança"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i20",
+      "subtopic": "vírus vs worm",
+      "key": "E",
+      "statement": "Diferentemente do worm, que se propaga automaticamente pela rede, o vírus de computador também se autopropaga de forma independente, prescindindo de hospedeiro ou de execução pelo usuário.",
+      "justification": "Falso. O vírus depende de um arquivo/programa hospedeiro e da execução para se replicar; a autopropagação autônoma é característica do worm.",
+      "source": "Tipos de malware — vírus x worm"
+    },
+    {
+      "bloco": "Segurança da Informação",
+      "id": "seg-i21",
+      "subtopic": "privacy/security by default",
+      "key": "C",
+      "statement": "Pelo princípio da privacidade/segurança por padrão, sem qualquer intervenção do titular devem ser tratados apenas os dados pessoais estritamente necessários à finalidade, adotando-se a configuração mais protetiva como padrão.",
+      "justification": "Correto. É a ideia de privacy/security by default (minimização e configuração default mais protetiva), alinhada à LGPD.",
+      "source": "Privacy by design/default; LGPD, art. 6º (necessidade)"
     }
   ],
   "state": [
