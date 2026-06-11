@@ -63,9 +63,17 @@ SKIP = {3: "enunciado corrompido (OCR)",
         36: "informática básica (Windows) — sem bloco especialista",
         37: "informática básica (Chrome) — sem bloco especialista"}
 
-# (1) GABARITO oficial — PREENCHER a partir do gabarito definitivo CEBRASPE.
-#     Vazio = nada é injetado (apenas relatório). Ex.: GABARITO = {1:"C", 4:"E", ...}
-GABARITO = {}
+# (1) GABARITO oficial DEFINITIVO — caderno CB1 do TCU 2025 TEFC (aplicação
+#     03/08/2025), extraído do PDF oficial CEBRASPE (t1, modo -layout).
+#     Proveniência confirmada por 7 âncoras determináveis (q29/31/32/33/35/39/50),
+#     todas coincidentes (~0,8% de chance de acaso). X = item anulado.
+GABARITO = {
+    1: "E", 2: "E", 3: "E", 4: "C", 5: "C", 6: "C", 7: "X", 8: "E", 9: "C", 10: "E",
+    11: "E", 12: "C", 13: "C", 14: "C", 15: "E", 16: "E", 17: "C", 18: "E", 19: "X", 20: "E",
+    21: "E", 22: "C", 23: "E", 24: "C", 25: "C", 26: "E", 27: "E", 28: "C", 29: "C", 30: "E",
+    31: "E", 32: "E", 33: "E", 34: "X", 35: "E", 36: "C", 37: "C", 38: "E", 39: "E", 40: "X",
+    41: "E", 42: "C", 43: "E", 44: "E", 45: "E", 46: "C", 47: "C", 48: "C", 49: "C", 50: "E",
+}
 
 # Verificações de sanidade — valor-verdade determinável por leitura do enunciado.
 #     Usadas só para detectar desalinhamento de numeração do gabarito fornecido.
