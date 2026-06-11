@@ -7013,6 +7013,519 @@ window.__SEED__ = {
       "statement": "Na comunicação técnica contemporânea, abreviações como 'FYI' (for your information) e 'ASAP' (as soon as possible) são amplamente empregadas em e-mails e mensagens.",
       "justification": "Correto. São abreviações usuais do inglês corporativo/técnico.",
       "source": "Inglês contemporâneo — abreviações (FYI, ASAP)"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i7",
+      "subtopic": "roteamento OSPF/BGP",
+      "key": "C",
+      "statement": "O OSPF é um protocolo de roteamento interno (IGP) do tipo estado de enlace (link-state), baseado no algoritmo de Dijkstra; o BGP é o protocolo de roteamento entre sistemas autônomos que sustenta a Internet.",
+      "justification": "Correto. OSPF = IGP link-state (Dijkstra/SPF); BGP = EGP interdomínio (path-vector).",
+      "source": "Redes — OSPF (RFC 2328) e BGP (RFC 4271)"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i8",
+      "subtopic": "STP",
+      "key": "E",
+      "statement": "O protocolo Spanning Tree (STP) cria múltiplos caminhos ativos simultâneos entre switches para somar a largura de banda agregada da rede.",
+      "justification": "Falso. O STP previne loops de camada 2 bloqueando caminhos redundantes e mantendo um único caminho ativo por vez.",
+      "source": "Redes — Spanning Tree Protocol (IEEE 802.1D)"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i9",
+      "subtopic": "DNS/DHCP",
+      "key": "C",
+      "statement": "O DHCP atribui dinamicamente endereços IP e parâmetros de rede aos hosts, enquanto o DNS resolve nomes de domínio em endereços IP.",
+      "justification": "Correto. DHCP automatiza endereçamento; DNS faz a resolução nome→IP.",
+      "source": "Redes — DHCP (RFC 2131) e DNS (RFC 1035)"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i10",
+      "subtopic": "RAID",
+      "key": "E",
+      "statement": "O RAID 0 (espelhamento) replica integralmente os dados em dois ou mais discos, tolerando a falha de um disco sem perda de dados.",
+      "justification": "Falso. RAID 0 é striping (sem redundância) e não tolera falha; o espelhamento é o RAID 1.",
+      "source": "Armazenamento — níveis RAID 0/1/5"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i11",
+      "subtopic": "RPO/RTO",
+      "key": "C",
+      "statement": "O RPO (Recovery Point Objective) define a perda máxima tolerável de dados, em tempo, enquanto o RTO (Recovery Time Objective) define o tempo máximo aceitável para restabelecer o serviço.",
+      "justification": "Correto. RPO mede dados (ponto de recuperação); RTO mede tempo de retomada.",
+      "source": "Continuidade — RPO x RTO"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i12",
+      "subtopic": "AD/LDAP/Kerberos",
+      "key": "C",
+      "statement": "O Active Directory usa o protocolo LDAP para consulta ao diretório e o Kerberos como mecanismo padrão de autenticação dentro do domínio.",
+      "justification": "Correto. AD expõe LDAP para diretório e autentica via Kerberos.",
+      "source": "Serviços de diretório — AD, LDAP, Kerberos"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i13",
+      "subtopic": "firewall stateful",
+      "key": "E",
+      "statement": "Um firewall stateless (filtro de pacotes sem estado) acompanha o estado das conexões TCP e decide com base no contexto da sessão.",
+      "justification": "Falso. Acompanhar o estado da conexão é característica do firewall stateful; o stateless decide pacote a pacote, sem contexto de sessão.",
+      "source": "Segurança de rede — firewall stateful x stateless"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i14",
+      "subtopic": "alta disponibilidade",
+      "key": "C",
+      "statement": "Em um cluster de alta disponibilidade ativo-passivo, o nó passivo assume a carga (failover) quando o nó ativo falha, reduzindo o tempo de indisponibilidade.",
+      "justification": "Correto. O failover para o nó em espera sustenta a disponibilidade do serviço.",
+      "source": "Alta disponibilidade — cluster ativo-passivo / failover"
+    },
+    {
+      "bloco": "Infraestrutura de TI",
+      "id": "infra-i15",
+      "subtopic": "hiperconvergência",
+      "key": "E",
+      "statement": "A infraestrutura hiperconvergente (HCI) separa fisicamente computação, armazenamento e rede em silos de hardware dedicados e gerenciados isoladamente.",
+      "justification": "Falso. A HCI integra computação, armazenamento e rede por software sobre hardware commodity, com gestão unificada.",
+      "source": "Arquitetura de infraestrutura — HCI"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i7",
+      "subtopic": "SQL joins",
+      "key": "C",
+      "statement": "Em SQL, o INNER JOIN retorna apenas as linhas com correspondência em ambas as tabelas, enquanto o LEFT JOIN retorna todas as linhas da tabela à esquerda, preenchendo com NULL onde não há correspondência à direita.",
+      "justification": "Correto. INNER = interseção; LEFT = todas da esquerda + correspondências (NULL quando ausentes).",
+      "source": "SQL — tipos de junção (INNER/LEFT)"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i8",
+      "subtopic": "teorema CAP",
+      "key": "E",
+      "statement": "Pelo teorema CAP, um sistema distribuído pode garantir simultaneamente consistência, disponibilidade e tolerância a particionamento, sem qualquer trade-off.",
+      "justification": "Falso. Na presença de partição de rede, há trade-off entre consistência e disponibilidade; não se garantem as três propriedades plenamente ao mesmo tempo.",
+      "source": "Sistemas distribuídos — teorema CAP"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i9",
+      "subtopic": "índices",
+      "key": "C",
+      "statement": "Um índice sobre uma coluna acelera as consultas de leitura por aquela coluna, mas adiciona custo às operações de escrita (inserção, atualização e exclusão).",
+      "justification": "Correto. Índices melhoram leitura à custa de overhead de manutenção na escrita.",
+      "source": "Bancos de dados — índices (trade-off leitura/escrita)"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i10",
+      "subtopic": "star x snowflake",
+      "key": "E",
+      "statement": "No modelo estrela (star schema), as tabelas de dimensão são altamente normalizadas e decompostas em múltiplas subtabelas.",
+      "justification": "Falso. No star schema as dimensões são desnormalizadas; a normalização das dimensões caracteriza o snowflake schema.",
+      "source": "Modelagem dimensional — star x snowflake"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i11",
+      "subtopic": "formatos colunares",
+      "key": "C",
+      "statement": "Formatos colunares como Parquet e ORC favorecem consultas analíticas (OLAP), pois leem apenas as colunas necessárias e comprimem melhor dados homogêneos.",
+      "justification": "Correto. O armazenamento por coluna reduz I/O analítico e melhora compressão.",
+      "source": "Formatos de dados — Parquet/ORC (colunar)"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i12",
+      "subtopic": "Data Mesh",
+      "key": "E",
+      "statement": "Data Mesh é uma tecnologia de banco de dados centralizado que substitui o data warehouse por um único repositório monolítico.",
+      "justification": "Falso. Data Mesh é uma abordagem sociotécnica descentralizada (dados como produto, propriedade por domínio), não uma tecnologia centralizada.",
+      "source": "Arquitetura de dados — Data Mesh"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i13",
+      "subtopic": "mensageria/streaming",
+      "key": "C",
+      "statement": "Em arquiteturas de streaming, o Apache Kafka atua como plataforma de mensageria distribuída baseada em log particionado, com produtores e consumidores desacoplados.",
+      "justification": "Correto. Kafka é um log distribuído particionado que desacopla produção e consumo de eventos.",
+      "source": "Streaming — Apache Kafka"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i14",
+      "subtopic": "SCD (dimensões)",
+      "key": "E",
+      "statement": "Uma dimensão do tipo SCD Type 1 preserva todo o histórico de alterações, criando uma nova versão de registro a cada mudança.",
+      "justification": "Falso. O SCD Type 1 sobrescreve o valor (sem histórico); a preservação histórica com versionamento é o SCD Type 2.",
+      "source": "Modelagem — Slowly Changing Dimensions (Type 1 x 2)"
+    },
+    {
+      "bloco": "Engenharia de Dados",
+      "id": "eng-dados-i15",
+      "subtopic": "linhagem de dados",
+      "key": "C",
+      "statement": "A linhagem de dados (data lineage) rastreia a origem e as transformações sofridas pelos dados ao longo do pipeline, apoiando auditoria e qualidade.",
+      "justification": "Correto. Lineage documenta o caminho fim-a-fim do dado, essencial à governança e à auditoria.",
+      "source": "Governança de dados — linhagem (lineage)"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i7",
+      "subtopic": "SOLID (SRP)",
+      "key": "C",
+      "statement": "O princípio da responsabilidade única (SRP), do conjunto SOLID, estabelece que uma classe deve ter um único motivo para mudar.",
+      "justification": "Correto. SRP: uma classe, uma responsabilidade/razão de mudança.",
+      "source": "Design OO — princípios SOLID (SRP)"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i8",
+      "subtopic": "microsserviços e dados",
+      "key": "E",
+      "statement": "Em uma arquitetura de microsserviços bem desenhada, os serviços compartilham um único banco de dados central para garantir consistência forte entre eles.",
+      "justification": "Falso. O padrão recomendado é database-per-service (cada serviço com seu próprio banco); o banco compartilhado é anti-padrão que acopla os serviços.",
+      "source": "Microsserviços — database per service"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i9",
+      "subtopic": "OAuth2/JWT",
+      "key": "C",
+      "statement": "O OAuth 2.0 delega autorização por meio de tokens de acesso, e o JWT é um formato de token autocontido e assinado, frequentemente usado para transportar claims.",
+      "justification": "Correto. OAuth2 = autorização delegada; JWT = token autocontido/assinado para claims.",
+      "source": "Segurança de aplicações — OAuth 2.0 e JWT"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i10",
+      "subtopic": "REST stateless",
+      "key": "E",
+      "statement": "Uma API REST que mantém o estado de sessão do cliente no servidor entre requisições adere ao princípio de ausência de estado (statelessness) do REST.",
+      "justification": "Falso. O REST exige statelessness: cada requisição é autossuficiente; manter estado de sessão no servidor viola o princípio.",
+      "source": "Arquitetura web — restrições REST (stateless)"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i11",
+      "subtopic": "Kubernetes (pod)",
+      "key": "C",
+      "statement": "No Kubernetes, o pod é a menor unidade implantável e pode conter um ou mais contêineres que compartilham rede e armazenamento.",
+      "justification": "Correto. O pod é a unidade básica de implantação; contêineres no mesmo pod compartilham namespace de rede e volumes.",
+      "source": "Orquestração — Kubernetes (pod)"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i12",
+      "subtopic": "níveis de teste",
+      "key": "E",
+      "statement": "O teste de integração verifica isoladamente a menor unidade de código (uma função ou método), sem dependências externas.",
+      "justification": "Falso. Testar a menor unidade isolada é o teste unitário; o teste de integração verifica a interação entre componentes/módulos.",
+      "source": "Qualidade — pirâmide de testes (unitário x integração)"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i13",
+      "subtopic": "CQRS",
+      "key": "C",
+      "statement": "O padrão CQRS separa o modelo de escrita (comandos) do modelo de leitura (consultas), permitindo otimizá-los de forma independente.",
+      "justification": "Correto. Command Query Responsibility Segregation separa leitura e escrita em modelos distintos.",
+      "source": "Padrões de arquitetura — CQRS"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i14",
+      "subtopic": "observabilidade",
+      "key": "E",
+      "statement": "Logs, métricas e traces são redundantes em observabilidade, bastando coletar apenas um deles para diagnosticar qualquer falha.",
+      "justification": "Falso. São os três pilares complementares da observabilidade; cada um dá uma perspectiva distinta e necessária.",
+      "source": "Observabilidade — logs, métricas e traces"
+    },
+    {
+      "bloco": "Engenharia de Software",
+      "id": "eng-soft-i15",
+      "subtopic": "DevSecOps",
+      "key": "C",
+      "statement": "O DevSecOps integra a segurança ao longo do pipeline de entrega (shift-left), automatizando verificações como SAST e análise de dependências em vez de relegá-las ao fim do processo.",
+      "justification": "Correto. DevSecOps antecipa a segurança no pipeline, com testes automatizados desde cedo.",
+      "source": "DevSecOps — shift-left security"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i7",
+      "subtopic": "aprendizado por reforço",
+      "key": "C",
+      "statement": "No aprendizado por reforço, um agente aprende uma política de ações por tentativa e erro, maximizando uma recompensa acumulada ao interagir com o ambiente.",
+      "justification": "Correto. RL otimiza política via recompensa em interação agente-ambiente.",
+      "source": "Aprendizado de máquina — reinforcement learning"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i8",
+      "subtopic": "aprendizado não supervisionado",
+      "key": "E",
+      "statement": "O aprendizado não supervisionado utiliza dados rotulados (com a resposta correta) para treinar o modelo a prever uma saída-alvo.",
+      "justification": "Falso. Dados rotulados caracterizam o aprendizado SUPERVISIONADo; o não supervisionado opera sobre dados não rotulados (ex.: clustering).",
+      "source": "Aprendizado de máquina — supervisionado x não supervisionado"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i9",
+      "subtopic": "CNN/RNN/transformers",
+      "key": "C",
+      "statement": "As redes neurais convolucionais (CNN) são especialmente eficazes em visão computacional, enquanto arquiteturas recorrentes (RNN/LSTM) e transformers lidam bem com dados sequenciais.",
+      "justification": "Correto. CNN para grades espaciais (imagens); RNN/LSTM e transformers para sequências.",
+      "source": "Deep learning — CNN, RNN/LSTM, transformers"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i10",
+      "subtopic": "LLM/alucinação",
+      "key": "E",
+      "statement": "Os grandes modelos de linguagem (LLMs) baseados em transformers são determinísticos e incapazes de gerar informação factualmente incorreta (alucinações).",
+      "justification": "Falso. LLMs podem alucinar (gerar conteúdo plausível porém incorreto) e, em geral, amostram de forma probabilística — não são determinísticos nem isentos de erro factual.",
+      "source": "IA generativa — alucinação em LLMs"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i11",
+      "subtopic": "regularização",
+      "key": "C",
+      "statement": "Técnicas de regularização, como L1/L2 e dropout, reduzem o overfitting ao penalizar a complexidade do modelo ou desativar neurônios durante o treinamento.",
+      "justification": "Correto. Regularização limita a capacidade efetiva do modelo, melhorando a generalização.",
+      "source": "Aprendizado de máquina — regularização (L1/L2, dropout)"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i12",
+      "subtopic": "métricas em base desbalanceada",
+      "key": "E",
+      "statement": "Em uma base de dados altamente desbalanceada, a acurácia é a métrica mais confiável para avaliar o desempenho de um classificador.",
+      "justification": "Falso. Em bases desbalanceadas a acurácia engana (um modelo trivial parece bom); preferem-se precisão, revocação, F1 e AUC-ROC.",
+      "source": "Avaliação de modelos — métricas em classes desbalanceadas"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i13",
+      "subtopic": "embeddings (PLN)",
+      "key": "C",
+      "statement": "Em processamento de linguagem natural, embeddings representam palavras ou textos como vetores densos em um espaço onde a proximidade reflete similaridade semântica.",
+      "justification": "Correto. Embeddings capturam semântica por proximidade vetorial.",
+      "source": "PLN — word/text embeddings"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i14",
+      "subtopic": "gradiente descendente",
+      "key": "E",
+      "statement": "O algoritmo de gradiente descendente busca maximizar a função de perda (loss) do modelo a cada iteração do treinamento.",
+      "justification": "Falso. O gradiente descendente MINIMIZA a função de perda, ajustando os parâmetros na direção oposta ao gradiente.",
+      "source": "Otimização — gradiente descendente"
+    },
+    {
+      "bloco": "Inteligência Artificial",
+      "id": "ia-i15",
+      "subtopic": "explicabilidade/LGPD",
+      "key": "C",
+      "statement": "A explicabilidade (XAI), com técnicas como SHAP e LIME, é especialmente relevante no setor público pela exigência de transparência e por implicações de proteção de dados (LGPD).",
+      "justification": "Correto. Decisões automatizadas no setor público demandam explicabilidade e aderência à LGPD.",
+      "source": "IA responsável — XAI (SHAP/LIME) e LGPD"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i4",
+      "subtopic": "Estudo Técnico Preliminar",
+      "key": "C",
+      "statement": "O Estudo Técnico Preliminar (ETP) é etapa de planejamento que evidencia a necessidade da contratação e fundamenta a solução escolhida, precedendo o Termo de Referência.",
+      "justification": "Correto. O ETP antecede e embasa o TR, demonstrando a viabilidade e a solução adequada.",
+      "source": "Lei 14.133/2021, art. 18, §1º; IN SGD 01/2019"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i5",
+      "subtopic": "IN SGD 01/2019 x 94/2022",
+      "key": "E",
+      "statement": "A IN SGD/ME nº 94/2022 disciplina a fase de planejamento das contratações de TIC, ao passo que a IN SGD nº 01/2019 trata da gestão e da fiscalização contratual.",
+      "justification": "Falso (invertido). A IN SGD 01/2019 trata do processo de contratação/planejamento; a IN SGD 94/2022 trata da gestão e fiscalização dos contratos de TIC.",
+      "source": "IN SGD 01/2019 (planejamento) e IN SGD 94/2022 (gestão)"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i6",
+      "subtopic": "papéis de fiscalização",
+      "key": "C",
+      "statement": "Na execução dos contratos de TI, distinguem-se o gestor do contrato e os fiscais técnico, administrativo e requisitante, com atribuições próprias.",
+      "justification": "Correto. A normativa separa gestão e fiscalização em papéis com responsabilidades específicas.",
+      "source": "IN SGD 94/2022 — papéis de gestão e fiscalização"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i7",
+      "subtopic": "ordem ETP/TR",
+      "key": "E",
+      "statement": "O Termo de Referência deve ser elaborado antes e independentemente do Estudo Técnico Preliminar, que é facultativo e posterior à contratação.",
+      "justification": "Falso. O ETP precede o TR e fundamenta a contratação; o TR é elaborado a partir do ETP.",
+      "source": "Lei 14.133/2021 — sequência ETP → TR"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i8",
+      "subtopic": "SLA / níveis de serviço",
+      "key": "C",
+      "statement": "O Acordo de Nível de Serviço (SLA/ANS) define metas mensuráveis de qualidade do serviço contratado, podendo vincular o pagamento ao desempenho efetivamente aferido.",
+      "justification": "Correto. O ANS atrela remuneração a indicadores de desempenho/qualidade.",
+      "source": "Contratações de TIC — Acordo de Níveis de Serviço"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i9",
+      "subtopic": "remuneração por resultado",
+      "key": "E",
+      "statement": "Nas contratações de TIC, é recomendável remunerar a contratada por postos de trabalho alocados (homem-hora), e não por resultados ou entregas mensuráveis.",
+      "justification": "Falso. A orientação é remunerar por RESULTADOS/serviços mensuráveis; a contratação por posto de trabalho/mão de obra é desestimulada e, em regra, vedada.",
+      "source": "IN SGD — vedação à remuneração por mão de obra"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i10",
+      "subtopic": "PDTIC",
+      "key": "C",
+      "statement": "O Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) alinha as contratações de TI às necessidades e à estratégia do órgão.",
+      "justification": "Correto. As contratações de TIC devem estar previstas e alinhadas ao PDTIC.",
+      "source": "Governança de TIC — PDTIC"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i11",
+      "subtopic": "fase de planejamento (Lei 14.133)",
+      "key": "E",
+      "statement": "Na Lei 14.133/2021, a fase de planejamento da contratação é dispensável para serviços de TI, bastando a elaboração do contrato.",
+      "justification": "Falso. O planejamento é fase obrigatória, incluindo ETP, termo de referência e gestão de riscos.",
+      "source": "Lei 14.133/2021 — fases da contratação"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i12",
+      "subtopic": "gestão de riscos",
+      "key": "C",
+      "statement": "O gerenciamento de riscos da contratação identifica e trata riscos do processo e da gestão contratual, sendo desenvolvido ao longo das fases da contratação.",
+      "justification": "Correto. A análise/mapa de riscos acompanha o ciclo da contratação (planejamento, seleção e gestão).",
+      "source": "Lei 14.133/2021; IN SGD — gestão de riscos"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i13",
+      "subtopic": "modelo SaaS",
+      "key": "E",
+      "statement": "No modelo SaaS, o órgão contratante assume a responsabilidade por gerenciar a infraestrutura, o sistema operacional e as atualizações da aplicação.",
+      "justification": "Falso. No SaaS o provedor gerencia infraestrutura, SO e aplicação; o órgão apenas consome o software e administra seus dados/acessos.",
+      "source": "Modelos de serviço em nuvem — SaaS"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i14",
+      "subtopic": "parcelamento",
+      "key": "C",
+      "statement": "Em regra, a contratação deve ser parcelada quando técnica e economicamente viável, para ampliar a competitividade, vedada a fragmentação que descaracterize a modalidade exigível.",
+      "justification": "Correto. O parcelamento amplia a competição, sem permitir o fracionamento indevido da despesa.",
+      "source": "Lei 14.133/2021 — parcelamento do objeto"
+    },
+    {
+      "bloco": "Contratações de TI",
+      "id": "contrat-i15",
+      "subtopic": "LGPD na contratação",
+      "key": "E",
+      "statement": "A LGPD não se aplica às contratações de TI da Administração Pública, por ser norma voltada exclusivamente ao setor privado.",
+      "justification": "Falso. A LGPD aplica-se também ao poder público; contratações que envolvam tratamento de dados pessoais devem observá-la.",
+      "source": "Lei 13.709/2018 (LGPD) — aplicação ao setor público"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i4",
+      "subtopic": "ITIL 4 — SVS e dimensões",
+      "key": "C",
+      "statement": "No ITIL 4, o Sistema de Valor de Serviço (SVS) descreve como os componentes da organização cooperam para criar valor; as quatro dimensões incluem organizações e pessoas, informação e tecnologia, parceiros e fornecedores, e fluxos de valor e processos.",
+      "justification": "Correto. SVS + as quatro dimensões do gerenciamento de serviços do ITIL 4.",
+      "source": "ITIL 4 — SVS e quatro dimensões"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i5",
+      "subtopic": "COBIT 2019 — domínios",
+      "key": "E",
+      "statement": "No COBIT 2019, o domínio EDM (Evaluate, Direct and Monitor) é de gestão, enquanto os domínios APO, BAI, DSS e MEA são de governança.",
+      "justification": "Falso (invertido). O EDM é o domínio de GOVERNANÇA; APO, BAI, DSS e MEA compõem a GESTÃO.",
+      "source": "COBIT 2019 — governança (EDM) x gestão (APO/BAI/DSS/MEA)"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i6",
+      "subtopic": "ITIL — incidente x problema",
+      "key": "C",
+      "statement": "No ITIL 4, o gerenciamento de incidentes visa restaurar o serviço o mais rápido possível, ao passo que o gerenciamento de problemas busca a causa-raiz para evitar recorrências.",
+      "justification": "Correto. Incidente = restabelecer serviço; problema = eliminar a causa-raiz.",
+      "source": "ITIL 4 — práticas de incidente e problema"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i7",
+      "subtopic": "Scrum — papéis",
+      "key": "E",
+      "statement": "No Scrum, o Scrum Master é o responsável por priorizar o backlog do produto e maximizar o valor entregue ao negócio.",
+      "justification": "Falso. Priorizar o Product Backlog e maximizar o valor é responsabilidade do Product Owner; o Scrum Master facilita o processo e remove impedimentos.",
+      "source": "Scrum Guide — responsabilidades (PO x SM)"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i8",
+      "subtopic": "Kanban",
+      "key": "C",
+      "statement": "O Kanban enfatiza a visualização do fluxo de trabalho e a limitação do trabalho em progresso (WIP) para reduzir gargalos e aumentar a vazão.",
+      "justification": "Correto. Visualizar o fluxo e limitar o WIP são práticas centrais do Kanban.",
+      "source": "Método Kanban — WIP e fluxo"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i9",
+      "subtopic": "COBIT x ITIL",
+      "key": "E",
+      "statement": "O COBIT 2019 é um framework de gerenciamento de serviços de TI no nível operacional, enquanto o ITIL é voltado exclusivamente à governança corporativa de TI.",
+      "justification": "Falso (focos trocados). O COBIT trata de governança e gestão corporativa de TI; o ITIL foca o gerenciamento de serviços de TI (mais operacional).",
+      "source": "COBIT (governança/gestão) x ITIL (serviços)"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i10",
+      "subtopic": "Extreme Programming (XP)",
+      "key": "C",
+      "statement": "A Programação Extrema (XP) preconiza práticas como programação em par, integração contínua e desenvolvimento orientado a testes (TDD).",
+      "justification": "Correto. Pair programming, CI e TDD são práticas centrais do XP.",
+      "source": "Métodos ágeis — Extreme Programming"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i11",
+      "subtopic": "ITIL — certificação",
+      "key": "E",
+      "statement": "O ITIL 4 certifica organizações (e não pessoas) quanto à maturidade de seus processos de gerenciamento de serviços.",
+      "justification": "Falso. O ITIL certifica PESSOAS (profissionais); não há certificação ITIL da organização.",
+      "source": "ITIL 4 — esquema de certificação (pessoas)"
+    },
+    {
+      "bloco": "Gestão de TI",
+      "id": "gestao-ti-i12",
+      "subtopic": "ágil e DevOps",
+      "key": "C",
+      "statement": "Métodos ágeis e DevOps são complementares: a agilidade foca a entrega iterativa de valor, e o DevOps integra desenvolvimento e operações para acelerar e estabilizar as entregas.",
+      "justification": "Correto. Ágil e DevOps se reforçam — iteração de valor + integração dev/ops e automação.",
+      "source": "Ágil e DevOps — complementaridade"
     }
   ],
   "state": [
