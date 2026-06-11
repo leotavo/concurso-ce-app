@@ -14,10 +14,7 @@ INVARIANTE: validate() trava o gate (ver app/js/data.js:36). SystemExit(1) se fa
 USO: python direito_const_seed.py --dry-run | --append-to items.json  (rode de app/data/)
 """
 
-import argparse
-import json
-import sys
-from collections import Counter
+import seed_common
 
 BLOCO = "Direito Constitucional"
 
@@ -169,71 +166,11 @@ def build():
     return [dict(bloco=BLOCO, **it) for it in ITEMS]
 
 
-def validate(items):
-    """Invariante executável — espelha app/js/data.js:36 e trava o gate."""
-    erros, vistos = [], set()
-    for i, it in enumerate(items):
-        rot = it.get("id") or f"#{i}"
-        for campo in ("id", "bloco", "subtopic", "statement", "key", "justification"):
-            if not it.get(campo):
-                erros.append(f"{rot}: campo obrigatório ausente/vazio: {campo}")
-        if it.get("key") not in ("C", "E"):
-            erros.append(f"{rot}: key inválida ({it.get('key')!r}); deve ser 'C' ou 'E'")
-        if it.get("bloco") != BLOCO:
-            erros.append(f"{rot}: bloco {it.get('bloco')!r} != {BLOCO!r}")
-        if not it.get("source"):
-            erros.append(f"{rot}: sem `source` (quarentena de evidência exige fundamento)")
-        if it.get("id") in vistos:
-            erros.append(f"{rot}: id duplicado")
-        vistos.add(it.get("id"))
-    if erros:
-        print("INVARIANTE VIOLADA — gate travado:", file=sys.stderr)
-        for e in erros:
-            print(f"  ✗ {e}", file=sys.stderr)
-        raise SystemExit(1)
-    return items
-
-
 def main():
-    ap = argparse.ArgumentParser(description="Banco curado C/E — bloco Direito Constitucional.")
-    ap.add_argument("--out", default="-", help="arquivo de saída (padrão: stdout)")
-    ap.add_argument("--append-to", metavar="ITEMS_JSON",
-                    help="anexa a um items.json existente (idempotente por id)")
-    ap.add_argument("--dry-run", action="store_true", help="valida e resume; nada é salvo")
-    args = ap.parse_args()
-
-    items = validate(build())
-    dist = Counter(it["key"] for it in items)
-    print(f"  {len(items)} itens válidos — bloco {BLOCO!r} "
-          f"(C={dist['C']}, E={dist['E']})", file=sys.stderr)
-
-    if args.dry_run:
-        print("  --dry-run: invariante OK, nada salvo.", file=sys.stderr)
-        return
-
-    if args.append_to:
-        try:
-            with open(args.append_to, encoding="utf-8") as f:
-                existing = json.load(f)
-            existing_ids = {it["id"] for it in existing}
-            novos = [it for it in items if it["id"] not in existing_ids]
-            merged = existing + novos
-            print(f"  +{len(novos)} novos itens ({len(existing)} existentes "
-                  f"→ {len(merged)} total)", file=sys.stderr)
-            out_data = merged
-        except FileNotFoundError:
-            out_data = items
-    else:
-        out_data = items
-
-    out_json = json.dumps(out_data, ensure_ascii=False, indent=2)
-    out_path = args.append_to if (args.append_to and args.out == "-") else args.out
-    if out_path == "-":
-        print(out_json)
-    else:
-        with open(out_path, "w", encoding="utf-8") as f:
-            f.write(out_json)
-        print(f"  Salvo em {out_path}", file=sys.stderr)
+    seed_common.run_cli(
+        BLOCO, build(),
+        "Banco curado C/E — bloco Direito Constitucional.",
+    )
 
 
 if __name__ == "__main__":
