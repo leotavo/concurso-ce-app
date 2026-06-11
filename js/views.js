@@ -19,6 +19,42 @@
   function shorten(s, n) { s = String(s); n = n || 32; return s.length > n ? s.slice(0, n - 1) + '…' : s; }
   function kpi(label, value) { return '<div class="kpi"><div class="v">' + esc(value) + '</div><div class="l">' + esc(label) + '</div></div>'; }
 
+  // ---------- filtro de fonte de questões ----------
+  // Cada item tem `source`: dict {concurso:...} (provas reais/ENEM) ou string (curado).
+  var FONTE_KEY = 'concurso:fonte';
+  function concursoOf(it) { return (it && it.source && typeof it.source === 'object') ? it.source.concurso : null; }
+  var FONTES = [
+    { id: 'todas',  label: 'Todas as fontes',         test: function () { return true; } },
+    { id: 'reais',  label: 'Provas reais (TCU 2025)', test: function (it) { var c = concursoOf(it); return c === 'TCU25AUFC' || c === 'TCU25TEFC'; } },
+    { id: 'aufc',   label: 'TCU AUFC 2025 (alvo)',    test: function (it) { return concursoOf(it) === 'TCU25AUFC'; } },
+    { id: 'tefc',   label: 'TCU TEFC 2025',           test: function (it) { return concursoOf(it) === 'TCU25TEFC'; } },
+    { id: 'enem',   label: 'ENEM',                    test: function (it) { return /^ENEM/.test(concursoOf(it) || ''); } },
+    { id: 'curado', label: 'Curado (sintético)',      test: function (it) { return !concursoOf(it); } }
+  ];
+  function fonteDef(id) { for (var i = 0; i < FONTES.length; i++) if (FONTES[i].id === id) return FONTES[i]; return FONTES[0]; }
+  function getFonte() { try { return localStorage.getItem(FONTE_KEY) || 'todas'; } catch (e) { return 'todas'; } }
+  function setFonte(id) { try { localStorage.setItem(FONTE_KEY, id); } catch (e) {} }
+  function filterByFonte(arr) { return arr.filter(fonteDef(getFonte()).test); }
+  function fonteCount(id) {
+    var t = fonteDef(id).test, items = (App.ctx && App.ctx.items) || [], n = 0;
+    for (var i = 0; i < items.length; i++) if (t(items[i])) n++;
+    return n;
+  }
+  function fonteBar() {
+    var cur = getFonte();
+    var opts = FONTES.map(function (f) {
+      return '<option value="' + f.id + '"' + (f.id === cur ? ' selected' : '') + '>' +
+        esc(f.label) + ' · ' + fonteCount(f.id) + '</option>';
+    }).join('');
+    return '<div class="fonte-bar" style="display:flex;align-items:center;gap:8px;margin:10px 0">' +
+      '<label class="muted" style="font-size:13px;white-space:nowrap">📚 Fonte</label>' +
+      '<select data-fonte style="flex:1">' + opts + '</select></div>';
+  }
+  function wireFonte(root, after) {
+    var sel = root.querySelector('[data-fonte]');
+    if (sel) sel.addEventListener('change', function () { setFonte(sel.value); toast('Fonte: ' + fonteDef(sel.value).label); if (after) after(); });
+  }
+
   function toast(msg) {
     var t = document.createElement('div'); t.className = 'toast'; t.textContent = msg;
     document.body.appendChild(t);
@@ -98,10 +134,12 @@
       '<section class="kpis">' + kpi('% de domínio', dom + '%') + kpi('Na fila', String(qsize)) +
       kpi('Próximo', nextA ? esforcoEmoji(nextA.esforco) + ' ' + shorten(nextA.atom, 16) : '—') + '</section>' +
       '<button class="btn primary big" data-next>▶ Próximo bloco</button>' +
+      fonteBar() +
       '<h2 class="section-title">Mapa de domínio · ' + App.ctx.blocos.length + ' blocos</h2>' +
       '<section class="heatmap">' + cells + '</section>';
 
     root.querySelector('[data-next]').addEventListener('click', App.app.proximoBloco);
+    wireFonte(root, function () { dashboard(root); });
     Array.prototype.forEach.call(root.querySelectorAll('.cell'), function (c) {
       c.addEventListener('click', function () { App.app.go('#/lista/' + encodeURIComponent(c.getAttribute('data-bloco'))); });
     });
@@ -160,7 +198,7 @@
   var mount = null;
 
   function pickItems(bloco) {
-    var arr = (App.ctx.itemsByBloco[bloco] || []).slice();
+    var arr = filterByFonte((App.ctx.itemsByBloco[bloco] || []).slice());
     for (var i = arr.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
     return arr.slice(0, 5);
   }
@@ -206,7 +244,11 @@
   }
 
   function evalPhase() {
-    if (!session.items.length) return fallbackPanel();
+    if (!session.items.length) {
+      var total = (App.ctx.itemsByBloco[session.atom.bloco] || []).length;
+      if (total > 0 && getFonte() !== 'todas') return fonteVaziaPanel(total);
+      return fallbackPanel();
+    }
     var items = session.items.map(function (it, idx) {
       var graded = session.graded, ans = session.answers[it.id];
       var cls = 'item' + (graded ? (ans === it.key ? ' correct' : ' wrong') : '');
@@ -242,6 +284,12 @@
       '<button class="btn" data-aplicar="dash">Aplicar e voltar ao painel</button></div></div>';
   }
 
+  function fonteVaziaPanel(total) {
+    return '<div class="card"><strong>Nenhum item da fonte “' + esc(fonteDef(getFonte()).label) + '” neste bloco.</strong>' +
+      '<p class="muted">Este bloco tem ' + total + ' item(ns) em outras fontes. Troque a fonte para treiná-lo.</p>' +
+      '<div class="btn-row"><button class="btn sm primary" data-fonte-todas>📚 Usar todas as fontes</button></div></div>';
+  }
+
   function fallbackPanel() {
     return '<div class="card"><strong>Sem itens C/E neste bloco.</strong>' +
       '<p class="muted">Use um destes caminhos para avaliar e registrar:</p>' +
@@ -266,6 +314,7 @@
     var $ = function (sel) { return mount.querySelector(sel); };
     var $$ = function (sel) { return mount.querySelectorAll(sel); };
     var back = $('[data-back]'); if (back) back.addEventListener('click', function () { session = null; App.app.go('#/dash'); });
+    var ft = $('[data-fonte-todas]'); if (ft) ft.addEventListener('click', function () { setFonte('todas'); session.items = pickItems(session.atom.bloco); renderRunner(); });
 
     var resumoBtn = $('[data-resumo]');
     if (resumoBtn) resumoBtn.addEventListener('click', function () {
@@ -346,6 +395,8 @@
       '<button class="btn sm' + (theme === 'light' ? ' primary' : '') + '" data-theme-set="light">☀️ Claro</button>' +
       '<button class="btn sm' + (theme === 'dark' ? ' primary' : '') + '" data-theme-set="dark">🌙 Escuro</button></div></div>' +
 
+      '<div class="card"><strong>Fonte das questões</strong><p class="muted">Filtra quais itens entram na avaliação — treine só com provas reais TCU 2025, só o exame-alvo (AUFC), ou tudo.</p>' + fonteBar() + '</div>' +
+
       '<div class="card"><strong>LLM</strong><p class="muted">Padrão: modo manual (gera prompt para copiar/colar). Chaves ficam só neste navegador, nunca são versionadas.</p>' +
       '<label class="field">Provedor</label>' +
       '<select data-llm-provider>' +
@@ -365,6 +416,7 @@
       '<input type="file" accept="application/json,.json" data-file style="display:none">' +
       '</div></div>';
 
+    wireFonte(root, function () { config(root); });
     root.querySelector('[data-export]').addEventListener('click', function () {
       download('state.json', App.store.exportJson()); toast('Exportado');
     });
