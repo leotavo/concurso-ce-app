@@ -6275,6 +6275,276 @@ window.__SEED__ = {
       "statement": "Na auditoria financeira, a opinião com ressalva e a opinião adversa são sinônimos, indicando ambas a impossibilidade de o auditor expressar qualquer opinião sobre as demonstrações contábeis.",
       "justification": "Falso. São opiniões distintas: a ressalva aponta distorções relevantes mas não generalizadas; a adversa, distorções relevantes e generalizadas. A impossibilidade de opinar corresponde à abstenção (negativa) de opinião.",
       "source": "ISSAI 200 — modalidades de opinião do auditor"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i1",
+      "subtopic": "modelo IaaS",
+      "key": "C",
+      "statement": "No modelo IaaS, o provedor gerencia a infraestrutura física e a camada de virtualização, enquanto o cliente responde pelo sistema operacional, middleware e aplicações.",
+      "justification": "Correto. No IaaS a fronteira de responsabilidade fica na virtualização: o cliente assume do SO para cima.",
+      "source": "NIST SP 800-145 — modelos de serviço (IaaS)"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i2",
+      "subtopic": "modelo SaaS",
+      "key": "E",
+      "statement": "No SaaS, cabe ao cliente gerenciar e atualizar o sistema operacional e o runtime sobre os quais a aplicação é executada.",
+      "justification": "Falso. No SaaS o provedor gerencia toda a pilha até a aplicação; o cliente apenas a utiliza e configura dados/acessos.",
+      "source": "NIST SP 800-145 — modelos de serviço (SaaS)"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i3",
+      "subtopic": "elasticidade",
+      "key": "C",
+      "statement": "A elasticidade rápida é a capacidade de provisionar e liberar recursos de forma automática conforme a demanda, ajustando a capacidade em ambos os sentidos.",
+      "justification": "Correto. É uma das características essenciais da nuvem segundo o NIST (rapid elasticity).",
+      "source": "NIST SP 800-145 — características essenciais"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i4",
+      "subtopic": "características essenciais (NIST)",
+      "key": "E",
+      "statement": "Segundo o NIST, o autosserviço sob demanda e o amplo acesso à rede não constituem características essenciais da computação em nuvem.",
+      "justification": "Falso. As cinco características essenciais do NIST são justamente autosserviço sob demanda, amplo acesso à rede, agrupamento de recursos, elasticidade rápida e serviço medido.",
+      "source": "NIST SP 800-145 — cinco características essenciais"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i5",
+      "subtopic": "serverless / FaaS",
+      "key": "C",
+      "statement": "Em uma arquitetura serverless (FaaS), o código é executado em resposta a eventos, com o provedor gerenciando a alocação de recursos e cobrando pelo consumo efetivo de execução.",
+      "justification": "Correto. Serverless abstrai o servidor e adota cobrança por uso/execução, com escalonamento gerenciado pelo provedor.",
+      "source": "Arquitetura serverless / FaaS"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i6",
+      "subtopic": "contêineres vs VMs",
+      "key": "E",
+      "statement": "Contêineres e máquinas virtuais são equivalentes, pois ambos incluem um sistema operacional convidado completo e não compartilham o kernel do host.",
+      "justification": "Falso. Contêineres compartilham o kernel do host e não carregam um SO convidado completo; isso os torna mais leves que as VMs.",
+      "source": "Contêineres (compartilham kernel) x máquinas virtuais"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i7",
+      "subtopic": "responsabilidade compartilhada",
+      "key": "C",
+      "statement": "No modelo de responsabilidade compartilhada, a segurança 'da' nuvem (infraestrutura) cabe ao provedor, e a segurança 'na' nuvem (dados, configurações e gestão de acessos) cabe ao cliente.",
+      "justification": "Correto. É a divisão clássica de responsabilidades entre provedor e cliente.",
+      "source": "Modelo de responsabilidade compartilhada"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i8",
+      "subtopic": "Zero Trust",
+      "key": "E",
+      "statement": "O modelo Zero Trust pressupõe que o tráfego originado dentro do perímetro da rede corporativa é inerentemente confiável e dispensa verificação.",
+      "justification": "Falso. O Zero Trust nega a confiança implícita ('never trust, always verify'), exigindo verificação contínua independentemente da origem do tráfego.",
+      "source": "NIST SP 800-207 — Zero Trust Architecture"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i9",
+      "subtopic": "IaC (Terraform)",
+      "key": "C",
+      "statement": "A Infraestrutura como Código (IaC), com ferramentas como o Terraform, descreve recursos de forma declarativa e versionável, favorecendo provisionamento reproduzível e idempotente.",
+      "justification": "Correto. IaC declarativa permite versionar e reaplicar a configuração com resultado idempotente.",
+      "source": "Infraestrutura como Código (IaC) / Terraform"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i10",
+      "subtopic": "CI/CD — delivery vs deployment",
+      "key": "E",
+      "statement": "Na pipeline de CI/CD, a Entrega Contínua (Continuous Delivery) implica obrigatoriamente a implantação automática de toda alteração diretamente em produção, sem qualquer aprovação.",
+      "justification": "Falso. Isso descreve a Implantação Contínua (Continuous Deployment). A Entrega Contínua deixa a versão pronta para deploy, admitindo uma aprovação/gate manual.",
+      "source": "CI/CD — Continuous Delivery x Continuous Deployment"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i11",
+      "subtopic": "FinOps",
+      "key": "C",
+      "statement": "FinOps é a prática de gestão financeira da nuvem que promove responsabilização sobre custos e colaboração entre engenharia, finanças e negócio para otimizar o gasto.",
+      "justification": "Correto. FinOps integra times para dar visibilidade e accountability ao custo de nuvem.",
+      "source": "FinOps Foundation — princípios"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i12",
+      "subtopic": "data lake",
+      "key": "E",
+      "statement": "Um data lake armazena exclusivamente dados estruturados modelados previamente em esquema (schema-on-write), não comportando dados brutos não estruturados.",
+      "justification": "Falso. O data lake adota schema-on-read e armazena dados brutos estruturados, semiestruturados e não estruturados; o schema-on-write é típico do data warehouse.",
+      "source": "Data lake (schema-on-read) x data warehouse"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i13",
+      "subtopic": "balanceamento de carga",
+      "key": "C",
+      "statement": "O balanceamento de carga distribui as requisições entre múltiplas instâncias, aumentando a disponibilidade e viabilizando a escalabilidade horizontal (scale out).",
+      "justification": "Correto. Distribuir carga entre réplicas sustenta alta disponibilidade e o crescimento horizontal.",
+      "source": "Balanceamento de carga / escalabilidade horizontal"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i14",
+      "subtopic": "multicloud",
+      "key": "C",
+      "statement": "A estratégia multicloud consiste no uso de serviços de mais de um provedor de nuvem pública, podendo reduzir a dependência de fornecedor (vendor lock-in) ao custo de maior complexidade operacional.",
+      "justification": "Correto. Multicloud mitiga lock-in e aumenta resiliência, porém eleva a complexidade de gestão e integração.",
+      "source": "Estratégia multicloud — trade-offs"
+    },
+    {
+      "bloco": "Computação em Nuvem",
+      "id": "nuvem-i15",
+      "subtopic": "nuvem no governo federal",
+      "key": "E",
+      "statement": "A computação em nuvem no governo federal brasileiro é vedada por norma para qualquer dado público, inexistindo regulamentação que discipline a contratação de serviços de nuvem pela Administração.",
+      "justification": "Falso. A contratação de nuvem pela Administração é admitida e disciplinada (p. ex. normas da Secretaria de Governo Digital), com requisitos de segurança e classificação da informação.",
+      "source": "IN SGD/ME — contratação de nuvem no governo federal"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i1",
+      "subtopic": "classificação da Constituição",
+      "key": "C",
+      "statement": "Quanto à estabilidade, a Constituição de 1988 é rígida, pois exige processo legislativo mais solene e dificultoso para sua alteração do que o exigido para as leis comuns.",
+      "justification": "Correto. A CF/88 é rígida (não imutável): admite emenda, mas por rito mais árduo (art. 60).",
+      "source": "CF/88, art. 60 — rigidez constitucional"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i2",
+      "subtopic": "poder constituinte",
+      "key": "E",
+      "statement": "O poder constituinte derivado reformador é inicial, ilimitado e incondicionado, não se sujeitando a limitações impostas pela Constituição.",
+      "justification": "Falso. Essas são características do poder constituinte ORIGINÁRIO. O derivado reformador é instituído, limitado e condicionado (limites materiais, circunstanciais e formais).",
+      "source": "Teoria do poder constituinte (originário x derivado)"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i3",
+      "subtopic": "fundamentos da República (art. 1º)",
+      "key": "C",
+      "statement": "São fundamentos da República Federativa do Brasil, entre outros, a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político.",
+      "justification": "Correto. Rol do art. 1º da CF/88 (mnemônico SO-CI-DI-VA-PLU).",
+      "source": "CF/88, art. 1º"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i4",
+      "subtopic": "princípios das relações internacionais",
+      "key": "E",
+      "statement": "A prevalência dos direitos humanos e a defesa da paz são fundamentos da República inscritos no art. 1º, que regem a organização interna do Estado brasileiro.",
+      "justification": "Falso. São PRINCÍPIOS que regem o Brasil nas RELAÇÕES INTERNACIONAIS (art. 4º), não fundamentos do art. 1º.",
+      "source": "CF/88, art. 4º (relações internacionais)"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i5",
+      "subtopic": "remédios constitucionais — HC e HD",
+      "key": "C",
+      "statement": "O habeas corpus tutela a liberdade de locomoção ameaçada por ilegalidade ou abuso de poder; o habeas data assegura o conhecimento ou a retificação de informações pessoais constantes de registros de entidades governamentais ou de caráter público.",
+      "justification": "Correto. HC protege o ir e vir (art. 5º, LXVIII); HD trata de informações pessoais do impetrante (art. 5º, LXXII).",
+      "source": "CF/88, art. 5º, LXVIII e LXXII"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i6",
+      "subtopic": "mandado de segurança (residual)",
+      "key": "E",
+      "statement": "O mandado de segurança é o remédio cabível para proteger direito líquido e certo amparado por habeas corpus ou habeas data.",
+      "justification": "Falso. O MS tem caráter residual: cabe para proteger direito líquido e certo NÃO amparado por habeas corpus ou habeas data (art. 5º, LXIX).",
+      "source": "CF/88, art. 5º, LXIX"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i7",
+      "subtopic": "mandado de injunção",
+      "key": "C",
+      "statement": "O mandado de injunção é cabível sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania.",
+      "justification": "Correto. É a hipótese do art. 5º, LXXI, da CF/88 (síndrome de inefetividade por omissão regulamentadora).",
+      "source": "CF/88, art. 5º, LXXI"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i8",
+      "subtopic": "cláusulas pétreas",
+      "key": "E",
+      "statement": "A forma federativa de Estado pode ser objeto de deliberação de proposta de emenda tendente a aboli-la, desde que aprovada por três quintos dos membros das Casas do Congresso.",
+      "justification": "Falso. A forma federativa é cláusula pétrea: não será sequer objeto de deliberação a PEC tendente a aboli-la (art. 60, §4º, I).",
+      "source": "CF/88, art. 60, §4º, I"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i9",
+      "subtopic": "princípios da Administração (art. 37)",
+      "key": "C",
+      "statement": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do DF e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+      "justification": "Correto. É o caput do art. 37 da CF/88 (princípios LIMPE).",
+      "source": "CF/88, art. 37, caput"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i10",
+      "subtopic": "separação de poderes",
+      "key": "E",
+      "statement": "Vigora no Brasil a separação absoluta de Poderes, sendo vedado a qualquer Poder o exercício de funções típicas de outro.",
+      "justification": "Falso. A separação é flexível, com freios e contrapesos: cada Poder exerce funções típicas e também funções atípicas dos demais (ex.: o Legislativo julga e administra).",
+      "source": "CF/88, art. 2º — separação flexível (freios e contrapesos)"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i11",
+      "subtopic": "controle difuso",
+      "key": "C",
+      "statement": "No controle difuso, qualquer juiz ou tribunal pode reconhecer, no caso concreto e de forma incidental, a inconstitucionalidade de norma, produzindo efeitos, em regra, entre as partes (inter partes).",
+      "justification": "Correto. O controle difuso é incidental e, em regra, de efeitos inter partes.",
+      "source": "Controle difuso de constitucionalidade"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i12",
+      "subtopic": "controle concentrado (ADI)",
+      "key": "E",
+      "statement": "Na ação direta de inconstitucionalidade, a declaração de inconstitucionalidade pelo STF produz, em regra, efeitos apenas entre as partes e a partir do trânsito em julgado (ex nunc).",
+      "justification": "Falso. Em regra, a decisão em ADI tem eficácia contra todos (erga omnes) e efeitos retroativos (ex tunc), admitida a modulação temporal pelo STF.",
+      "source": "Lei 9.868/99; controle concentrado (erga omnes / ex tunc)"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i13",
+      "subtopic": "Ministério Público",
+      "key": "C",
+      "statement": "O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.",
+      "justification": "Correto. É a definição do art. 127, caput, da CF/88.",
+      "source": "CF/88, art. 127, caput"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i14",
+      "subtopic": "anterioridade tributária",
+      "key": "E",
+      "statement": "Pelo princípio da anterioridade, todo tributo só pode ser cobrado no exercício financeiro seguinte ao da publicação da lei que o instituiu ou aumentou, sem qualquer exceção.",
+      "justification": "Falso. Há exceções constitucionais (p. ex. II, IE, IPI, IOF e empréstimo compulsório por guerra/calamidade), exigíveis de imediato.",
+      "source": "CF/88, art. 150, III, 'b', e §1º (exceções)"
+    },
+    {
+      "bloco": "Direito Constitucional",
+      "id": "dirconst-i15",
+      "subtopic": "EC 103/2019",
+      "key": "C",
+      "statement": "A Emenda Constitucional nº 103/2019 promoveu a reforma da Previdência, estabelecendo, entre outras mudanças, idade mínima para aposentadoria no Regime Geral e nos regimes próprios de previdência social.",
+      "justification": "Correto. A EC 103/2019 instituiu, em regra, idade mínima e novas regras de cálculo e transição.",
+      "source": "EC 103/2019 — Reforma da Previdência"
     }
   ],
   "state": [
