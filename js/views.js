@@ -228,7 +228,7 @@
 
     var action = session.graded ? resultBlock() :
       '<button class="btn primary big" data-corrigir>Corrigir</button>';
-    return '<h2 class="section-title">Avaliação · ' + session.items.length + ' itens (sem gabarito)</h2>' +
+    return '<h2 class="section-title">Avaliação · ' + session.items.length + ' itens · responda sem ver o gabarito</h2>' +
       items + action + openResponseBlock();
   }
 
