@@ -7526,6 +7526,982 @@ window.__SEED__ = {
       "statement": "Métodos ágeis e DevOps são complementares: a agilidade foca a entrega iterativa de valor, e o DevOps integra desenvolvimento e operações para acelerar e estabilizar as entregas.",
       "justification": "Correto. Ágil e DevOps se reforçam — iteração de valor + integração dev/ops e automação.",
       "source": "Ágil e DevOps — complementaridade"
+    },
+    {
+      "id": "aufc25-104",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 104 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O processo de hardening para controladores de domínio (domain controllers — DC) envolve uma abordagem em várias camadas na adoção de medidas de segurança contra ataques cibernéticos, como, por exemplo, a aplicação de autenticação multifator (multifactor authenticator — MFA) para todos os acessos administrativos aos DC e a remoção de serviços que não sejam essenciais, reduzindo a superfície de ataque.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 104. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 104
+      }
+    },
+    {
+      "id": "aufc25-107",
+      "bloco": "Infraestrutura de TI",
+      "subtopic": "questão 107 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em relação ao modelo OSI, o IPv6 atua diretamente na camada de transporte que gerencia o transporte de dados entre as aplicações, garantindo a entrega confiável dos dados, sem erros, pois os divide em segmentos (com protocolos como TCP e UDP).",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 107. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 107
+      }
+    },
+    {
+      "id": "aufc25-108",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 108 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Na ITIL v4, o propósito do gerenciamento de incidente é reduzir a probabilidade e o impacto de incidentes, por meio da identificação das causas reais e potenciais de incidentes e do gerenciamento de soluções alternativas e erros conhecidos.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 108. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 108
+      }
+    },
+    {
+      "id": "aufc25-109",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 109 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Com escopo abrangente que inclui todos os ativos físicos e lógicos da organização, o CMDB atende ao princípio foco no valor da ITIL v4, e a utilização de um número maior de itens de configuração (IC) garante continuamente uma análise de impacto mais detalhada e exata.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 109. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 109
+      }
+    },
+    {
+      "id": "aufc25-110",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 110 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em uma aplicação de e-commerce, convém utilizar a estratégia de federação dos dados em CMDB para serviços como pedidos, pagamentos e autenticação, pois replicar dados em um repositório centralizado melhora a precisão e reduz a latência na manutenção dos itens de configuração voláteis.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 110. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 110
+      }
+    },
+    {
+      "id": "aufc25-112",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 112 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Na ITIL v4, a arquitetura de valor do SVS (service value system) demonstra como os componentes e as atividades de uma organização interagem para criar valor, sendo tais elementos configuráveis, de maneira flexível, para otimizar o alinhamento com as realidades de serviço e a integração dos recursos organizacionais.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 112. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 112
+      }
+    },
+    {
+      "id": "aufc25-114",
+      "bloco": "Infraestrutura de TI",
+      "subtopic": "questão 114 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No serviço REST, para que o servidor responda adequadamente, ele precisa armazenar o estado da sessão do cliente entre suas requisições.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 114. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 114
+      }
+    },
+    {
+      "id": "aufc25-115",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 115 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Bancos de dados relacionais utilizam tabelas bidimensionais, e o MongoDB representa os dados em formato JSON ou XML.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 115. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 115
+      }
+    },
+    {
+      "id": "aufc25-116",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 116 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "PolyBase é a ferramenta que permite ao Microsoft SQL Server consultar fontes externas como se os dados estivessem armazenados localmente.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 116. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 116
+      }
+    },
+    {
+      "id": "aufc25-117",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 117 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Como data warehouse é não volátil, a etapa intermediária do ETL deve efetuar todos os tratamentos necessários nos dados para melhorar a sua qualidade.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 117. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 117
+      }
+    },
+    {
+      "id": "aufc25-118",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 118 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A construção de um data mesh parte do princípio de propriedade de domínio, conforme o qual as equipes de cada domínio assumem a responsabilidade por seus dados.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 118. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 118
+      }
+    },
+    {
+      "id": "aufc25-119",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 119 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O pipeline de CI/CD consiste em duas etapas sequenciais: implantação rápida em produção e posterior integração com os demais serviços.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 119. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 119
+      }
+    },
+    {
+      "id": "aufc25-120",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 120 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Data warehouse e data lake armazenam dados em seu formato original, porém o data lake, diferentemente do data warehouse, acessa bases externas a uma organização.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 120. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 120
+      }
+    },
+    {
+      "id": "aufc25-121",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 121 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A governança de dados está relacionada à prevenção de eventos de risco, incluindo a mitigação da reincidência de incidentes já ocorridos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 121. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 121
+      }
+    },
+    {
+      "id": "aufc25-123",
+      "bloco": "Engenharia de Dados",
+      "subtopic": "questão 123 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A equipe da governança de dados de uma organização deve estabelecer políticas e diretrizes corporativas para governança dos dados, enquanto cabe à alta administração a atribuição de papéis e responsabilidades.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 123. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 123
+      }
+    },
+    {
+      "id": "aufc25-124",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 124 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Na arquitetura PaaS (Platform as a Service) da computação em nuvem, o provedor é o responsável pelos recursos de sistema operacional e pelas aplicações.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 124. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 124
+      }
+    },
+    {
+      "id": "aufc25-125",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 125 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No fluxo padrão do Serverless Framework Dashboard CI/CD, as branch deployments permitem que cada commit em uma branch configurada do repositório GitHub seja implantado automaticamente em um stage associado.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 125. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 125
+      }
+    },
+    {
+      "id": "aufc25-128",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 128 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A decodificação de um JWT envolve transformar o header e o payload em um formato compacto e seguro para URLs, de maneira a permitir que qualquer pessoa leia essas partes sem precisar de uma chave.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 128. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 128
+      }
+    },
+    {
+      "id": "aufc25-132",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 132 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No DevSecOps, a execução de varreduras automatizadas de segurança é premissa fundamental do pipeline de desenvolvimento e deve ocorrer de forma integrada e contínua ao longo de todo o ciclo de entrega.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 132. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 132
+      }
+    },
+    {
+      "id": "aufc25-135",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 135 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A linguagem Java, ao implementar o conceito de nest, permite o acesso a membros private entre nestmates nativamente pela máquina virtual, dispensando o uso de métodos sintéticos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 135. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 135
+      }
+    },
+    {
+      "id": "aufc25-136",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 136 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No trecho de código a seguir, a implementação individualizada do QualityGate permite que o resultado do estágio Quality Gate 1 não interrompa o pipeline, caso o resultado da análise do SonarQube seja FAILED, e que ele prossiga normalmente para a execução do estágio SonarQube analysis 2.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 136. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 136
+      }
+    },
+    {
+      "id": "aufc25-137",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 137 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Backdoors incorporados a campanhas de malware fileless podem estabelecer canais de comando e controle a partir de código que permanece apenas em memória, utilizando mecanismos nativos do sistema para evitar detecção baseada em arquivos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 137. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 137
+      }
+    },
+    {
+      "id": "aufc25-138",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 138 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em uma arquitetura corporativa que adota SSO via SAML 2.0, o authorization server do fluxo OAuth2 atua como identity provider responsável pela emissão das assertions SAML utilizadas no processo de autenticação entre o usuário e o service provider.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 138. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 138
+      }
+    },
+    {
+      "id": "aufc25-141",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 141 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em arquiteturas corporativas, o uso combinado de um proxy e de um SIEM tem potencial para ampliar a capacidade de detecção de atividades anômalas, uma vez que os registros de navegação tratados pelo proxy podem ser correlacionados pelo SIEM a eventos provenientes de firewalls, IDS e controles de acesso.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 141. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 141
+      }
+    },
+    {
+      "id": "aufc25-142",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 142 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A validação de segurança realizada no cliente é suficiente para eliminar os riscos de injeção em aplicações web baseadas em APIs REST, desde que o tráfego esteja protegido por TLS.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 142. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 142
+      }
+    },
+    {
+      "id": "aufc25-143",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 143 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em um sistema corporativo, a exigência de senha e de código gerado por aplicativo autenticador atende aos requisitos de múltiplos fatores de autenticação, pois combina um fator de conhecimento e um fator de posse.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 143. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 143
+      }
+    },
+    {
+      "id": "aufc25-144",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 144 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O uso de um SIEM devidamente configurado para correlação em tempo real elimina a necessidade de mecanismos de prevenção de um IPS, já que os eventos consolidados permitem bloquear as atividades maliciosas diretamente a partir da análise centralizada.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 144. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 144
+      }
+    },
+    {
+      "id": "aufc25-148",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 148 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em ambientes de nuvem pública, a configuração de controles de acesso baseada em princípio de privilégio mínimo no nível dos serviços gerenciados contribui para reduzir superfícies de ataque.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 148. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 148
+      }
+    },
+    {
+      "id": "aufc25-149",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 149 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em um sistema que utiliza assinatura digital para garantir integridade e autenticidade de documentos, é adequado que a proteção dos dados em trânsito seja apoiada por protocolos como o TLS, enquanto a proteção dos dados em repouso seja realizada por criptografia simétrica.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 149. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 149
+      }
+    },
+    {
+      "id": "aufc25-150",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 150 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em ataques de ARP spoofing, o atacante depende de técnicas de IP spoofing para alterar o mapeamento entre endereços MAC e IP na tabela ARP da vítima.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 150. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 150
+      }
+    },
+    {
+      "id": "aufc25-151",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 151 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Docker e Kubernetes são software intercambiáveis em qualquer ambiente, pois ambos criam, executam e orquestram contêineres de forma idêntica.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 151. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 151
+      }
+    },
+    {
+      "id": "aufc25-152",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 152 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em arquiteturas serverless, operam servidores físicos, porém a gestão da infraestrutura — incluídos o provisionamento, a manutenção e a escalabilidade — é totalmente abstraída dos desenvolvedores, que focam exclusivamente a lógica da aplicação, permitindo rápida adaptação a demandas variáveis, sem preocupações com recursos subjacentes.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 152. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 152
+      }
+    },
+    {
+      "id": "aufc25-153",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 153 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Na arquitetura Zero Trust, usuários conectados por VPN corporativa são tratados como confiáveis por padrão, uma vez que, nesse modelo, a confiança é eliminada independentemente da origem da conexão, incluído o perímetro da rede interna, exigindo-se autenticação contínua e validação de acesso a cada recurso.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 153. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 153
+      }
+    },
+    {
+      "id": "aufc25-154",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 154 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O modelo RBAC não é eficaz para a implementação do princípio do menor privilégio, pois suas funções tendem a conceder permissões amplas e não limitam o acesso somente ao necessário para tarefas específicas, o que compromete a segurança em ambientes de computação em nuvem.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 154. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 154
+      }
+    },
+    {
+      "id": "aufc25-155",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 155 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A prática de FinOps combina pessoas, processos e tecnologias para fornecer visibilidade detalhada e em tempo real dos custos em ambientes de nuvem, possibilitando o controle financeiro eficaz e a tomada de decisão baseada em dados precisos, o que promove a otimização contínua dos gastos e a gestão alinhada às necessidades estratégicas do negócio.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 155. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 155
+      }
+    },
+    {
+      "id": "aufc25-156",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 156 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A abordagem CI/CD visa otimizar e acelerar o ciclo de vida do desenvolvimento de software, combinando a integração automática e frequente de alterações ao repositório por meio da integração contínua, com processos automatizados de testes, entrega e implantação que conduzem a mudanças no ambiente de produção, assegurando agilidade e qualidade.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 156. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 156
+      }
+    },
+    {
+      "id": "aufc25-157",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 157 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A alta disponibilidade em ambientes de nuvem é obtida suficientemente com o uso de múltiplas zonas de disponibilidade dentro de um mesmo data center, sem necessidade de replicação geográfica de dados ou de componentes de sistema.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 157. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 157
+      }
+    },
+    {
+      "id": "aufc25-158",
+      "bloco": "Infraestrutura de TI",
+      "subtopic": "questão 158 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No armazenamento orientado a objetos, cada informação é organizada como uma unidade autônoma acompanhada de metadados, sendo tal abordagem indicada para grandes volumes de dados não estruturados, como imagens, vídeos, logs e backups.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 158. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 158
+      }
+    },
+    {
+      "id": "aufc25-160",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 160 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Arquiteturas multicloud caracterizam-se pelo uso simultâneo de serviços de nuvens públicas de diferentes provedores, o que permite maior flexibilidade operacional e reduz a dependência de um único fornecedor.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 160. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 160
+      }
+    },
+    {
+      "id": "aufc25-161",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 161 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A estratégia lift and shift envolve a reescrita completa das aplicações antes da migração, de modo a serem explorados integralmente os recursos nativos da nuvem, e prioriza a modernização antes da transferência do ambiente.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 161. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 161
+      }
+    },
+    {
+      "id": "aufc25-162",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 162 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O uso de computação em nuvem no governo federal deve obedecer à Lei Geral de Proteção de Dados Pessoais (LGPD), com garantia dos direitos fundamentais de titularidade, guarda de registros das operações de tratamento e adoção de responsabilidades compartilhadas entre órgãos e provedores.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 162. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 162
+      }
+    },
+    {
+      "id": "aufc25-163",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 163 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Explicabilidade e interpretabilidade tratam do desafio de entender como os modelos de aprendizado de máquina funcionam, devido especialmente à natureza de “caixa-preta” de muitos modelos, que pode tornar difícil ou impossível a capacidade de explicar uma previsão ou decisão.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 163. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 163
+      }
+    },
+    {
+      "id": "aufc25-166",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 166 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Emergência é uma propriedade-chave de sistemas multiagentes que deve ser intencionalmente projetada pelo desenvolvedor como parte central do comportamento coletivo desejado para os agentes inteligentes.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 166. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 166
+      }
+    },
+    {
+      "id": "aufc25-169",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 169 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Sistemas multiagentes são adequados para problemas que exigem solução distribuída, autonomia local e coordenação entre entidades independentes, como logística, simulação social e controle de tráfego.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 169. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 169
+      }
+    },
+    {
+      "id": "aufc25-172",
+      "bloco": "Inteligência Artificial",
+      "subtopic": "questão 172 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "MLOps é um conjunto de práticas de engenharia que padronizam, automatizam e monitoram o ciclo de vida de modelos de aprendizado de máquina com o objetivo de garantir reprodutibilidade, escalabilidade, governança e operação contínua dos sistemas de IA.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 172. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 172
+      }
+    },
+    {
+      "id": "aufc25-173",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 173 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A construção de um repositório estruturado de versionamento e governança de modelos é uma prática recomendada em MLOps para garantir rastreabilidade, controle de implantação e execução segura de rollbacks.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 173. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 173
+      }
+    },
+    {
+      "id": "aufc25-177",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 177 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O estudo técnico preliminar pode substituir o termo de referência na contratação de alguns tipos de serviços que envolvam soluções de TI.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 177. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 177
+      }
+    },
+    {
+      "id": "aufc25-178",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 178 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A etapa inicial do processo de contratação de soluções de TI na administração pública consiste na elaboração do termo de referência.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 178. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 178
+      }
+    },
+    {
+      "id": "aufc25-179",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 179 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Denomina-se fábrica de software um modelo de contratação com foco na produção contínua de sistemas e normalmente remunerado por ponto de função.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 179. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 179
+      }
+    },
+    {
+      "id": "aufc25-180",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 180 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No que se refere à contratação sob demanda de software, os direitos patrimoniais do código-fonte desenvolvido devem ser cedidos à administração pública.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 180. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 180
+      }
+    },
+    {
+      "id": "aufc25-181",
+      "bloco": "Computação em Nuvem",
+      "subtopic": "questão 181 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No modelo SaaS (Software as a Service), fica sob a responsabilidade do contratante a gestão de infraestrutura e do sistema operacional no qual o software é executado.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 181. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 181
+      }
+    },
+    {
+      "id": "aufc25-183",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 183 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Acordos de níveis de serviços, também denominados SLA (service level agreement), podem ser utilizados para medição do desempenho de contratos.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 183. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 183
+      }
+    },
+    {
+      "id": "aufc25-184",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 184 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "As sanções administrativas aplicáveis ao responsável por infrações em licitações e contratos incluem advertência, multa, impedimento de licitar e declaração de inidoneidade.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 184. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 184
+      }
+    },
+    {
+      "id": "aufc25-187",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 187 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em regra, para os órgãos da administração pública federal direta, é obrigatória a adoção do pregão na forma eletrônica para a aquisição de bens e contratação de serviços comuns.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 187. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 187
+      }
+    },
+    {
+      "id": "aufc25-188",
+      "bloco": "Segurança da Informação",
+      "subtopic": "questão 188 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "Em geral, sustentabilidade e acessibilidade são temas a serem considerados, espontânea e opcionalmente, pelo fornecedor, todavia, em se tratando de segurança da informação, sua observância é obrigatória.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 188. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 188
+      }
+    },
+    {
+      "id": "aufc25-191",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 191 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No modelo das quatro dimensões do gerenciamento de serviços da ITIL v4, a dimensão “parceiros e fornecedores” é primariamente responsável por garantir que as práticas de gerenciamento sejam adequadamente combinadas e sequenciadas para criar fluxos de valor eficazes, atuando como o ponto focal para a integração de recursos externos e internos necessários à entrega de valor.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 191. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 191
+      }
+    },
+    {
+      "id": "aufc25-194",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 194 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O COBIT 2019 define governança como a responsabilidade de garantir que as necessidades das partes interessadas (stakeholders), as condições e as opções sejam avaliadas para determinar objetivos organizacionais equilibrados e acordados, estabelecendo a direção por meio de priorização e tomada de decisão e monitorando o desempenho e a conformidade com a direção e os objetivos acordados.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 194. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 194
+      }
+    },
+    {
+      "id": "aufc25-195",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 195 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A estrutura do COBIT 2019 estabelece que o objetivo principal da gestão (management) é a avaliação do sistema de governança, enquanto a governança se concentra na realização de atividades para o atingimento dos objetivos da organização e na implementação de soluções acordadas.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 195. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 195
+      }
+    },
+    {
+      "id": "aufc25-196",
+      "bloco": "Engenharia de Software",
+      "subtopic": "questão 196 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "No desenvolvimento orientado a testes (TDD, na sigla em inglês), o ciclo de trabalho segue a ordem vermelho-verderefatorar (red-green-refactor), sendo vermelho a etapa que consiste em escrever o código de produção necessário para que o teste, criado na fase anterior, passe a funcionar corretamente.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 196. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 196
+      }
+    },
+    {
+      "id": "aufc25-198",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 198 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "A reunião diária do scrum (daily scrum) é um evento de inspeção e adaptação obrigatório para a equipe, devendo ser utilizada pelo scrum master como o momento principal para que ele defina as tarefas do dia para cada membro do development team e para que solucione os impedimentos reportados.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 198. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 198
+      }
+    },
+    {
+      "id": "aufc25-200",
+      "bloco": "Gestão de TI",
+      "subtopic": "questão 200 — TCU 2025 AUFC TI (CEBRASPE)",
+      "statement": "O sistema Kanban utiliza como indicador chave de desempenho a métrica lead time, que é o tempo total gasto por uma unidade de trabalho desde o momento de seu compromisso (commitment) até a sua entrega final (delivery), sendo essencial para a previsão e otimização do fluxo de valor.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 200. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25AUFC",
+        "ano": 2025,
+        "cargo": "AUFC-TI",
+        "caderno": "001",
+        "questao": 200
+      }
     }
   ],
   "state": [

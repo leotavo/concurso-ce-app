@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+aufc_parser.py — parser dos itens REAIS da prova TCU 2025 AUFC TI (CEBRASPE),
+com gabarito OFICIAL definitivo. Substitui a via itens_tcu25tefc.json, cuja
+proveniência foi REFUTADA (era de outro exame — o inglês do caderno não bate).
+
+ENTRADAS (texto extraído por `pdftotext -enc UTF-8` em _provas/):
+  - p1_espec.txt : caderno específicos (área 01, AUFC TI), itens 101-200
+  - p4_gab.txt   : gabarito oficial definitivo do caderno 001 (específicos)
+  - p2_basic.txt : caderno básicos CB1, itens 1-100
+  - p5_gab.txt   : gabarito oficial definitivo do caderno CB1
+
+Cada item C/E real recebe `key` do GABARITO OFICIAL (ground truth — M-00).
+Itens anulados (X) são descartados. Classificação por bloco via palavras-chave
+do enunciado (heurística; revisável). ids: aufc25-NNN (sem colisão).
+
+USO:
+  python aufc_parser.py --caderno espec --dry-run      # relatório + amostra
+  python aufc_parser.py --caderno espec --append-to items.json
+"""
+
+import argparse
+import json
+import re
+import sys
+import seed_common
+
+PROVAS = "_provas"
+CONCURSO = "TCU 2025 AUFC TI (CEBRASPE)"
+
+# Classificação por palavra-chave (primeira que casar). Blocos = átomos do app.
+CLASSIF = [
+    (r"\bITIL\b|\bCOBIT\b|gerenciamento de servi|gest[aã]o de servi|scrum\b|kanban", "Gestão de TI"),
+    (r"data warehouse|data lake|data mesh|\bETL\b|governan[çc]a de dados|\bSQL\b|"
+     r"banco de dados|MongoDB|NoSQL|\bParquet\b|PolyBase|modelagem dimensional|"
+     r"data ?mart|business intelligence|\bBI\b", "Engenharia de Dados"),
+    (r"PNL|linguagem natural|multiagente|aprendizado de m[aá]quina|rede neural|"
+     r"intelig[êe]ncia artificial|machine learning|deep learning|\bLLM\b|"
+     r"generativ", "Inteligência Artificial"),
+    (r"contrata[çc]|licita[çc]|14\.133|IN SGD|\bSLA\b|fiscal do contrato|"
+     r"termo de refer[êe]ncia|estudo t[ée]cnico preliminar", "Contratações de TI"),
+    (r"\bnuvem\b|\bcloud\b|multicloud|\bS3\b|\bIaaS\b|\bPaaS\b|\bSaaS\b|serverless|"
+     r"computa[çc][aã]o em nuvem", "Computação em Nuvem"),
+    (r"firewall|\bIDS\b|\bIPS\b|criptografia|\bTLS\b|certificado digital|\bVPN\b|"
+     r"seguran[çc]a da informa|ataque|malware|ISO ?27|autentica[çc]|\bMFA\b|"
+     r"vulnerabilidade|\bSIEM\b|\bPKI\b", "Segurança da Informação"),
+    (r"\bOSPF\b|\bBGP\b|\bVLAN\b|\bTCP\b|roteamento|\bswitch\b|\bDNS\b|\bDHCP\b|"
+     r"infraestrutura|virtualiza[çc]|\bRAID\b|servidor|Linux|Windows Server|"
+     r"\bcluster\b|backup|alta disponibilidade|data center", "Infraestrutura de TI"),
+    (r"\bREST\b|\bJWT\b|microsservi|microservi|service mesh|\bAPI\b|CI/CD|pipeline|"
+     r"\bJava\b|design pattern|kubernetes|cont[êe]iner|DevOps|versionamento|"
+     r"\bSOLID\b|\bCQRS\b|\bTDD\b|teste de software|arquitetura de software",
+     "Engenharia de Software"),
+]
+
+
+def read(path):
+    with open(f"{PROVAS}/{path}", encoding="utf-8") as f:
+        return f.read()
+
+
+def parse_gabarito(txt):
+    toks = txt.split()
+    nums, keys, mode = [], [], None
+    for t in toks:
+        if t == "Item":
+            mode = "n"; continue
+        if t == "Gabarito":
+            mode = "k"; continue
+        if mode == "n" and re.fullmatch(r"\d{1,3}", t):
+            nums.append(int(t))
+        elif mode == "k" and t in ("C", "E", "X"):
+            keys.append(t)
+        elif mode == "k" and re.fullmatch(r"\d{1,3}", t):
+            mode = "n"; nums.append(int(t))
+    return dict(zip(nums, keys))
+
+
+def parse_prova(txt, lo, hi):
+    """Itens C/E de linha única (formato observado nos cadernos AUFC).
+    Retorna {num: statement}. Linhas de contexto ('julgue...') são ignoradas."""
+    items = {}
+    for line in txt.splitlines():
+        line = line.strip()
+        m = re.match(r"^(\d{2,3})\s+(.+)", line)
+        if m and lo <= int(m.group(1)) <= hi:
+            stmt = m.group(2).strip()
+            # descarta linha-índice de cabeçalho/rodapé (curtas, sem ponto final típico)
+            if len(stmt) >= 40:
+                items[int(m.group(1))] = stmt
+    return items
+
+
+def classify(stmt):
+    for pat, bloco in CLASSIF:
+        if re.search(pat, stmt, re.IGNORECASE):
+            return bloco
+    return None
+
+
+def build(caderno):
+    if caderno == "espec":
+        gab = parse_gabarito(read("p4_gab.txt"))
+        prova = parse_prova(read("p1_espec.txt"), 101, 200)
+    else:
+        gab = parse_gabarito(read("p5_gab.txt"))
+        prova = parse_prova(read("p2_basic.txt"), 1, 100)
+
+    itens, sem_key, anulados, sem_bloco = [], [], [], []
+    for num, stmt in sorted(prova.items()):
+        key = gab.get(num)
+        if key == "X":
+            anulados.append(num); continue
+        if key not in ("C", "E"):
+            sem_key.append(num); continue
+        bloco = classify(stmt)
+        if not bloco:
+            sem_bloco.append(num); continue
+        itens.append({
+            "id": f"aufc25-{num}",
+            "bloco": bloco,
+            "subtopic": f"questão {num} — {CONCURSO}",
+            "statement": stmt,
+            "key": key,
+            "justification": f"Item oficial {CONCURSO}, questão {num}. "
+                             f"Gabarito definitivo: {key}.",
+            "source": {"banca": "CEBRASPE", "concurso": "TCU25AUFC",
+                       "ano": 2025, "cargo": "AUFC-TI",
+                       "caderno": "001" if caderno == "espec" else "CB1",
+                       "questao": num},
+        })
+    return itens, {"sem_key": sem_key, "anulados": anulados, "sem_bloco": sem_bloco,
+                   "gab_total": len(gab), "prova_total": len(prova)}
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Parser itens reais TCU 2025 AUFC.")
+    ap.add_argument("--caderno", choices=["espec", "cb1"], default="espec")
+    ap.add_argument("--append-to", metavar="ITEMS_JSON")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--sample", type=int, default=0, help="mostra N itens p/ conferência")
+    args = ap.parse_args()
+
+    itens, rel = build(args.caderno)
+    from collections import Counter
+    byb = Counter(i["bloco"] for i in itens)
+    dist = Counter(i["key"] for i in itens)
+    print(f"  caderno={args.caderno}: prova={rel['prova_total']} gab={rel['gab_total']} "
+          f"→ {len(itens)} itens válidos (C={dist['C']}, E={dist['E']})", file=sys.stderr)
+    print(f"  por bloco: {dict(byb)}", file=sys.stderr)
+    print(f"  anulados(X)={rel['anulados']}", file=sys.stderr)
+    print(f"  sem_bloco(classif)={rel['sem_bloco']}", file=sys.stderr)
+    if rel["sem_key"]:
+        print(f"  ⚠ sem_key (prova sem gabarito)={rel['sem_key']}", file=sys.stderr)
+
+    for it in itens[:args.sample]:
+        print(f"\n  [{it['id']}] {it['bloco']} | {it['key']}\n    {it['statement'][:160]}",
+              file=sys.stderr)
+
+    # valida por bloco
+    byblo = {}
+    for it in itens:
+        byblo.setdefault(it["bloco"], []).append(it)
+    for bloco, group in byblo.items():
+        seed_common.validate(group, bloco)
+
+    if args.dry_run or not args.append_to:
+        print("\n  --dry-run: validado, nada salvo.", file=sys.stderr)
+        return
+
+    with open(args.append_to, encoding="utf-8") as f:
+        existing = json.load(f)
+    ids = {i["id"] for i in existing}
+    novos = [i for i in itens if i["id"] not in ids]
+    merged = existing + novos
+    with open(args.append_to, "w", encoding="utf-8") as f:
+        json.dump(merged, f, ensure_ascii=False, indent=2)
+    print(f"  +{len(novos)} itens reais ({len(existing)}→{len(merged)}). Salvo.", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()
