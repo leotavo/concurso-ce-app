@@ -10877,6 +10877,214 @@ window.__SEED__ = {
         "caderno": "001",
         "questao": 199
       }
+    },
+    {
+      "id": "tcu25tefc-66",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 66 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A possibilidade de responsabilização do Estado por atos praticados por seus agentes públicos no exercício da função não alcança os atos omissivos.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 66. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 66
+      }
+    },
+    {
+      "id": "tcu25tefc-67",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 67 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Se Caio promover ação judicial de obrigação de fazer em face da autarquia federal com o objetivo de ser providenciada a resposta ao requerimento apresentado na esfera administrativa, essa medida, caso julgada procedente, resultará em controle administrativo.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 67. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 67
+      }
+    },
+    {
+      "id": "tcu25tefc-68",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 68 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Autarquia é entidade descentralizada da administração pública indireta com personalidade jurídica de direito público.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 68. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 68
+      }
+    },
+    {
+      "id": "tcu25tefc-69",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 69 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Dada a presunção de legitimidade e veracidade dos atos administrativos, cabe a Caio o ônus de comprovar o alegado prejuízo decorrente da omissão de João.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 69. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 69
+      }
+    },
+    {
+      "id": "tcu25tefc-72",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 72 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A apreciação do segundo recurso representa controle administrativo fundamentado no poder hierárquico.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 72. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 72
+      }
+    },
+    {
+      "id": "tcu25tefc-73",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 73 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "No caso, a contratação direta deve ter sido realizada por dispensa de licitação.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 73. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 73
+      }
+    },
+    {
+      "id": "tcu25tefc-74",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 74 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Ministério de Estado é órgão público sem personalidade jurídica.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 74. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 74
+      }
+    },
+    {
+      "id": "tcu25tefc-75",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 75 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A apreciação do primeiro recurso administrativo apresentado pela empresa contratada configura exercício do poder de polícia administrativo.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 75. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 75
+      }
+    },
+    {
+      "id": "tcu25tefc-76",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 76 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A análise das propostas feita de forma imparcial e técnica baseia-se no princípio do julgamento objetivo.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 76. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 76
+      }
+    },
+    {
+      "id": "tcu25tefc-77",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 77 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "Maior desconto é o critério de julgamento das propostas destinadas a contratos de eficiência, em que o contratado busca gerar economia para a administração pública.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 77. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 77
+      }
+    },
+    {
+      "id": "tcu25tefc-78",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 78 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "O órgão público que firmou o contrato integra a estrutura desconcentrada da administração pública federal.",
+      "key": "C",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 78. Gabarito definitivo: C.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 78
+      }
+    },
+    {
+      "id": "tcu25tefc-79",
+      "bloco": "Contratações de TI",
+      "subtopic": "questão 79 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "A modalidade de licitação mais adequada à hipótese é o pregão.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 79. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 79
+      }
+    },
+    {
+      "id": "tcu25tefc-80",
+      "bloco": "Direito Administrativo",
+      "subtopic": "questão 80 — TCU 2025 TEFC (CEBRASPE)",
+      "statement": "O contrato foi celebrado com sociedade de economia mista.",
+      "key": "E",
+      "justification": "Item oficial TCU 2025 TEFC (CEBRASPE), questão 80. Gabarito definitivo: E.",
+      "source": {
+        "banca": "CEBRASPE",
+        "concurso": "TCU25TEFC",
+        "ano": 2025,
+        "cargo": "TEFC",
+        "caderno": "001",
+        "questao": 80
+      }
     }
   ],
   "state": [

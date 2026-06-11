@@ -39,7 +39,7 @@ CLASSIF = [
     (r"PNL|linguagem natural|multiagente|aprendizado de m[aá]quina|rede neural|"
      r"intelig[êe]ncia artificial|machine learning|deep learning|\bLLM\b|generativ|"
      r"uso de IA|respons[áa]vel.{0,20}IA|[ée]tica.{0,20}\bIA\b", "Inteligência Artificial"),
-    (r"contrata[çc]|licita[çc]|14\.133|IN SGD|\bSLA\b|fiscal do contrato|"
+    (r"contrata[çc]|\blicita[çc]|14\.133|IN SGD|\bSLA\b|fiscal do contrato|"
      r"termo de refer[êe]ncia|estudo t[ée]cnico preliminar", "Contratações de TI"),
     (r"\bnuvem\b|\bcloud\b|multicloud|\bS3\b|\bIaaS\b|\bPaaS\b|\bSaaS\b|serverless|"
      r"computa[çc][aã]o em nuvem", "Computação em Nuvem"),
@@ -93,11 +93,16 @@ HEADER_CLASSIF = [
     # Contratações: licitações, contratos administrativos, fiscalização (Lei 14.133/IN SGD/IN 5)
     (r"14\.133|11\.462|instru[çc][aã]o normativa n\.?.? ?5|IN n\.?.? ?5/2017|"
      r"execu[çc][aã]o d[eo]s? contratos|fiscalizador do contrato|preposto|"
-     r"gest[aã]o (e fiscaliza|de contrato)|notifica[çc][aã]o de irregularidades",
-     "Contratações de TI"),
+     r"gest[aã]o (e fiscaliza|de contrato)|notifica[çc][aã]o de irregularidades|"
+     r"\blicita[çc]|\bpreg[ãa]o\b|dispensa de licita|inexigibilidade|julgamento objetivo|"
+     r"crit[ée]rio de julgamento|contrato de efici[êe]ncia", "Contratações de TI"),
     (r"improbidade|8\.429|contencioso administrativo|controle jurisdicional|"
-     r"agentes p[úu]blicos|processo administrativo disciplinar|organiza[çc][aã]o administrativa",
-     "Direito Administrativo"),
+     r"agentes p[úu]blicos|processo administrativo disciplinar|organiza[çc][aã]o administrativa|"
+     r"autarquia|sociedade de economia mista|empresa p[úu]blica|ato administrativo|"
+     r"presun[çc][aã]o de legitimidade|poder (de pol[íi]cia|hier[áa]rquico|disciplinar)|"
+     r"responsabiliza[çc][aã]o do Estado|responsabilidade civil do Estado|"
+     r"administra[çc][aã]o (p[úu]blica )?(direta|indireta|descentralizada|desconcentrada)|"
+     r"[óo]rg[ãa]o p[úu]blico", "Direito Administrativo"),
     (r"abordagens.*administra|evolu[çc][aã]o da administra[çc][aã]o p[úu]blica|"
      r"nova gest[aã]o p[úu]blica|fun[çc][õo]es administrativas|gest[aã]o de pessoas|"
      r"lideran[çc]a|mapeamento de processos|gest[aã]o de processos|gest[aã]o da qualidade|"
@@ -137,7 +142,9 @@ def classify(stmt, header=None, by_header=False):
     keyword (específicos): tenta o enunciado e, se falhar, cai no header da
     seção (que costuma nomear o tema: 'Acerca de data warehouse... julgue')."""
     if by_header:
-        return _match(header, HEADER_CLASSIF)
+        # comando de seção primeiro; em "situação hipotética" (header genérico),
+        # cai no conteúdo do enunciado contra as mesmas categorias legais/admin.
+        return _match(header, HEADER_CLASSIF) or _match(stmt, HEADER_CLASSIF)
     return _match(stmt, CLASSIF) or _match(header, CLASSIF)
 
 
