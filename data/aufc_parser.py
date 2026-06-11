@@ -77,44 +77,73 @@ def parse_gabarito(txt):
     return dict(zip(nums, keys))
 
 
+# Classificação dos BÁSICOS pelo HEADER de seção (questões legais/básicas não
+# têm keyword de TI). Foco nos blocos de alto valor; Português/Inglês → None.
+HEADER_CLASSIF = [
+    (r"tribunais de contas|formas de controle|TCU.*TCE|controle externo|"
+     r"controle parlamentar", "Controle Externo"),
+    (r"auditoria governamental|tipos de auditoria|evid[êe]ncias de auditoria|"
+     r"planejamento e (a )?execu[çc][aã]o da auditoria|instrumentos de fiscaliza",
+     "Auditoria Governamental"),
+    (r"poder constituinte|muta[çc][aã]o constitucional|organiza[çc][aã]o do Estado|"
+     r"reparti[çc][aã]o de compet[êe]ncias|licen[çc]a-paternidade|direitos? (sociais|"
+     r"fundamentais|pol[íi]ticos)|controle de constitucionalidade", "Direito Constitucional"),
+    (r"improbidade|8\.429|14\.133|11\.462|contencioso administrativo|"
+     r"controle jurisdicional|agentes p[úu]blicos|processo administrativo disciplinar|"
+     r"organiza[çc][aã]o administrativa", "Direito Administrativo"),
+    (r"nova gest[aã]o p[úu]blica|fun[çc][õo]es administrativas|gest[aã]o de pessoas|"
+     r"lideran[çc]a|mapeamento de processos|administra[çc][aã]o de materiais|\bESG\b|"
+     r"estrutura organizacional", "Administração Pública"),
+]
+
+
 def parse_prova(txt, lo, hi):
-    """Itens C/E de linha única (formato observado nos cadernos AUFC).
-    Retorna {num: statement}. Linhas de contexto ('julgue...') são ignoradas."""
-    items = {}
+    """Itens C/E de linha única. Retorna {num: (statement, header)} — o header é
+    o último comando 'julgue...' que precede o item (usado p/ classificar básicos)."""
+    items, header = {}, None
     for line in txt.splitlines():
         line = line.strip()
+        if re.search(r"julgue os|julgue o |julgue (os )?pr[óo]ximos|julgue (os )?seguintes",
+                     line, re.IGNORECASE):
+            header = line
         m = re.match(r"^(\d{2,3})\s+(.+)", line)
         if m and lo <= int(m.group(1)) <= hi:
             stmt = m.group(2).strip()
-            # descarta linha-índice de cabeçalho/rodapé (curtas, sem ponto final típico)
             if len(stmt) >= 40:
-                items[int(m.group(1))] = stmt
+                items[int(m.group(1))] = (stmt, header)
     return items
 
 
-def classify(stmt):
-    for pat, bloco in CLASSIF:
-        if re.search(pat, stmt, re.IGNORECASE):
+def classify(stmt, header=None, by_header=False):
+    table = HEADER_CLASSIF if by_header else CLASSIF
+    text = header if (by_header and header) else stmt
+    if not text:
+        return None
+    for pat, bloco in table:
+        if re.search(pat, text, re.IGNORECASE):
             return bloco
     return None
 
 
 def build(caderno):
+    by_header = (caderno == "cb1")
     if caderno == "espec":
         gab = parse_gabarito(read("p4_gab.txt"))
         prova = parse_prova(read("p1_espec.txt"), 101, 200)
+        cad = "001"
     else:
         gab = parse_gabarito(read("p5_gab.txt"))
         prova = parse_prova(read("p2_basic.txt"), 1, 100)
+        cad = "CB1"
 
     itens, sem_key, anulados, sem_bloco = [], [], [], []
-    for num, stmt in sorted(prova.items()):
+    for num, (stmt, header) in sorted(prova.items()):
         key = gab.get(num)
         if key == "X":
             anulados.append(num); continue
         if key not in ("C", "E"):
             sem_key.append(num); continue
-        bloco = classify(stmt)
+        bloco = classify(stmt, header, by_header=by_header)
         if not bloco:
             sem_bloco.append(num); continue
         itens.append({

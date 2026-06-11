@@ -7328,5 +7328,981 @@
       "caderno": "001",
       "questao": 200
     }
+  },
+  {
+    "id": "aufc25-37",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 37 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A criação de comissões parlamentares de inquérito (CPI) no Congresso Nacional para a apuração de fato determinado, por prazo certo, é uma ferramenta de controle político que depende da aprovação da maioria absoluta dos membros da casa onde ficará instalada a CPI.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 37. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 37
+    }
+  },
+  {
+    "id": "aufc25-38",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 38 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O controle administrativo, exercido de ofício pela administração pública, geralmente por meio do poder de recurso hierárquico, permite a órgão superior anular ou revogar atos praticados por órgão inferior, em decorrência do poder hierárquico.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 38. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 38
+    }
+  },
+  {
+    "id": "aufc25-39",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 39 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O controle de legalidade incide sobre a oportunidade e a conveniência do ato administrativo, sendo reservado, em regra, à própria administração pública, que o exerce por meio da prerrogativa da revogação.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 39. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 39
+    }
+  },
+  {
+    "id": "aufc25-40",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 40 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Pedido de informações dirigido por uma das casas do Congresso Nacional ou por qualquer de suas comissões a ministros de Estado e a titulares de órgãos diretamente subordinados à Presidência da República tem natureza de controle político, sendo tipificada como crime de responsabilidade a recusa injustificada de atendimento do pedido.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 40. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 40
+    }
+  },
+  {
+    "id": "aufc25-41",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 41 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Quanto à sua origem, o controle exercido por um órgão superior sobre os atos de um órgão inferior dentro da mesma estrutura hierárquica é classificado como controle externo.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 41. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 41
+    }
+  },
+  {
+    "id": "aufc25-42",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 42 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O parecer prévio emitido pelos tribunais de contas sobre as contas do chefe do Poder Executivo tem natureza opinativa, e não vinculante.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 42. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 42
+    }
+  },
+  {
+    "id": "aufc25-43",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 43 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração pública direta e indireta, quando realizada pelo TCU, é exercida mediante controle externo e com auxílio do Poder Judiciário, que compartilha a responsabilidade pela fiscalização dos recursos públicos federais.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 43. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 43
+    }
+  },
+  {
+    "id": "aufc25-44",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 44 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O sucessor ou herdeiro de agente que tenha causado danos ao erário está sujeito às sanções da Lei de Improbidade Administrativa e deve responder pela integralidade das penalidades de ressarcimento integral do dano e multa civil, até o limite da herança.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 44. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 44
+    }
+  },
+  {
+    "id": "aufc25-45",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 45 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A recusa injustificada do agente público em prestar a declaração de bens e valores no momento da posse ou quando solicitado, porque sabe da existência de irregularidades, configura ato de improbidade autônomo.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 45. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 45
+    }
+  },
+  {
+    "id": "aufc25-46",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 46 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O Brasil adota o sistema de jurisdição una, podendo as decisões proferidas na esfera administrativa ser revisadas pelo Poder Judiciário.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 46. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 46
+    }
+  },
+  {
+    "id": "aufc25-47",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 47 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A jurisdição una brasileira impede que a administração pública exerça qualquer tipo de controle de legalidade sobre seus próprios atos, exceto em casos de análise de recursos e avocação.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 47. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 47
+    }
+  },
+  {
+    "id": "aufc25-48",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 48 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O mandado de segurança e a ação popular são remédios constitucionais que permitem o controle da legalidade dos atos administrativos, todavia o mandado de segurança não pode ser impetrado para proteger o patrimônio público, visto que a finalidade de proteger o erário é exclusiva da ação popular.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 48. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 48
+    }
+  },
+  {
+    "id": "aufc25-49",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 49 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O controle jurisdicional da administração pública no Brasil é exercido pelo Poder Judiciário, com o objetivo de reexaminar o mérito do ato administrativo, podendo a avaliação judicial substituir a análise de oportunidade e conveniência realizada pelo gestor público.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 49. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 49
+    }
+  },
+  {
+    "id": "aufc25-51",
+    "bloco": "Controle Externo",
+    "subtopic": "questão 51 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Os TCEs e o TCDF atuam de forma coordenada e hierarquicamente subordinada ao TCU, conforme previsto na Constituição Federal de 1988.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 51. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 51
+    }
+  },
+  {
+    "id": "aufc25-52",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 52 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Segundo a teoria clássica da administração, a estrutura de uma organização é sustentada por seis funções essenciais: técnicas, comerciais, financeiras, de segurança, contábeis e administrativas, sendo as administrativas responsáveis pela coordenação e sincronização das demais no nível de cúpula.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 52. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 52
+    }
+  },
+  {
+    "id": "aufc25-53",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 53 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A modernização da gestão pública brasileira é caracterizada pelo aumento do controle regulatório para o combate do custo Brasil, o que resulta na priorização da legalidade e da gestão de riscos em detrimento da inovação tecnológica e da melhoria da experiência do usuário.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 53. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 53
+    }
+  },
+  {
+    "id": "aufc25-54",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 54 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Organização é a função administrativa que se concentra na definição de objetivos e metas de longo prazo, estabelecendo a direção futura e as decisões estratégicas a serem tomadas pelas organizações.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 54. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 54
+    }
+  },
+  {
+    "id": "aufc25-55",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 55 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A liderança deve promover um clima de segurança psicológica baseado na confiança e catalisar eventual conflito de ideias em favor do comprometimento e da responsabilidade recíproca, alinhando as necessidades individuais ao foco em resultados estratégicos.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 55. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 55
+    }
+  },
+  {
+    "id": "aufc25-56",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 56 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Instabilidade, imprevisibilidade e transformações são fatores característicos da era da informação que desafiam a gestão de pessoas na implementação de estratégias voltadas para a inovação, a excelência, a competitividade e a sustentabilidade organizacional.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 56. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 56
+    }
+  },
+  {
+    "id": "aufc25-57",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 57 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O scrum master atua como líder servidor e facilitador do time, dedicando-se a eliminar impedimentos para o fluxo de trabalho e ensinar a metodologia Scrum, postura que se distingue da liderança focada em comando e controle.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 57. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 57
+    }
+  },
+  {
+    "id": "aufc25-58",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 58 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Lacuna existente entre o desenho de processos e sua implementação em sistemas pode ser suprida com o uso da notação BPMN (Business Process Modeling Notation), composta pelo diagrama BPD (business process diagram).",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 58. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 58
+    }
+  },
+  {
+    "id": "aufc25-59",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 59 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O termo de abertura de um projeto é o artefato que detalha o escopo completo do trabalho, estabelecendo as especificações técnicas, os critérios de aceitação e a estrutura analítica, e cuja elaboração se inicia após a aprovação formal das justificativas de negócio pelo cliente final.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 59. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 59
+    }
+  },
+  {
+    "id": "aufc25-60",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 60 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A adoção de padrões ESG promove o aumento dos custos operacionais da organização e expõe os stakeholders a vulnerabilidades.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 60. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 60
+    }
+  },
+  {
+    "id": "aufc25-61",
+    "bloco": "Administração Pública",
+    "subtopic": "questão 61 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Na gestão de materiais, o recurso material, em sentido estrito é um bem físico e tangível, de natureza não permanente, que, em geral, consiste em material de consumo e compõe o estoque da organização.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 61. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 61
+    }
+  },
+  {
+    "id": "aufc25-62",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 62 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O poder constituinte decorrente compreende, além do poder de reforma da constituição federal, o poder constituinte derivado, que consiste no poder atribuído pelo constituinte originário aos estados-membros de uma federação para a elaboração de suas constituições locais.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 62. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 62
+    }
+  },
+  {
+    "id": "aufc25-65",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 65 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O poder constituinte originário caracteriza-se pela instauração de uma nova ordem jurídica estatal, em uma ruptura da ordem anterior.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 65. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 65
+    }
+  },
+  {
+    "id": "aufc25-66",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 66 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Permanência, estabilidade e possibilidade de mudança são exigências recíprocas para que uma constituição permaneça em vigor não apenas simbolicamente.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 66. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 66
+    }
+  },
+  {
+    "id": "aufc25-67",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 67 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O direito à licença-paternidade é extensível aos servidores públicos por força da própria Constituição Federal de 1988, sendo vedado o estabelecimento de prazos diferenciados da licença para trabalhadores celetistas e para servidores públicos.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 67. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 67
+    }
+  },
+  {
+    "id": "aufc25-68",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 68 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Enquanto não editada a lei regulamentadora sobre a licença-paternidade, o trabalhador que desejar usufruir individualmente desse direito poderá impetrar mandado de injunção perante o juízo competente.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 68. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 68
+    }
+  },
+  {
+    "id": "aufc25-69",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 69 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Em razão da competência concorrente para legislar sobre produção e consumo, aos estados-membros é facultado impor, por lei, às empresas seguradoras de automóveis a obrigação de comunicar ao DETRAN todos os sinistros de veículos registrados com perda total no respectivo território.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 69. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 69
+    }
+  },
+  {
+    "id": "aufc25-70",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 70 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Por competir privativamente à União legislar sobre direito penal, a criação de tipo penal por meio de lei estadual consubstancia inconstitucionalidade formal manifesta e incontornável.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 70. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 70
+    }
+  },
+  {
+    "id": "aufc25-71",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 71 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Em razão da competência concorrente para legislar sobre direito tributário, aos estados-membros é facultado instituir, por lei, programa de renegociação, regularização fiscal ou de parcelamento de débitos de ICMS que limite a fixação de honorários sucumbenciais a percentual estabelecido em lei estadual.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 71. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 71
+    }
+  },
+  {
+    "id": "aufc25-72",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 72 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A pluralidade consorciada e coordenada de mais de uma ordem jurídica incidente sobre um mesmo território estatal é um elemento nuclear qualificador do Estado federal.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 72. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 72
+    }
+  },
+  {
+    "id": "aufc25-73",
+    "bloco": "Direito Constitucional",
+    "subtopic": "questão 73 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Na forma federativa de Estado, as unidades federadas são dotadas de autonomia e de capacidade de auto-organização, autolegislação, autogoverno e autoadministração.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 73. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 73
+    }
+  },
+  {
+    "id": "aufc25-74",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 74 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "É permitida a adoção de margem de preferência de até 25% nas licitações para a aquisição de produtos manufaturados advindos do MERCOSUL.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 74. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 74
+    }
+  },
+  {
+    "id": "aufc25-75",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 75 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O edital de licitação para registro de preços pode prever diferentes preços em razão da forma e do local de acondicionamento dos objetos a serem adquiridos.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 75. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 75
+    }
+  },
+  {
+    "id": "aufc25-76",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 76 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Pessoa jurídica de direito privado à qual seja imputado ato ímprobo responderá integralmente pela prática do ato, ainda que demonstrado benefício direto a sócio.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 76. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 76
+    }
+  },
+  {
+    "id": "aufc25-77",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 77 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O acordo de não persecução cível pode ser proposto em qualquer fase do processo, inclusive no grau recursal, desde que haja a confissão formal e a reparação integral do dano.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 77. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 77
+    }
+  },
+  {
+    "id": "aufc25-78",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 78 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 78. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 78
+    }
+  },
+  {
+    "id": "aufc25-79",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 79 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A destituição de cargo em comissão em razão de falta grave praticada no exercício das atribuições do cargo exige a instauração de processo administrativo disciplinar somente quando o cargo é ocupado por servidor efetivo.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 79. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 79
+    }
+  },
+  {
+    "id": "aufc25-80",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 80 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "É permitido ao servidor público participar do conselho de administração e fiscal em sociedade cooperativa prestadora de serviços a seus membros.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 80. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 80
+    }
+  },
+  {
+    "id": "aufc25-81",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 81 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "É obrigatória a instauração de processo disciplinar quando ilícito praticado por servidor público ensejar a imposição da penalidade de suspensão por período superior a trinta dias.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 81. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 81
+    }
+  },
+  {
+    "id": "aufc25-82",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 82 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "É vedado à administração pública exigir das organizações da sociedade civil de interesse público (OSCIP) contrapartida financeira como requisito para a celebração de parceria, sendo, contudo, permitida a exigência de contrapartida em serviços.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 82. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 82
+    }
+  },
+  {
+    "id": "aufc25-83",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 83 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A administração pública pode anular os próprios atos administrativos por motivos de conveniência e oportunidade, desde que respeitado o interesse público primário.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 83. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 83
+    }
+  },
+  {
+    "id": "aufc25-84",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 84 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "As fundações públicas não podem ser qualificadas como organizações da sociedade civil de interesse público (OSCIP).",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 84. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 84
+    }
+  },
+  {
+    "id": "aufc25-85",
+    "bloco": "Direito Administrativo",
+    "subtopic": "questão 85 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O Congresso Nacional, no exercício do controle externo, somente poderá sustar atos normativos do Poder Executivo que exorbitem do poder regulamentar se houver parecer prévio do TCU.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 85. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 85
+    }
+  },
+  {
+    "id": "aufc25-86",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 86 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "No âmbito das auditorias operacionais, a análise da economicidade e da eficiência prescinde de avaliação normativa, concentrando-se, em geral, na análise empírica dos processos, dado que aqueles atributos não estão vinculados à legalidade ou à legitimidade dos atos administrativos.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 86. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 86
+    }
+  },
+  {
+    "id": "aufc25-87",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 87 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A inspeção é um instrumento de fiscalização indireta e permanente e realiza-se obrigatoriamente in loco, para o esclarecimento de indícios de irregularidade ou a obtenção de informações específicas.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 87. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 87
+    }
+  },
+  {
+    "id": "aufc25-88",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 88 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "O levantamento é um instrumento de fiscalização utilizado pelo TCU com a finalidade de avaliar a viabilidade da realização de futuras ações de controle, sendo vedada a emissão de juízo de valor sobre a legalidade dos atos examinados durante o levantamento.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 88. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 88
+    }
+  },
+  {
+    "id": "aufc25-89",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 89 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A auditoria governamental conduzida pelo TCU pode abarcar tanto a avaliação dos controles internos da entidade auditada quanto a efetividade das políticas públicas executadas, com base em metodologia estruturada e com foco no interesse público.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 89. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 89
+    }
+  },
+  {
+    "id": "aufc25-90",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 90 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Na auditoria operacional, a ausência de normativos legais específicos impossibilita o estabelecimento de critérios válidos para a avaliação da efetividade das ações governamentais.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 90. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 90
+    }
+  },
+  {
+    "id": "aufc25-91",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 91 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Nas auditorias financeiras realizadas pelo controle externo, é obrigatório o uso das normas internacionais de contabilidade do setor privado, devido à ausência de normas contábeis específicas para o setor público.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 91. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 91
+    }
+  },
+  {
+    "id": "aufc25-92",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 92 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A NBASP-100 estabelece que a atuação das instituições superiores de controle deve ser pautada pelos princípios de independência, transparência, responsabilidade e integridade.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 92. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 92
+    }
+  },
+  {
+    "id": "aufc25-93",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 93 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A auditoria de conformidade tem como objetivo principal avaliar se as atividades, transações e informações estão de acordo com os princípios de economicidade, eficiência e efetividade.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 93. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 93
+    }
+  },
+  {
+    "id": "aufc25-94",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 94 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A matriz de planejamento é uma ferramenta estruturante da elaboração da auditoria, utilizada para organizar os objetivos, os critérios, as perguntas de auditoria, os procedimentos e os riscos identificados, de modo a permitir o encadeamento lógico do trabalho.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 94. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 94
+    }
+  },
+  {
+    "id": "aufc25-95",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 95 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A revisão analítica é uma técnica cuja utilização é condicionada ao encerramento da auditoria, não podendo ser aplicada como procedimento de avaliação preliminar de riscos.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 95. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 95
+    }
+  },
+  {
+    "id": "aufc25-96",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 96 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A técnica da circularização é útil para a obtenção de evidência de terceiros quanto a saldos ou informações declaradas pela entidade auditada, agregando confiabilidade à auditoria.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 96. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 96
+    }
+  },
+  {
+    "id": "aufc25-97",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 97 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A definição dos critérios de materialidade e de risco no planejamento da auditoria permite ao auditor focar sua atuação nos aspectos mais relevantes da entidade auditada, otimizando recursos e aumentando a eficácia da auditoria.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 97. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 97
+    }
+  },
+  {
+    "id": "aufc25-98",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 98 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "Achados de auditoria podem ser fundamentados em evidências circunstanciais, desde que devidamente qualificadas quanto às suas limitações e corroboradas por outros elementos.",
+    "key": "C",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 98. Gabarito definitivo: C.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 98
+    }
+  },
+  {
+    "id": "aufc25-99",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 99 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A inexistência de dano financeiro direto impede a caracterização de achado de auditoria.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 99. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 99
+    }
+  },
+  {
+    "id": "aufc25-100",
+    "bloco": "Auditoria Governamental",
+    "subtopic": "questão 100 — TCU 2025 AUFC TI (CEBRASPE)",
+    "statement": "A ausência de ilegalidade ou irregularidade inviabiliza a formulação de recomendações em relatório de auditoria.",
+    "key": "E",
+    "justification": "Item oficial TCU 2025 AUFC TI (CEBRASPE), questão 100. Gabarito definitivo: E.",
+    "source": {
+      "banca": "CEBRASPE",
+      "concurso": "TCU25AUFC",
+      "ano": 2025,
+      "cargo": "AUFC-TI",
+      "caderno": "CB1",
+      "questao": 100
+    }
   }
 ]
