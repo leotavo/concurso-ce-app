@@ -6680,6 +6680,339 @@ window.__SEED__ = {
       "statement": "O regime jurídico-administrativo assenta-se sobre dois pilares: a supremacia do interesse público sobre o particular e a indisponibilidade do interesse público pela Administração.",
       "justification": "Correto. É o binômio (supremacia + indisponibilidade) que estrutura o regime jurídico-administrativo.",
       "source": "Doutrina — binômio do regime jurídico-administrativo"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i1",
+      "subtopic": "abordagem clássica",
+      "key": "E",
+      "statement": "A abordagem clássica da administração, de Taylor e Fayol, enfatiza as relações humanas e a motivação como fatores centrais da produtividade.",
+      "justification": "Falso. A escola clássica foca tarefas, estrutura e eficiência; as relações humanas e a motivação são objeto da Escola de Relações Humanas (Elton Mayo).",
+      "source": "Teorias da administração — clássica x relações humanas"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i2",
+      "subtopic": "burocracia weberiana",
+      "key": "C",
+      "statement": "A teoria burocrática de Max Weber assenta-se na racionalidade, na impessoalidade, na hierarquia, na formalização de normas e na seleção por mérito profissional.",
+      "justification": "Correto. São características centrais do tipo ideal burocrático weberiano.",
+      "source": "Max Weber — modelo burocrático"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i3",
+      "subtopic": "evolução da adm. pública brasileira",
+      "key": "C",
+      "statement": "No Brasil, o modelo burocrático teve marco na criação do DASP (1936), enquanto o modelo gerencial ganhou impulso com a reforma do Estado de 1995 (Plano Diretor / MARE).",
+      "justification": "Correto. DASP marca a burocratização; o Plano Diretor da Reforma do Aparelho do Estado (1995) inaugura o gerencialismo.",
+      "source": "Reforma administrativa brasileira (DASP 1936; MARE 1995)"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i4",
+      "subtopic": "Nova Gestão Pública",
+      "key": "E",
+      "statement": "A Nova Gestão Pública (gerencialismo) caracteriza-se pelo controle rígido de processos e procedimentos, em detrimento da avaliação de resultados e do foco no cidadão.",
+      "justification": "Falso. A NGP enfatiza resultados, eficiência e foco no cidadão-usuário; o controle rígido de processos é traço do modelo burocrático.",
+      "source": "Nova Gestão Pública (gerencialismo)"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i5",
+      "subtopic": "funções administrativas (PODC)",
+      "key": "C",
+      "statement": "No ciclo PODC, as funções administrativas são planejamento, organização, direção e controle.",
+      "justification": "Correto. PODC é o ciclo clássico das funções administrativas.",
+      "source": "Funções administrativas — PODC"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i6",
+      "subtopic": "ciclo administrativo",
+      "key": "E",
+      "statement": "No ciclo administrativo, a função de controle antecede o planejamento, pois é ela que define os objetivos a serem perseguidos pela organização.",
+      "justification": "Falso. O planejamento define os objetivos e inicia o ciclo; o controle é a etapa final, que compara resultados com os padrões planejados.",
+      "source": "Ciclo PODC — ordem das funções"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i7",
+      "subtopic": "teoria dos dois fatores (Herzberg)",
+      "key": "C",
+      "statement": "Segundo a teoria dos dois fatores de Herzberg, os fatores higiênicos (salário, condições de trabalho) evitam a insatisfação, mas são os fatores motivacionais (reconhecimento, realização) que efetivamente motivam.",
+      "justification": "Correto. Higiênicos previnem a insatisfação; motivacionais geram satisfação/motivação.",
+      "source": "Herzberg — teoria dos dois fatores"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i8",
+      "subtopic": "hierarquia de necessidades (Maslow)",
+      "key": "E",
+      "statement": "Na hierarquia de Maslow, as necessidades de autorrealização situam-se na base da pirâmide e devem ser satisfeitas antes das necessidades fisiológicas.",
+      "justification": "Falso. As fisiológicas estão na base; a autorrealização ocupa o topo da pirâmide.",
+      "source": "Maslow — hierarquia de necessidades"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i9",
+      "subtopic": "gestão de processos (BPM/BPMN)",
+      "key": "C",
+      "statement": "No gerenciamento de processos de negócio (BPM), a notação BPMN é amplamente usada para modelar o fluxo de atividades, e o mapeamento AS-IS representa o processo em seu estado atual.",
+      "justification": "Correto. BPMN modela processos; AS-IS é o estado atual (TO-BE é o desejado).",
+      "source": "BPM — BPMN e mapeamento AS-IS/TO-BE"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i10",
+      "subtopic": "conceito de projeto (PMBOK)",
+      "key": "E",
+      "statement": "Segundo o PMBOK, um projeto é um esforço contínuo e repetitivo destinado a manter operações em regime permanente.",
+      "justification": "Falso. Projeto é um esforço TEMPORÁRIO que gera produto, serviço ou resultado ÚNICO; o esforço contínuo e repetitivo caracteriza operações/processos.",
+      "source": "PMBOK — definição de projeto"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i11",
+      "subtopic": "Scrum (ágil)",
+      "key": "C",
+      "statement": "No framework Scrum, o trabalho é organizado em sprints (iterações de duração fixa), com os papéis de Product Owner, Scrum Master e time de desenvolvimento.",
+      "justification": "Correto. São os elementos centrais do Scrum (sprints + três responsabilidades).",
+      "source": "Scrum Guide"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i12",
+      "subtopic": "ESG",
+      "key": "C",
+      "statement": "A sigla ESG designa critérios ambientais (Environmental), sociais (Social) e de governança (Governance) utilizados para avaliar a sustentabilidade e o impacto das organizações.",
+      "justification": "Correto. ESG = Environmental, Social and Governance.",
+      "source": "ESG — Environmental, Social, Governance"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i13",
+      "subtopic": "departamentalização",
+      "key": "E",
+      "statement": "A departamentalização funcional agrupa as atividades por produtos ou por clientes, sendo incompatível com a especialização por funções como produção, finanças e marketing.",
+      "justification": "Falso. A departamentalização funcional agrupa por FUNÇÃO (produção, finanças, marketing); agrupar por produto ou cliente são outros critérios de departamentalização.",
+      "source": "Departamentalização — critérios"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i14",
+      "subtopic": "PDCA",
+      "key": "C",
+      "statement": "O ciclo PDCA (Plan-Do-Check-Act) é uma ferramenta de melhoria contínua aplicável à gestão de processos e à gestão da qualidade.",
+      "justification": "Correto. PDCA é o ciclo de melhoria contínua (Deming).",
+      "source": "Ciclo PDCA (Deming)"
+    },
+    {
+      "bloco": "Administração Pública",
+      "id": "admpub-i15",
+      "subtopic": "estilos de liderança",
+      "key": "E",
+      "statement": "Liderança autocrática e liderança situacional são sinônimos, pois ambas pressupõem que o líder adote sempre o mesmo estilo, independentemente da maturidade dos liderados.",
+      "justification": "Falso. A liderança situacional ADAPTA o estilo ao nível de maturidade dos liderados; a autocrática é um estilo fixo e centralizador. Não são sinônimos.",
+      "source": "Liderança — autocrática x situacional (Hersey-Blanchard)"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i1",
+      "subtopic": "princípio da universalidade",
+      "key": "C",
+      "statement": "Pelo princípio orçamentário da universalidade, a lei orçamentária anual deve conter todas as receitas e despesas de todos os Poderes, órgãos e entidades da administração direta e indireta.",
+      "justification": "Correto. A universalidade exige que o orçamento abranja a totalidade das receitas e despesas.",
+      "source": "Lei 4.320/64; CF/88, art. 165 — princípio da universalidade"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i2",
+      "subtopic": "princípio da exclusividade",
+      "key": "E",
+      "statement": "O princípio da exclusividade veda que a lei orçamentária anual contenha qualquer dispositivo estranho à previsão da receita e à fixação da despesa, sem qualquer exceção.",
+      "justification": "Falso. A própria CF (art. 165, §8º) ressalva a autorização para abertura de créditos suplementares e a contratação de operações de crédito.",
+      "source": "CF/88, art. 165, §8º — exclusividade e ressalvas"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i3",
+      "subtopic": "PPA",
+      "key": "C",
+      "statement": "O Plano Plurianual estabelece, de forma regionalizada, diretrizes, objetivos e metas da administração para as despesas de capital e para os programas de duração continuada, com vigência de quatro anos.",
+      "justification": "Correto. É a definição do PPA (CF/88, art. 165, §1º).",
+      "source": "CF/88, art. 165, §1º — PPA"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i4",
+      "subtopic": "LDO",
+      "key": "E",
+      "statement": "A Lei de Diretrizes Orçamentárias tem vigência de quatro anos e estabelece a programação financeira detalhada de cada órgão para o exercício seguinte.",
+      "justification": "Falso. A LDO é anual; orienta a elaboração da LOA, dispõe sobre metas e prioridades, alterações na legislação tributária e equilíbrio fiscal — não detalha a programação por órgão.",
+      "source": "CF/88, art. 165, §2º — LDO"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i5",
+      "subtopic": "LRF — equilíbrio",
+      "key": "C",
+      "statement": "A Lei de Responsabilidade Fiscal fixa limites para a despesa com pessoal e para o endividamento e exige metas fiscais, sob a lógica do planejamento, da transparência e da responsabilização.",
+      "justification": "Correto. São pilares da LRF (LC 101/2000): planejamento, transparência, controle e responsabilização na gestão fiscal.",
+      "source": "LC 101/2000 (LRF)"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i6",
+      "subtopic": "LRF — fim de mandato",
+      "key": "E",
+      "statement": "Segundo a LRF, é permitido ao gestor, nos dois últimos quadrimestres do mandato, contrair obrigação de despesa que não possa ser integralmente cumprida dentro dele.",
+      "justification": "Falso. O art. 42 da LRF veda contrair, nos dois últimos quadrimestres do mandato, obrigação que não possa ser cumprida no exercício ou sem disponibilidade de caixa para o exercício seguinte.",
+      "source": "LC 101/2000, art. 42"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i7",
+      "subtopic": "classificação por natureza",
+      "key": "C",
+      "statement": "Quanto à natureza, as receitas e as despesas públicas classificam-se em correntes e de capital.",
+      "justification": "Correto. É a categoria econômica básica (correntes e de capital) da Lei 4.320/64.",
+      "source": "Lei 4.320/64 — categorias econômicas"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i8",
+      "subtopic": "receitas de capital",
+      "key": "E",
+      "statement": "As receitas de capital incluem a receita tributária e as contribuições, por decorrerem do poder de tributar do Estado.",
+      "justification": "Falso. A receita tributária é receita CORRENTE; as receitas de capital decorrem de operações de crédito, alienação de bens, amortização de empréstimos e transferências de capital.",
+      "source": "Lei 4.320/64 — receitas correntes x de capital"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i9",
+      "subtopic": "estágios da despesa",
+      "key": "C",
+      "statement": "Os estágios da despesa pública orçamentária são, na ordem, o empenho, a liquidação e o pagamento.",
+      "justification": "Correto. São os três estágios da despesa (Lei 4.320/64).",
+      "source": "Lei 4.320/64 — estágios da despesa"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i10",
+      "subtopic": "empenho x liquidação",
+      "key": "E",
+      "statement": "A liquidação da despesa é o ato emanado de autoridade competente que cria para o Estado a obrigação de pagamento e reserva a dotação orçamentária.",
+      "justification": "Falso. Essa é a definição do EMPENHO (art. 58). A liquidação (art. 63) é a verificação do direito do credor com base nos títulos e documentos comprobatórios.",
+      "source": "Lei 4.320/64, arts. 58 e 63"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i11",
+      "subtopic": "Lei 10.180/2001",
+      "key": "C",
+      "statement": "A Lei 10.180/2001 organiza e disciplina os Sistemas de Planejamento e de Orçamento Federal, de Administração Financeira, de Contabilidade e de Controle Interno do Poder Executivo federal.",
+      "justification": "Correto. É o objeto da Lei 10.180/2001.",
+      "source": "Lei 10.180/2001"
+    },
+    {
+      "bloco": "AFO / Orçamento Público",
+      "id": "afo-i12",
+      "subtopic": "princípio da anualidade",
+      "key": "E",
+      "statement": "Pelo princípio da anualidade orçamentária, o orçamento é elaborado para um período de quatro anos, coincidente com o mandato do chefe do Poder Executivo.",
+      "justification": "Falso. A anualidade refere-se ao período de um ano (exercício financeiro); o horizonte de quatro anos é o do PPA.",
+      "source": "Princípio da anualidade (exercício financeiro = 1 ano)"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i1",
+      "subtopic": "present perfect continuous",
+      "key": "C",
+      "statement": "Em 'The system has been running since Monday', emprega-se o present perfect continuous, que indica uma ação iniciada no passado e que continua no presente.",
+      "justification": "Correto. 'has been + -ing' com 'since' marca ação contínua desde um ponto no passado até o presente.",
+      "source": "Gramática inglesa — present perfect continuous"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i2",
+      "subtopic": "modal verbs (must not)",
+      "key": "E",
+      "statement": "Em 'You must not deploy on Fridays', o modal 'must not' expressa ausência de obrigação (falta de necessidade).",
+      "justification": "Falso. 'must not' expressa PROIBIÇÃO; a ausência de obrigação seria 'need not' ou 'don't have to'.",
+      "source": "Gramática inglesa — modais (must not x don't have to)"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i3",
+      "subtopic": "second conditional",
+      "key": "C",
+      "statement": "Em 'If the server failed, we would lose the data', tem-se o second conditional, que expressa situação hipotética ou improvável no presente/futuro.",
+      "justification": "Correto. 'If + past simple, would + verbo' é o segundo condicional (hipótese irreal/improvável).",
+      "source": "Gramática inglesa — second conditional"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i4",
+      "subtopic": "uncountable nouns",
+      "key": "E",
+      "statement": "A palavra 'information' é um substantivo contável em inglês, admitindo a forma plural 'informations'.",
+      "justification": "Falso. 'Information' é incontável (uncountable); não admite a forma 'informations'.",
+      "source": "Gramática inglesa — uncountable nouns"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i5",
+      "subtopic": "phrasal verbs",
+      "key": "C",
+      "statement": "Phrasal verbs como 'set up', 'log in' e 'roll back' combinam um verbo com uma ou mais partículas, podendo assumir sentido distinto do verbo isolado.",
+      "justification": "Correto. A partícula altera o significado, frequentemente de forma idiomática.",
+      "source": "Gramática inglesa — phrasal verbs"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i6",
+      "subtopic": "falsos cognatos (eventually)",
+      "key": "E",
+      "statement": "Em textos técnicos, 'eventually' é um falso cognato que significa 'eventualmente/talvez', e não 'finalmente/por fim'.",
+      "justification": "Falso. 'Eventually' significa 'finalmente/por fim'; é falso cognato justamente porque NÃO significa 'eventualmente/talvez'.",
+      "source": "Vocabulário — falsos cognatos (eventually)"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i7",
+      "subtopic": "conectivos (however)",
+      "key": "C",
+      "statement": "O conectivo 'however' introduz uma ideia de contraste ou oposição em relação ao enunciado anterior.",
+      "justification": "Correto. 'However' é marcador de contraste/concessão.",
+      "source": "Coesão textual — linking words (however)"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i8",
+      "subtopic": "voz passiva",
+      "key": "C",
+      "statement": "Em 'The vulnerability was patched by the team', usa-se a voz passiva, em que o foco recai sobre a ação sofrida pelo sujeito e o agente é introduzido por 'by'.",
+      "justification": "Correto. 'be + particípio + by + agente' caracteriza a passive voice.",
+      "source": "Gramática inglesa — passive voice"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i9",
+      "subtopic": "siglas de TI (API)",
+      "key": "E",
+      "statement": "Em textos de TI, a sigla 'API' significa 'Automated Programming Interface'.",
+      "justification": "Falso. API significa 'Application Programming Interface'.",
+      "source": "Vocabulário técnico — API"
+    },
+    {
+      "bloco": "Língua Inglesa",
+      "id": "ing-i10",
+      "subtopic": "formas contemporâneas (abreviações)",
+      "key": "C",
+      "statement": "Na comunicação técnica contemporânea, abreviações como 'FYI' (for your information) e 'ASAP' (as soon as possible) são amplamente empregadas em e-mails e mensagens.",
+      "justification": "Correto. São abreviações usuais do inglês corporativo/técnico.",
+      "source": "Inglês contemporâneo — abreviações (FYI, ASAP)"
     }
   ],
   "state": [
