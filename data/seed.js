@@ -1460,6 +1460,4611 @@ window.__SEED__ = {
       "subtopic": "fiscalização",
       "statement": "Na fiscalização de contratos de TI cabem fiscal técnico e administrativo, com SLA atrelado a sanções contratuais.",
       "justification": "Conforme Lei 14.133 e IN 94/2022."
+    },
+    {
+      "id": "enem-2022-6-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Urgência emocional**  Se tudo é para ontem, se a vida engata uma primeira e sa",
+      "statement": "[Questão 6 — ENEM 2022 / linguagens] (Nesse texto de opinião, as marcas linguísticas revelam uma situação distensa e de pouca formalidade, o que se evidencia pelo(a)) A alternativa correta é a letra E: \"Emprego de metáforas, como em: “a vida engata uma primeira e sai em disparada”.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-6-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Urgência emocional**  Se tudo é para ontem, se a vida engata uma primeira e sa",
+      "statement": "[Questão 6 — ENEM 2022 / linguagens] (Nesse texto de opinião, as marcas linguísticas revelam uma situação distensa e de pouca formalidade, o que se evidencia pelo(a)) A alternativa A é a resposta correta para a questão: \"Impessoalização ao longo do texto, como em: “se não há mais tempo”.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Emprego de metáforas, como em: “a vida engata uma primeira e sai em disparada”.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-8-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "É ruivo? Tem olhos azuis? É homem ou mulher? Usa chapéu? Quem jogou Cara a Cara",
+      "statement": "[Questão 8 — ENEM 2022 / linguagens] (Ao divulgar a adaptação do jogo para questões relativas a ações e habilidades de mulheres notáveis, o texto busca) A alternativa correta é a letra A: \"Contribuir para a formação cidadã dos jogadores.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-8-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "É ruivo? Tem olhos azuis? É homem ou mulher? Usa chapéu? Quem jogou Cara a Cara",
+      "statement": "[Questão 8 — ENEM 2022 / linguagens] (Ao divulgar a adaptação do jogo para questões relativas a ações e habilidades de mulheres notáveis, o texto busca) A alternativa B é a resposta correta para a questão: \"Refutar modelos estereotipados de beleza e elegância.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Contribuir para a formação cidadã dos jogadores.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-9-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/9/b1a38f51-88f6-4686-9189-734021ee6771.png)",
+      "statement": "[Questão 9 — ENEM 2022 / linguagens] (Para convencer o público-alvo sobre a necessidade de um trânsito mais seguro, essa peça publicitária apela para o(a)) A alternativa correta é a letra A: \"Sentimento de culpa provocado no condutor causador de acidentes.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-9-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/9/b1a38f51-88f6-4686-9189-734021ee6771.png)",
+      "statement": "[Questão 9 — ENEM 2022 / linguagens] (Para convencer o público-alvo sobre a necessidade de um trânsito mais seguro, essa peça publicitária apela para o(a)) A alternativa B é a resposta correta para a questão: \"Dano psicológico causado nas vítimas da violência nas estradas.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Sentimento de culpa provocado no condutor causador de acidentes.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-10-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Ciente de que, no campo da criação, as inovações tecnológicas abrem amplo leque",
+      "statement": "[Questão 10 — ENEM 2022 / linguagens] (Segundo os autores citados no texto, a expansão de possibilidades no campo das manifestações artísticas promovida pela internet pode pôr em risco o(a)) A alternativa correta é a letra C: \"Proteção da produção estética.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-10-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Ciente de que, no campo da criação, as inovações tecnológicas abrem amplo leque",
+      "statement": "[Questão 10 — ENEM 2022 / linguagens] (Segundo os autores citados no texto, a expansão de possibilidades no campo das manifestações artísticas promovida pela internet pode pôr em risco o(a)) A alternativa A é a resposta correta para a questão: \"Sucesso dos artistas.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Proteção da produção estética.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-11-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Ora, sempre que surge uma nova técnica, ela quer demonstrar que revogará as regr",
+      "statement": "[Questão 11 — ENEM 2022 / linguagens] (O texto revela que, quando a sociedade promove o desenvolvimento de uma nova técnica, o que mais impacta seus usuários é a) A alternativa correta é a letra A: \"Dificuldade na apropriação da nova linguagem.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-11-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Ora, sempre que surge uma nova técnica, ela quer demonstrar que revogará as regr",
+      "statement": "[Questão 11 — ENEM 2022 / linguagens] (O texto revela que, quando a sociedade promove o desenvolvimento de uma nova técnica, o que mais impacta seus usuários é a) A alternativa B é a resposta correta para a questão: \"Valorização da utilização da nova tecnologia.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Dificuldade na apropriação da nova linguagem.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-12-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Papos**  — Me disseram…   — Disseram-me.   — Hein?   — O correto é “disseram-m",
+      "statement": "[Questão 12 — ENEM 2022 / linguagens] (Nesse texto, o uso da norma-padrão defendido por um dos personagens torna-se inadequado em razão do(a)) A alternativa correta é a letra B: \"Contexto de comunicação em que a conversa se dá.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-12-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Papos**  — Me disseram…   — Disseram-me.   — Hein?   — O correto é “disseram-m",
+      "statement": "[Questão 12 — ENEM 2022 / linguagens] (Nesse texto, o uso da norma-padrão defendido por um dos personagens torna-se inadequado em razão do(a)) A alternativa A é a resposta correta para a questão: \"Falta de compreensão causada pelo choque entre gerações.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Contexto de comunicação em que a conversa se dá.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-13-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "São vários os fatores, internos e externos, que influenciam os hábitos das pesso",
+      "statement": "[Questão 13 — ENEM 2022 / linguagens] (Ao analisarem a correlação entre os hábitos e o perfil socioeconômico dos usuários da internet no Brasil, os\npesquisadores) A alternativa correta é a letra B: \"Questionam a crença de que o acesso à informação é igualitário e democrático.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-13-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "São vários os fatores, internos e externos, que influenciam os hábitos das pesso",
+      "statement": "[Questão 13 — ENEM 2022 / linguagens] (Ao analisarem a correlação entre os hábitos e o perfil socioeconômico dos usuários da internet no Brasil, os\npesquisadores) A alternativa A é a resposta correta para a questão: \"Apontam o desenvolvimento econômico com solução para ampliar o uso da rede.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Questionam a crença de que o acesso à informação é igualitário e democrático.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-14-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**TEXTO I**   A língua não é uma nomenclatura, que se apõe a uma realidade pré-c",
+      "statement": "[Questão 14 — ENEM 2022 / linguagens] (O Texto II exemplifica o que se afirma no Texto I, na medida em que defende a ideia de que as escolhas lexicais são resultantes de um) A alternativa correta é a letra D: \"Processo de incorporação de preconceitos que são recorrentes na história de uma sociedade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-14-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**TEXTO I**   A língua não é uma nomenclatura, que se apõe a uma realidade pré-c",
+      "statement": "[Questão 14 — ENEM 2022 / linguagens] (O Texto II exemplifica o que se afirma no Texto I, na medida em que defende a ideia de que as escolhas lexicais são resultantes de um) A alternativa A é a resposta correta para a questão: \"Expediente próprio do sistema linguístico que nos apresenta diferentes possibilidades para traduzir estados de coisas.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Processo de incorporação de preconceitos que são recorrentes na história de uma sociedade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-15-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/15/8319bd69-f738-464b-bf9b-14f73e03df8f.png)",
+      "statement": "[Questão 15 — ENEM 2022 / linguagens] (Considerando-se a função social dos posts, essa imagem evidencia a apropriação de outro gênero com o objetivo de) A alternativa correta é a letra B: \"Divulgar o projeto sobre transparência da administração pública.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-15-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/15/8319bd69-f738-464b-bf9b-14f73e03df8f.png)",
+      "statement": "[Questão 15 — ENEM 2022 / linguagens] (Considerando-se a função social dos posts, essa imagem evidencia a apropriação de outro gênero com o objetivo de) A alternativa A é a resposta correta para a questão: \"Promover o uso adequado de campanhas publicitárias do governo.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Divulgar o projeto sobre transparência da administração pública.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-16-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Ela era linda. Gostava de dançar, fazia teatro em São Paulo e sonhava ser atriz",
+      "statement": "[Questão 16 — ENEM 2022 / linguagens] (O texto é exemplar de um gênero discursivo que cumpre a função social de) A alternativa correta é a letra E: \"Avaliar, por meio de análise crítica, o filme em referência.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-16-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Ela era linda. Gostava de dançar, fazia teatro em São Paulo e sonhava ser atriz",
+      "statement": "[Questão 16 — ENEM 2022 / linguagens] (O texto é exemplar de um gênero discursivo que cumpre a função social de) A alternativa A é a resposta correta para a questão: \"Narrar, por meio de imagem e poesia, cenas da vida das irmãs Petra e Elena.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Avaliar, por meio de análise crítica, o filme em referência.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-17-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**PALAVRA**   As gramáticas classificam as palavras em substantivo, adjetivo, ve",
+      "statement": "[Questão 17 — ENEM 2022 / linguagens] (Esse texto, que simula um verbete para a palavra “palavra”, constitui-se como um poema porque) A alternativa correta é a letra B: \"Utiliza o recurso expressivo da metáfora, como em \"As palavras têm corpo e alma\".\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-17-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**PALAVRA**   As gramáticas classificam as palavras em substantivo, adjetivo, ve",
+      "statement": "[Questão 17 — ENEM 2022 / linguagens] (Esse texto, que simula um verbete para a palavra “palavra”, constitui-se como um poema porque) A alternativa A é a resposta correta para a questão: \"Tematiza o fazer poético, como em \"Os poetas classificam as palavras pela alma\".\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Utiliza o recurso expressivo da metáfora, como em \"As palavras têm corpo e alma\".\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-18-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Morte lenta ao luso infame que inventou a calçada portuguesa. Maldito D. Manuel",
+      "statement": "[Questão 18 — ENEM 2022 / linguagens] (O recurso que caracteriza a organização estrutural desse texto é o(a)) A alternativa correta é a letra A: \"Justaposição de sequências verbais e nominais.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-18-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Morte lenta ao luso infame que inventou a calçada portuguesa. Maldito D. Manuel",
+      "statement": "[Questão 18 — ENEM 2022 / linguagens] (O recurso que caracteriza a organização estrutural desse texto é o(a)) A alternativa B é a resposta correta para a questão: \"Mudança de eventos resultante do jogo temporal.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Justaposição de sequências verbais e nominais.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-19-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Pisoteamento, arrastão, empurra-empurra, agressões, vandalismo e até furto a um",
+      "statement": "[Questão 19 — ENEM 2022 / linguagens] (Nesse texto, a violência no futebol está caracterizada como um(a)) A alternativa correta é a letra C: \"Reflexo da precariedade da organização social no país.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-19-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Pisoteamento, arrastão, empurra-empurra, agressões, vandalismo e até furto a um",
+      "statement": "[Questão 19 — ENEM 2022 / linguagens] (Nesse texto, a violência no futebol está caracterizada como um(a)) A alternativa A é a resposta correta para a questão: \"Problema social localizado numa região do país.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Reflexo da precariedade da organização social no país.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-20-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Seis em cada dez pessoas com 15 anos ou mais não praticam esporte ou atividade f",
+      "statement": "[Questão 20 — ENEM 2022 / linguagens] (Com base na pesquisa e em uma visão ampliada de saúde, para a prática regular de exercícios ter influência significativa na saúde dos brasileiros, é necessário o desenvolvimento de estratégias que) A alternativa correta é a letra C: \"Facilitem a adoção da prática de exercícios, com ações relacionadas à educação e à distribuição de renda.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-20-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Seis em cada dez pessoas com 15 anos ou mais não praticam esporte ou atividade f",
+      "statement": "[Questão 20 — ENEM 2022 / linguagens] (Com base na pesquisa e em uma visão ampliada de saúde, para a prática regular de exercícios ter influência significativa na saúde dos brasileiros, é necessário o desenvolvimento de estratégias que) A alternativa A é a resposta correta para a questão: \"Promovam a melhoria da aptidão da população, dedicando-se mais tempo aos esportes.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Facilitem a adoção da prática de exercícios, com ações relacionadas à educação e à distribuição de renda.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-21-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**A escrava**  – Admira-me —, disse uma senhora de sentimentos sinceramente abol",
+      "statement": "[Questão 21 — ENEM 2022 / linguagens] (Inscrito na estética romântica da literatura brasileira, o conto descortina aspectos da realidade nacional no século XIX ao) A alternativa correta é a letra B: \"Apontar a hipocrisia do discurso conservador na defesa da escravidão.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-21-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**A escrava**  – Admira-me —, disse uma senhora de sentimentos sinceramente abol",
+      "statement": "[Questão 21 — ENEM 2022 / linguagens] (Inscrito na estética romântica da literatura brasileira, o conto descortina aspectos da realidade nacional no século XIX ao) A alternativa A é a resposta correta para a questão: \"Revelar a imposição de crenças religiosas a pessoas escravizadas.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Apontar a hipocrisia do discurso conservador na defesa da escravidão.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-22-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**TEXTO I**  **Projeto Mural Eletrônico desenvolvido no INT, semelhante a um tot",
+      "statement": "[Questão 22 — ENEM 2022 / linguagens] (Considerando-se o tema tecnologias e acessibilidade, os textos I e II aproximam-se porque apresentam projetos que) A alternativa correta é a letra E: \"Têm como objetivo a disseminação do conhecimento.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-22-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**TEXTO I**  **Projeto Mural Eletrônico desenvolvido no INT, semelhante a um tot",
+      "statement": "[Questão 22 — ENEM 2022 / linguagens] (Considerando-se o tema tecnologias e acessibilidade, os textos I e II aproximam-se porque apresentam projetos que) A alternativa A é a resposta correta para a questão: \"Garantem a igualdade entre as pessoas.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Têm como objetivo a disseminação do conhecimento.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-23-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Mas seu olhar verde, inconfundível, impressionante, iluminava com sua luz mister",
+      "statement": "[Questão 23 — ENEM 2022 / linguagens] (Ao descrever os olhos de Maria Santa, o narrador estabelece correlações que refletem a) A alternativa correta é a letra E: \"Marca de antigos sofrimentos no fluxo de consciência.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-23-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Mas seu olhar verde, inconfundível, impressionante, iluminava com sua luz mister",
+      "statement": "[Questão 23 — ENEM 2022 / linguagens] (Ao descrever os olhos de Maria Santa, o narrador estabelece correlações que refletem a) A alternativa A é a resposta correta para a questão: \"Caracterização da personagem como mestiça.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Marca de antigos sofrimentos no fluxo de consciência.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-25-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "A conquista da medalha de prata por Rayssa Leal, no _skate street_ nos Jogos Olí",
+      "statement": "[Questão 25 — ENEM 2022 / linguagens] (O discurso da jornalista traz questionamentos sobre a relação da conquista da skatista com a) A alternativa correta é a letra C: \"Desconstrução da noção do skate como modalidade masculina.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-25-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "A conquista da medalha de prata por Rayssa Leal, no _skate street_ nos Jogos Olí",
+      "statement": "[Questão 25 — ENEM 2022 / linguagens] (O discurso da jornalista traz questionamentos sobre a relação da conquista da skatista com a) A alternativa A é a resposta correta para a questão: \"Conciliação do jornalismo com a prática do skate.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Desconstrução da noção do skate como modalidade masculina.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-26-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Assentamento**  Assentamento   Zanza daqui   Zanza pra acolá   Fim de feira, p",
+      "statement": "[Questão 26 — ENEM 2022 / linguagens] (Nesse texto, predomina a função poética da linguagem. Entretanto, a função emotiva pode ser identificada no verso:) A alternativa correta é a letra C: \"“A cidade não mora mais em mim”.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-26-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Assentamento**  Assentamento   Zanza daqui   Zanza pra acolá   Fim de feira, p",
+      "statement": "[Questão 26 — ENEM 2022 / linguagens] (Nesse texto, predomina a função poética da linguagem. Entretanto, a função emotiva pode ser identificada no verso:) A alternativa A é a resposta correta para a questão: \"“Zanza pra acolá”.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"“A cidade não mora mais em mim”.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-27-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/27/033b9d75-d730-4b7f-abfd-79a09bc6c18b.png)",
+      "statement": "[Questão 27 — ENEM 2022 / linguagens] (A articulação entre os elementos verbais e os não verbais do texto tem como propósito desencadear a) A alternativa correta é a letra B: \"Revisão de representações estereotipadas de gênero.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-27-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/27/033b9d75-d730-4b7f-abfd-79a09bc6c18b.png)",
+      "statement": "[Questão 27 — ENEM 2022 / linguagens] (A articulação entre os elementos verbais e os não verbais do texto tem como propósito desencadear a) A alternativa A é a resposta correta para a questão: \"Identificação de distinções entre mulheres e homens.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Revisão de representações estereotipadas de gênero.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-28-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**As línguas silenciadas do Brasil**  Para aprender a língua de seu povo, o prof",
+      "statement": "[Questão 28 — ENEM 2022 / linguagens] (O movimento de recuperação da língua patxôhã assume um caráter identitário peculiar na medida em que) A alternativa correta é a letra B: \"Conjuga o ato de resistência étnica à preservação da memória cultural.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-28-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**As línguas silenciadas do Brasil**  Para aprender a língua de seu povo, o prof",
+      "statement": "[Questão 28 — ENEM 2022 / linguagens] (O movimento de recuperação da língua patxôhã assume um caráter identitário peculiar na medida em que) A alternativa A é a resposta correta para a questão: \"Denuncia o processo de perseguição histórica sofrida pelos povos indígenas.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Conjuga o ato de resistência étnica à preservação da memória cultural.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-29-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Esaú e Jacó**  Bárbara entrou, enquanto o pai pegou da viola e passou ao patam",
+      "statement": "[Questão 29 — ENEM 2022 / linguagens] (No relato da visita de duas mulheres ricas a uma vidente no Morro do Castelo, a ironia — um dos traços mais representativos da narrativa machadiana — consiste no) A alternativa correta é a letra D: \"Misto de singeleza e astúcia dos gestos da personagem.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-29-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Esaú e Jacó**  Bárbara entrou, enquanto o pai pegou da viola e passou ao patam",
+      "statement": "[Questão 29 — ENEM 2022 / linguagens] (No relato da visita de duas mulheres ricas a uma vidente no Morro do Castelo, a ironia — um dos traços mais representativos da narrativa machadiana — consiste no) A alternativa A é a resposta correta para a questão: \"Modo de vestir dos moradores do morro carioca.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Misto de singeleza e astúcia dos gestos da personagem.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-30-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "A senhora manifestava-se por atos, por gestos, e sobretudo por um certo silêncio",
+      "statement": "[Questão 30 — ENEM 2022 / linguagens] (No trecho do romance naturalista, a forma como o narrador julga comportamentos e emoções das personagens femininas revela influência do pensamento) A alternativa correta é a letra C: \"Científico, considerando o ser humano como um fenômeno biológico.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-30-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "A senhora manifestava-se por atos, por gestos, e sobretudo por um certo silêncio",
+      "statement": "[Questão 30 — ENEM 2022 / linguagens] (No trecho do romance naturalista, a forma como o narrador julga comportamentos e emoções das personagens femininas revela influência do pensamento) A alternativa A é a resposta correta para a questão: \"Capitalista, marcado pela distribuição funcional do trabalho.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Científico, considerando o ser humano como um fenômeno biológico.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-31-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Era o êxodo da seca de 1898. Uma ressurreição de cemitérios antigos — esqueletos",
+      "statement": "[Questão 31 — ENEM 2022 / linguagens] (Os recursos composicionais que inserem a obra no chamado “Romance de 30” da literatura brasileira manifestam-se aqui no(a)) A alternativa correta é a letra A: \"Desenho cru da realidade dramática dos retirantes.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-31-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Era o êxodo da seca de 1898. Uma ressurreição de cemitérios antigos — esqueletos",
+      "statement": "[Questão 31 — ENEM 2022 / linguagens] (Os recursos composicionais que inserem a obra no chamado “Romance de 30” da literatura brasileira manifestam-se aqui no(a)) A alternativa B é a resposta correta para a questão: \"Indefinição dos espaços para efeito de generalização.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Desenho cru da realidade dramática dos retirantes.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-32-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/32/fe5e06b1-daf2-46e0-9485-5b2f32e59641.jpg)",
+      "statement": "[Questão 32 — ENEM 2022 / linguagens] (O texto sobre os chamados nativos digitais traz informações com a função de) A alternativa correta é a letra A: \"Propor ações específicas para cada etapa da infância.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-32-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/32/fe5e06b1-daf2-46e0-9485-5b2f32e59641.jpg)",
+      "statement": "[Questão 32 — ENEM 2022 / linguagens] (O texto sobre os chamados nativos digitais traz informações com a função de) A alternativa B é a resposta correta para a questão: \"Estabelecer regras que devem ser seguidas à risca.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Propor ações específicas para cada etapa da infância.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-33-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Notas**  Soluços, lágrimas, casa armada, veludo preto nos portais, um homem qu",
+      "statement": "[Questão 33 — ENEM 2022 / linguagens] (O recurso linguístico que permite o Machado de Assis considerar o capítulo de Memórias Póstumas de Brás Cubas como inventário é a:) A alternativa correta é a letra A: \"Enumeração de objetos e fatos\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-33-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Notas**  Soluços, lágrimas, casa armada, veludo preto nos portais, um homem qu",
+      "statement": "[Questão 33 — ENEM 2022 / linguagens] (O recurso linguístico que permite o Machado de Assis considerar o capítulo de Memórias Póstumas de Brás Cubas como inventário é a:) A alternativa B é a resposta correta para a questão: \"Predominância de linguagem objetiva\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Enumeração de objetos e fatos\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-34-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Criado há cerca de 20 anos na Califórnia, o mountainboard é um esporte de aventu",
+      "statement": "[Questão 34 — ENEM 2022 / linguagens] (A história da prática do mountainboard representa uma das principais marcas das atividades de aventura, caracterizada pela) A alternativa correta é a letra D: \"Criatividade para adaptações a novos espaços.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-34-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Criado há cerca de 20 anos na Califórnia, o mountainboard é um esporte de aventu",
+      "statement": "[Questão 34 — ENEM 2022 / linguagens] (A história da prática do mountainboard representa uma das principais marcas das atividades de aventura, caracterizada pela) A alternativa A é a resposta correta para a questão: \"Competitividade entre seus praticantes.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Criatividade para adaptações a novos espaços.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-35-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Ser cronista**  Sei que não sou, mas tenho meditado ligeiramente no assunto.",
+      "statement": "[Questão 35 — ENEM 2022 / linguagens] (No texto, ao refletir sobre a atividade de cronista, a autora questiona características do gênero crônica, como) A alternativa correta é a letra C: \"Brevidade no tratamento da temática\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-35-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Ser cronista**  Sei que não sou, mas tenho meditado ligeiramente no assunto.",
+      "statement": "[Questão 35 — ENEM 2022 / linguagens] (No texto, ao refletir sobre a atividade de cronista, a autora questiona características do gênero crônica, como) A alternativa A é a resposta correta para a questão: \"Relação distanciada entre os interlocutores.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Brevidade no tratamento da temática\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-36-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Projeto na Câmara de BH quer a vacinação gratuita de cães contra a leishmanios",
+      "statement": "[Questão 36 — ENEM 2022 / linguagens] (Essa notícia, além de cumprir sua função informativa, assume o papel de) A alternativa correta é a letra C: \"Conscientizar a população sobre grave problema de saúde pública.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-36-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Projeto na Câmara de BH quer a vacinação gratuita de cães contra a leishmanios",
+      "statement": "[Questão 36 — ENEM 2022 / linguagens] (Essa notícia, além de cumprir sua função informativa, assume o papel de) A alternativa A é a resposta correta para a questão: \"Fiscalizar as ações de saúde e saneamento da cidade.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Conscientizar a população sobre grave problema de saúde pública.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-37-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**“Vida perfeita” em redes sociais pode afetar a saúde mental**  Nas várias rede",
+      "statement": "[Questão 37 — ENEM 2022 / linguagens] (Associada ao ideário de uma “vida perfeita”, a positividade tóxica mencionada no texto é um fenômeno social recente, que se constitui com base em) A alternativa correta é a letra A: \"Representações estereotipadas e superficiais de felicidade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-37-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**“Vida perfeita” em redes sociais pode afetar a saúde mental**  Nas várias rede",
+      "statement": "[Questão 37 — ENEM 2022 / linguagens] (Associada ao ideário de uma “vida perfeita”, a positividade tóxica mencionada no texto é um fenômeno social recente, que se constitui com base em) A alternativa B é a resposta correta para a questão: \"Ressignificações contemporâneas do conceito de alegria.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Representações estereotipadas e superficiais de felicidade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-38-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**TEXTO I**  ![](https://enem.dev/2022/questions/38/951f4c93-65de-4b4b-af99-7d63",
+      "statement": "[Questão 38 — ENEM 2022 / linguagens] (Produzida no início do século XVII, a obra maneirista distingue-se pela) A alternativa correta é a letra B: \"Distorção ao representar a figura humana.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-38-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**TEXTO I**  ![](https://enem.dev/2022/questions/38/951f4c93-65de-4b4b-af99-7d63",
+      "statement": "[Questão 38 — ENEM 2022 / linguagens] (Produzida no início do século XVII, a obra maneirista distingue-se pela) A alternativa A é a resposta correta para a questão: \"Representação da nudez masculina.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Distorção ao representar a figura humana.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-39-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/39/f8b8fbe9-4995-4418-a831-315a156941c4.jpg)",
+      "statement": "[Questão 39 — ENEM 2022 / linguagens] (De acordo com os textos I e II, compreende-se que a obra minimalista é uma) A alternativa correta é a letra E: \"Combinação de formas sintéticas no espaço utilizado.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-39-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/39/f8b8fbe9-4995-4418-a831-315a156941c4.jpg)",
+      "statement": "[Questão 39 — ENEM 2022 / linguagens] (De acordo com os textos I e II, compreende-se que a obra minimalista é uma) A alternativa A é a resposta correta para a questão: \"Representação da simplicidade pelo artista.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Combinação de formas sintéticas no espaço utilizado.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-40-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Firmo, o vaqueiro**  No dia seguinte, à hora em que saía o gado, estava eu deb",
+      "statement": "[Questão 40 — ENEM 2022 / linguagens] (A passagem registra um momento em que a expressividade lírica é reforçada pela) A alternativa correta é a letra D: \"Afetividade demonstrada ao noticiar a morte do cantador.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-40-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Firmo, o vaqueiro**  No dia seguinte, à hora em que saía o gado, estava eu deb",
+      "statement": "[Questão 40 — ENEM 2022 / linguagens] (A passagem registra um momento em que a expressividade lírica é reforçada pela) A alternativa A é a resposta correta para a questão: \"Plasticidade da imagem do rebanho reunido.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Afetividade demonstrada ao noticiar a morte do cantador.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-41-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**O bebê de tarlatana rosa**  – \\[…\\] Na terça desliguei-me do grupo e caí no ma",
+      "statement": "[Questão 41 — ENEM 2022 / linguagens] (No texto, o personagem vincula ao carnaval atitudes e reações coletivas diante das quais expressa) A alternativa correta é a letra B: \"Atração e asco perante atitudes libertinas.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-41-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**O bebê de tarlatana rosa**  – \\[…\\] Na terça desliguei-me do grupo e caí no ma",
+      "statement": "[Questão 41 — ENEM 2022 / linguagens] (No texto, o personagem vincula ao carnaval atitudes e reações coletivas diante das quais expressa) A alternativa A é a resposta correta para a questão: \"Consagração da alegria do povo.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Atração e asco perante atitudes libertinas.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-42-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**10 de maio**  Fui na delegacia e falei com o tenente. Que homem amavel! Se eu",
+      "statement": "[Questão 42 — ENEM 2022 / linguagens] (A partir da intimação recebida pelo filho de 9 anos, a autora faz uma reflexão em que transparece a) A alternativa correta é a letra D: \"Resposta irônica ante o discurso da autoridade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-42-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**10 de maio**  Fui na delegacia e falei com o tenente. Que homem amavel! Se eu",
+      "statement": "[Questão 42 — ENEM 2022 / linguagens] (A partir da intimação recebida pelo filho de 9 anos, a autora faz uma reflexão em que transparece a) A alternativa A é a resposta correta para a questão: \"Lição de vida comunicada pelo tenente.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Resposta irônica ante o discurso da autoridade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-43-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Vanda vinha do interior de Minas Gerais e de dentro de um livro de Charles Dicke",
+      "statement": "[Questão 43 — ENEM 2022 / linguagens] (Pela ótica do narrador, a trajetória da empregada de sua casa assume um efeito expressivo decorrente) A alternativa correta é a letra E: \"Representação anedótica de atos de violência.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-43-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Vanda vinha do interior de Minas Gerais e de dentro de um livro de Charles Dicke",
+      "statement": "[Questão 43 — ENEM 2022 / linguagens] (Pela ótica do narrador, a trajetória da empregada de sua casa assume um efeito expressivo decorrente) A alternativa A é a resposta correta para a questão: \"Citação a referências literárias tradicionais.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Representação anedótica de atos de violência.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-44-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**TEXTO I**  ![](https://enem.dev/2022/questions/44/510dde52-fd88-4c3a-88bd-ceda",
+      "statement": "[Questão 44 — ENEM 2022 / linguagens] (A instalação In absentia propõe um diálogo com o ready-made Roda de bicicleta, demonstrando que) A alternativa correta é a letra C: \"As criações desmistificam os valores estéticos estabelecidos.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-44-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**TEXTO I**  ![](https://enem.dev/2022/questions/44/510dde52-fd88-4c3a-88bd-ceda",
+      "statement": "[Questão 44 — ENEM 2022 / linguagens] (A instalação In absentia propõe um diálogo com o ready-made Roda de bicicleta, demonstrando que) A alternativa A é a resposta correta para a questão: \"As formas de criticar obras do passado se repetem.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"As criações desmistificam os valores estéticos estabelecidos.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-45-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "O Recife fervilhava no começo da década de 1990, e os artistas trabalhavam para",
+      "statement": "[Questão 45 — ENEM 2022 / linguagens] (Chico Science foi fundamental para a renovação da música pernambucana, fato que se deu pela) A alternativa correta é a letra E: \"Integração de referenciais culturais de diferentes origens, criando uma nova combinação estética.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-45-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "O Recife fervilhava no começo da década de 1990, e os artistas trabalhavam para",
+      "statement": "[Questão 45 — ENEM 2022 / linguagens] (Chico Science foi fundamental para a renovação da música pernambucana, fato que se deu pela) A alternativa A é a resposta correta para a questão: \"Utilização de aparelhos musicais eletrônicos em lugar dos instrumentos tradicionais.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Integração de referenciais culturais de diferentes origens, criando uma nova combinação estética.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2022-136-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma máquina em operação tem sua temperatura T monitorada por meio de um registro",
+      "statement": "[Questão 136 — ENEM 2022 / matematica] (Quantas vezes a velocidade do pistão se anulou durante as 10 horas de funcionamento?) A alternativa correta é a letra E: \"5\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-136-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma máquina em operação tem sua temperatura T monitorada por meio de um registro",
+      "statement": "[Questão 136 — ENEM 2022 / matematica] (Quantas vezes a velocidade do pistão se anulou durante as 10 horas de funcionamento?) A alternativa A é a resposta correta para a questão: \"1\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"5\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-138-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O gráfico apresenta os totais de receitas e despesas de uma empresa, expressos e",
+      "statement": "[Questão 138 — ENEM 2022 / matematica] (Qual é a mediana, em milhão de reais, dos valores dos lucros apurados pela empresa nesse ano?) A alternativa correta é a letra D: \"3,0\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-138-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O gráfico apresenta os totais de receitas e despesas de uma empresa, expressos e",
+      "statement": "[Questão 138 — ENEM 2022 / matematica] (Qual é a mediana, em milhão de reais, dos valores dos lucros apurados pela empresa nesse ano?) A alternativa A é a resposta correta para a questão: \"1,5\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"3,0\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-139-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um casal está reformando a cozinha de casa e decidiu comprar um refrigerador nov",
+      "statement": "[Questão 139 — ENEM 2022 / matematica] (Esse refrigerador tem altura e largura máximas, em metro, respectivamente, iguais a) A alternativa correta é a letra A: \"1,80 e 0,60.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-139-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um casal está reformando a cozinha de casa e decidiu comprar um refrigerador nov",
+      "statement": "[Questão 139 — ENEM 2022 / matematica] (Esse refrigerador tem altura e largura máximas, em metro, respectivamente, iguais a) A alternativa B é a resposta correta para a questão: \"1,80 e 0,70.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"1,80 e 0,60.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-140-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Foram convidadas 32 equipes para um torneio de futebol, que foram divididas em 8",
+      "statement": "[Questão 140 — ENEM 2022 / matematica] (O número mínimo de dias necessários para a realização desse torneio é) A alternativa correta é a letra B: \"25.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-140-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Foram convidadas 32 equipes para um torneio de futebol, que foram divididas em 8",
+      "statement": "[Questão 140 — ENEM 2022 / matematica] (O número mínimo de dias necessários para a realização desse torneio é) A alternativa A é a resposta correta para a questão: \"22.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"25.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-142-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma montadora de automóveis divulgou que oferta a seus clientes mais de 1 000 co",
+      "statement": "[Questão 142 — ENEM 2022 / matematica] (Para ser fiel à divulgação feita, a quantidade mínima de cores que a montadora deverá disponibilizar a seus clientes é) A alternativa correta é a letra B: \"9.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-142-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma montadora de automóveis divulgou que oferta a seus clientes mais de 1 000 co",
+      "statement": "[Questão 142 — ENEM 2022 / matematica] (Para ser fiel à divulgação feita, a quantidade mínima de cores que a montadora deverá disponibilizar a seus clientes é) A alternativa A é a resposta correta para a questão: \"8.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"9.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-145-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O pacote básico de um jogo para smartphone, que é vendido a R$ 50,00, contém 2 0",
+      "statement": "[Questão 145 — ENEM 2022 / matematica] (A quantidade de moedas de ouro que a empresa deverá inserir ao pacote especial, para que seja mantida a mesma proporção existente entre as quantidades de gemas e de moedas de ouro contidas no pacote básico, é) A alternativa correta é a letra E: \"400 000.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-145-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O pacote básico de um jogo para smartphone, que é vendido a R$ 50,00, contém 2 0",
+      "statement": "[Questão 145 — ENEM 2022 / matematica] (A quantidade de moedas de ouro que a empresa deverá inserir ao pacote especial, para que seja mantida a mesma proporção existente entre as quantidades de gemas e de moedas de ouro contidas no pacote básico, é) A alternativa A é a resposta correta para a questão: \"50 000.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"400 000.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-146-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um parque tem dois circuitos de tamanhos diferentes para corridas. Um corredor t",
+      "statement": "[Questão 146 — ENEM 2022 / matematica] (A soma do número de voltas em torno dos dois circuitos, no segundo dia, será) A alternativa correta é a letra E: \"16\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-146-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um parque tem dois circuitos de tamanhos diferentes para corridas. Um corredor t",
+      "statement": "[Questão 146 — ENEM 2022 / matematica] (A soma do número de voltas em torno dos dois circuitos, no segundo dia, será) A alternativa A é a resposta correta para a questão: \"10.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"16\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-147-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma equipe de marketing digital foi contratada para aumentar as vendas de um pro",
+      "statement": "[Questão 147 — ENEM 2022 / matematica] (O aumento na quantidade de compradores, em consequência dessa segunda divulgação, em relação\nao que foi registrado com a primeira divulgação, foi classificado como) A alternativa correta é a letra C: \"Bom.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-147-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma equipe de marketing digital foi contratada para aumentar as vendas de um pro",
+      "statement": "[Questão 147 — ENEM 2022 / matematica] (O aumento na quantidade de compradores, em consequência dessa segunda divulgação, em relação\nao que foi registrado com a primeira divulgação, foi classificado como) A alternativa A é a resposta correta para a questão: \"Não satisfatório.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Bom.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-149-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma das informações que pode auxiliar no dimensionamento do número de pediatras",
+      "statement": "[Questão 149 — ENEM 2022 / matematica] (O número que representa a mediana da quantidade de crianças por família nessa região é) A alternativa correta é a letra B: \"1,5.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-149-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma das informações que pode auxiliar no dimensionamento do número de pediatras",
+      "statement": "[Questão 149 — ENEM 2022 / matematica] (O número que representa a mediana da quantidade de crianças por família nessa região é) A alternativa A é a resposta correta para a questão: \"1,0.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"1,5.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-150-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em jogos de voleibol, um saque é invalidado se a bola atingir o teto do ginásio",
+      "statement": "[Questão 150 — ENEM 2022 / matematica] (O saque desse atleta foi invalidado) A alternativa correta é a letra D: \"Apenas nos ginásios I, II, III e IV.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-150-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em jogos de voleibol, um saque é invalidado se a bola atingir o teto do ginásio",
+      "statement": "[Questão 150 — ENEM 2022 / matematica] (O saque desse atleta foi invalidado) A alternativa A é a resposta correta para a questão: \"Apenas no ginásio I.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Apenas nos ginásios I, II, III e IV.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-150-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em jogos de voleibol, um saque é invalidado se a bola atingir o teto do ginásio",
+      "statement": "[Questão 150 — ENEM 2022 / matematica] (O saque desse atleta foi invalidado) A alternativa correta é a letra D: \"Apenas nos ginásios I, II, III e IV.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-150-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em jogos de voleibol, um saque é invalidado se a bola atingir o teto do ginásio",
+      "statement": "[Questão 150 — ENEM 2022 / matematica] (O saque desse atleta foi invalidado) A alternativa A é a resposta correta para a questão: \"Apenas no ginásio I.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Apenas nos ginásios I, II, III e IV.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-151-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um médico faz o acompanhamento clínico de um grupo de pessoas que realizam ativi",
+      "statement": "[Questão 151 — ENEM 2022 / matematica] (Para que a recomendação médica tenha efetivamente sido respeitada, a atividade física dessa pessoa, nesse dia, durou) A alternativa correta é a letra C: \"Mais de 45 e menos de 55 minutos.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-151-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um médico faz o acompanhamento clínico de um grupo de pessoas que realizam ativi",
+      "statement": "[Questão 151 — ENEM 2022 / matematica] (Para que a recomendação médica tenha efetivamente sido respeitada, a atividade física dessa pessoa, nesse dia, durou) A alternativa A é a resposta correta para a questão: \"30 minutos ou menos.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Mais de 45 e menos de 55 minutos.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-152-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em uma sala de cinema, para garantir que os espectadores vejam toda a imagem pro",
+      "statement": "[Questão 152 — ENEM 2022 / matematica] (Quantas fileiras de poltronas a sala comportará após essa ampliação?) A alternativa correta é a letra C: \"28\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-152-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em uma sala de cinema, para garantir que os espectadores vejam toda a imagem pro",
+      "statement": "[Questão 152 — ENEM 2022 / matematica] (Quantas fileiras de poltronas a sala comportará após essa ampliação?) A alternativa A é a resposta correta para a questão: \"26\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"28\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-153-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/153/f85bbaf3-e20e-48e7-8a5f-143804fa1743.png",
+      "statement": "[Questão 153 — ENEM 2022 / matematica] (Para isso, a empresa produzirá esses novos chocolates com medida do raio da base, em centímetro, igual a) A alternativa correta é a letra C: \"3,60.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-153-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/153/f85bbaf3-e20e-48e7-8a5f-143804fa1743.png",
+      "statement": "[Questão 153 — ENEM 2022 / matematica] (Para isso, a empresa produzirá esses novos chocolates com medida do raio da base, em centímetro, igual a) A alternativa A é a resposta correta para a questão: \"1,52.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"3,60.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-154-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em janeiro de 2013, foram declaradas 1 794 272 admissões e 1 765 372 desligament",
+      "statement": "[Questão 154 — ENEM 2022 / matematica] (De acordo com as informações dadas, o número de vagas criadas em janeiro de 2012 foi) A alternativa correta é a letra C: \"115 600.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-154-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em janeiro de 2013, foram declaradas 1 794 272 admissões e 1 765 372 desligament",
+      "statement": "[Questão 154 — ENEM 2022 / matematica] (De acordo com as informações dadas, o número de vagas criadas em janeiro de 2012 foi) A alternativa A é a resposta correta para a questão: \"16 514.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"115 600.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-158-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Ao analisar os dados de uma epidemia em uma cidade, peritos obtiveram um modelo",
+      "statement": "[Questão 158 — ENEM 2022 / matematica] (A proposta escolhida foi a) A alternativa correta é a letra C: \"III.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-158-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Ao analisar os dados de uma epidemia em uma cidade, peritos obtiveram um modelo",
+      "statement": "[Questão 158 — ENEM 2022 / matematica] (A proposta escolhida foi a) A alternativa A é a resposta correta para a questão: \"I.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"III.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-161-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma empresa de engenharia projetou uma casa com a forma de um retângulo para um",
+      "statement": "[Questão 161 — ENEM 2022 / matematica] (A medida real da área da varanda, em metro quadrado, é) A alternativa correta é a letra A: \"33,40\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-161-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma empresa de engenharia projetou uma casa com a forma de um retângulo para um",
+      "statement": "[Questão 161 — ENEM 2022 / matematica] (A medida real da área da varanda, em metro quadrado, é) A alternativa B é a resposta correta para a questão: \"66,80\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"33,40\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-162-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma loja de roupas fixou uma meta de vendas de 77 000 reais para um determinado",
+      "statement": "[Questão 162 — ENEM 2022 / matematica] (Ao final do trigésimo dia, quanto faltará no volume de vendas, em real, para que a meta fixada para o mês seja alcançada?) A alternativa correta é a letra C: \"11 000\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-162-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma loja de roupas fixou uma meta de vendas de 77 000 reais para um determinado",
+      "statement": "[Questão 162 — ENEM 2022 / matematica] (Ao final do trigésimo dia, quanto faltará no volume de vendas, em real, para que a meta fixada para o mês seja alcançada?) A alternativa A é a resposta correta para a questão: \"5 000\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"11 000\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-163-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em uma universidade, atuam professores que estão enquadrados funcionalmente pela",
+      "statement": "[Questão 163 — ENEM 2022 / matematica] (Mantido o número atual de professores com suas atuais titulações, o aumento salarial, em porcentagem, a ser concedido aos doutores deverá ser de, no máximo,) A alternativa correta é a letra D: \"30,0.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-163-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em uma universidade, atuam professores que estão enquadrados funcionalmente pela",
+      "statement": "[Questão 163 — ENEM 2022 / matematica] (Mantido o número atual de professores com suas atuais titulações, o aumento salarial, em porcentagem, a ser concedido aos doutores deverá ser de, no máximo,) A alternativa A é a resposta correta para a questão: \"14,4.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"30,0.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-164-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um borrifador de atuação automática libera, a cada acionamento, uma mesma quanti",
+      "statement": "[Questão 164 — ENEM 2022 / matematica] (A quantidade de inseticida que é liberada a cada acionamento do borrifador, em mililitro, é) A alternativa correta é a letra B: \"0,200.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-164-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um borrifador de atuação automática libera, a cada acionamento, uma mesma quanti",
+      "statement": "[Questão 164 — ENEM 2022 / matematica] (A quantidade de inseticida que é liberada a cada acionamento do borrifador, em mililitro, é) A alternativa A é a resposta correta para a questão: \"0,125.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"0,200.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-165-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Definem-se o dia e o ano de um planeta de um sistema solar como sendo, respectiv",
+      "statement": "[Questão 165 — ENEM 2022 / matematica] (No planeta Z, seu ano corresponderia a quantos de seus dias?) A alternativa correta é a letra A: \"2,5\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-165-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Definem-se o dia e o ano de um planeta de um sistema solar como sendo, respectiv",
+      "statement": "[Questão 165 — ENEM 2022 / matematica] (No planeta Z, seu ano corresponderia a quantos de seus dias?) A alternativa B é a resposta correta para a questão: \"10,0\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"2,5\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-166-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em uma competição de velocidade, diz-se que há uma ultrapassagem quando um veícu",
+      "statement": "[Questão 166 — ENEM 2022 / matematica] (Qual o número de ultrapassagens, após o início da competição, efetuadas pelo veículo que chegou em\núltimo lugar?) A alternativa correta é a letra A: \"1\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-166-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em uma competição de velocidade, diz-se que há uma ultrapassagem quando um veícu",
+      "statement": "[Questão 166 — ENEM 2022 / matematica] (Qual o número de ultrapassagens, após o início da competição, efetuadas pelo veículo que chegou em\núltimo lugar?) A alternativa B é a resposta correta para a questão: \"2\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"1\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-167-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em uma loja, o preço promocional de uma geladeira é de R$ 1 000,00 para pagament",
+      "statement": "[Questão 167 — ENEM 2022 / matematica] (O valor apresentado pela loja, comparado ao valor calculado pela cliente, foi) A alternativa correta é a letra A: \"R$ 2,00 menor.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-167-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em uma loja, o preço promocional de uma geladeira é de R$ 1 000,00 para pagament",
+      "statement": "[Questão 167 — ENEM 2022 / matematica] (O valor apresentado pela loja, comparado ao valor calculado pela cliente, foi) A alternativa B é a resposta correta para a questão: \"R$ 100,00 menor.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"R$ 2,00 menor.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-168-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma pessoa precisa se deslocar de automóvel do ponto P para o ponto Q, indicados",
+      "statement": "[Questão 168 — ENEM 2022 / matematica] (A sequência de letras que descreve o caminho poligonal destacado é) A alternativa correta é a letra C: \"DFEFDDEEFFD.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-168-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma pessoa precisa se deslocar de automóvel do ponto P para o ponto Q, indicados",
+      "statement": "[Questão 168 — ENEM 2022 / matematica] (A sequência de letras que descreve o caminho poligonal destacado é) A alternativa A é a resposta correta para a questão: \"DDEFDDEEFFD.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"DFEFDDEEFFD.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-169-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma loja comercializa cinco modelos de caixas-d’água (I, II, III, IV e V), todos",
+      "statement": "[Questão 169 — ENEM 2022 / matematica] (O modelo escolhido deve ser o) A alternativa correta é a letra E: \"V.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-169-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma loja comercializa cinco modelos de caixas-d’água (I, II, III, IV e V), todos",
+      "statement": "[Questão 169 — ENEM 2022 / matematica] (O modelo escolhido deve ser o) A alternativa A é a resposta correta para a questão: \"I.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"V.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-170-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "No período de 2005 a 2013, o valor de venda dos imóveis em uma cidade apresentou",
+      "statement": "[Questão 170 — ENEM 2022 / matematica] (Com base nos dados fornecidos, em que ano a rentabilidade do aluguel foi maior?) A alternativa correta é a letra B: \"2007\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-170-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "No período de 2005 a 2013, o valor de venda dos imóveis em uma cidade apresentou",
+      "statement": "[Questão 170 — ENEM 2022 / matematica] (Com base nos dados fornecidos, em que ano a rentabilidade do aluguel foi maior?) A alternativa A é a resposta correta para a questão: \"2005\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"2007\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-171-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Nos cinco jogos finais da última temporada, com uma média de 18 pontos por jogo,",
+      "statement": "[Questão 171 — ENEM 2022 / matematica] (O jogador que precisa fazer a menor quantidade de pontos no quinto jogo, para igualar a média de pontos do melhor jogador da temporada passada, é o) A alternativa correta é a letra A: \"I.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-171-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Nos cinco jogos finais da última temporada, com uma média de 18 pontos por jogo,",
+      "statement": "[Questão 171 — ENEM 2022 / matematica] (O jogador que precisa fazer a menor quantidade de pontos no quinto jogo, para igualar a média de pontos do melhor jogador da temporada passada, é o) A alternativa B é a resposta correta para a questão: \"II.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"I.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-172-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um casal planeja construir em sua chácara uma piscina com o formato de um parale",
+      "statement": "[Questão 172 — ENEM 2022 / matematica] (O projeto que o casal deverá escolher será o) A alternativa correta é a letra B: \"II.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-172-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um casal planeja construir em sua chácara uma piscina com o formato de um parale",
+      "statement": "[Questão 172 — ENEM 2022 / matematica] (O projeto que o casal deverá escolher será o) A alternativa A é a resposta correta para a questão: \"I.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"II.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-173-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma instituição de ensino superior ofereceu vagas em um processo seletivo de ace",
+      "statement": "[Questão 173 — ENEM 2022 / matematica] (Qual foi o número total de candidatos inscritos nesse processo seletivo?) A alternativa correta é a letra D: \"1235\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-173-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma instituição de ensino superior ofereceu vagas em um processo seletivo de ace",
+      "statement": "[Questão 173 — ENEM 2022 / matematica] (Qual foi o número total de candidatos inscritos nesse processo seletivo?) A alternativa A é a resposta correta para a questão: \"200\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"1235\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-174-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Peças metálicas de aeronaves abandonadas em aeroportos serão recicladas. Uma des",
+      "statement": "[Questão 174 — ENEM 2022 / matematica] (Quantas dessas esferas poderão ser obtidas a partir de cada peça cilíndrica?) A alternativa correta é a letra D: \"4800\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-174-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Peças metálicas de aeronaves abandonadas em aeroportos serão recicladas. Uma des",
+      "statement": "[Questão 174 — ENEM 2022 / matematica] (Quantas dessas esferas poderão ser obtidas a partir de cada peça cilíndrica?) A alternativa A é a resposta correta para a questão: \"800\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"4800\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-175-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Ao escutar a notícia de que um filme recém-lançado arrecadou, no primeiro mês de",
+      "statement": "[Questão 175 — ENEM 2022 / matematica] (O número escrito pelo estudante foi) A alternativa correta é a letra E: \"1 350 000 000,00\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-175-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Ao escutar a notícia de que um filme recém-lançado arrecadou, no primeiro mês de",
+      "statement": "[Questão 175 — ENEM 2022 / matematica] (O número escrito pelo estudante foi) A alternativa A é a resposta correta para a questão: \"135 000,00.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"1 350 000 000,00\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-176-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2022/questions/176/eebeabf5-0dec-4070-abd5-f803bb370dd9.png",
+      "statement": "[Questão 176 — ENEM 2022 / matematica] (Pretende-se que a distância percorrida entre as duas cidades, pelas Rodovias 001 e 002, passando pelo ponto de conexão, seja a menor possível.\nDadas as exigências do projeto, qual das localizações sugeridas deve ser a escolhida para o ponto de conexão?) A alternativa correta é a letra D: \"IV\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-176-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2022/questions/176/eebeabf5-0dec-4070-abd5-f803bb370dd9.png",
+      "statement": "[Questão 176 — ENEM 2022 / matematica] (Pretende-se que a distância percorrida entre as duas cidades, pelas Rodovias 001 e 002, passando pelo ponto de conexão, seja a menor possível.\nDadas as exigências do projeto, qual das localizações sugeridas deve ser a escolhida para o ponto de conexão?) A alternativa A é a resposta correta para a questão: \"I\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"IV\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-177-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma pessoa precisa contratar um operário para fazer um serviço em sua casa. Para",
+      "statement": "[Questão 177 — ENEM 2022 / matematica] (Se a pessoa pretende gastar o mínimo possível com essa contratação, irá contratar o operário) A alternativa correta é a letra A: \"I.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-177-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma pessoa precisa contratar um operário para fazer um serviço em sua casa. Para",
+      "statement": "[Questão 177 — ENEM 2022 / matematica] (Se a pessoa pretende gastar o mínimo possível com essa contratação, irá contratar o operário) A alternativa B é a resposta correta para a questão: \"II.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"I.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-178-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma cozinheira produz docinhos especiais por encomenda. Usando uma receita-base",
+      "statement": "[Questão 178 — ENEM 2022 / matematica] (Quantas porções da receita-base de massa ela deve preparar para atender esse cliente?) A alternativa correta é a letra E: \"24\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-178-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma cozinheira produz docinhos especiais por encomenda. Usando uma receita-base",
+      "statement": "[Questão 178 — ENEM 2022 / matematica] (Quantas porções da receita-base de massa ela deve preparar para atender esse cliente?) A alternativa A é a resposta correta para a questão: \"2\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"24\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-179-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "A esperança de vida ao nascer é o número médio de anos que um indivíduo tende a",
+      "statement": "[Questão 179 — ENEM 2022 / matematica] (Caso a suposição feita tenha sido confirmada, a esperança de vida ao nascer no Brasil no ano de 2014 terá sido, em ano, igual a) A alternativa correta é a letra B: \"74,51.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2022-179-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "A esperança de vida ao nascer é o número médio de anos que um indivíduo tende a",
+      "statement": "[Questão 179 — ENEM 2022 / matematica] (Caso a suposição feita tenha sido confirmada, a esperança de vida ao nascer no Brasil no ano de 2014 terá sido, em ano, igual a) A alternativa A é a resposta correta para a questão: \"74,23.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"74,51.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2022",
+        "ano": 2022,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-6-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 6 — ENEM 2023 / linguagens] (A sessão do Comitê Olímpico Internacional (COI) aprovou uma mudança histórica e inédita no lema olímpico, criado em 1894 pelo Barão Pierre de Coubertin para expressar os valores e a excelência do esporte. Mais de 120 anos depois, o lema tem sua primeira alteração para ressaltar a solidariedade e incluir a palavra “juntos” mais rápido, mais alto, mais forte – juntos. A mudança foi aprovada por unanimidade pelos membros do COI e celebrada pelo presidente da entidade.\nDisponível em: https://ge.globo.com Acesso em: 10 nov. 2021 (adaptado)\nDe acordo com o texto, a alteração do lema olímpico teve como objetivo a) A alternativa correta é a letra D: \"Associação entre o lema olímpico e a cooperatividade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-6-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 6 — ENEM 2023 / linguagens] (A sessão do Comitê Olímpico Internacional (COI) aprovou uma mudança histórica e inédita no lema olímpico, criado em 1894 pelo Barão Pierre de Coubertin para expressar os valores e a excelência do esporte. Mais de 120 anos depois, o lema tem sua primeira alteração para ressaltar a solidariedade e incluir a palavra “juntos” mais rápido, mais alto, mais forte – juntos. A mudança foi aprovada por unanimidade pelos membros do COI e celebrada pelo presidente da entidade.\nDisponível em: https://ge.globo.com Acesso em: 10 nov. 2021 (adaptado)\nDe acordo com o texto, a alteração do lema olímpico teve como objetivo a) A alternativa A é a resposta correta para a questão: \"Unificação do lema anterior ao atual.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Associação entre o lema olímpico e a cooperatividade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-7-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Mais iluminada que outras**  Tenho dois seios, estas duas coxas, duas mãos que",
+      "statement": "[Questão 7 — ENEM 2023 / linguagens] (Nesse texto, os recursos expressivos usados pela narradora) A alternativa correta é a letra A: \"Revelam as marcas da violência de raça e de gênero na construção da identidade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-7-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Mais iluminada que outras**  Tenho dois seios, estas duas coxas, duas mãos que",
+      "statement": "[Questão 7 — ENEM 2023 / linguagens] (Nesse texto, os recursos expressivos usados pela narradora) A alternativa B é a resposta correta para a questão: \"Questionam o pioneirismo do estado do Ceará no enfrentamento à escravidão.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Revelam as marcas da violência de raça e de gênero na construção da identidade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-8-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**De quem é esta língua?**  Uma pequena editora brasileira, a Urutau, acaba de l",
+      "statement": "[Questão 8 — ENEM 2023 / linguagens] (O texto de Agualusa tematiza o preconceito em relação ao português brasileiro. Com base no trecho citado pelo autor, infere-se que esse preconceito se deve) A alternativa correta é a letra C: \"À existência de uma língua ideal que alguns falantes lusitanos creem ser a falada em Portugal.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-8-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**De quem é esta língua?**  Uma pequena editora brasileira, a Urutau, acaba de l",
+      "statement": "[Questão 8 — ENEM 2023 / linguagens] (O texto de Agualusa tematiza o preconceito em relação ao português brasileiro. Com base no trecho citado pelo autor, infere-se que esse preconceito se deve) A alternativa A é a resposta correta para a questão: \"À dificuldade de consolidação da literatura brasileira em outros países.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"À existência de uma língua ideal que alguns falantes lusitanos creem ser a falada em Portugal.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-9-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Na Idade Média, as notícias se propagavam com surpreendente eficácia. Segundo um",
+      "statement": "[Questão 9 — ENEM 2023 / linguagens] (A propagação sistemática de informações é um fenômeno recorrente na história e no desenvolvimento das sociedades. No texto, a eficácia dessa propagação está diretamente relacionada ao (à)) A alternativa correta é a letra E: \"Diversidade dos meios disponíveis em uma época histórica.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-9-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Na Idade Média, as notícias se propagavam com surpreendente eficácia. Segundo um",
+      "statement": "[Questão 9 — ENEM 2023 / linguagens] (A propagação sistemática de informações é um fenômeno recorrente na história e no desenvolvimento das sociedades. No texto, a eficácia dessa propagação está diretamente relacionada ao (à)) A alternativa A é a resposta correta para a questão: \"Velocidade de circulação das notícias.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Diversidade dos meios disponíveis em uma época histórica.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-10-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Se a interferência de contas falsas em discussões políticas nas redes sociais já",
+      "statement": "[Questão 10 — ENEM 2023 / linguagens] (De acordo com o texto, a análise de características da linguagem empregada por perfis automatizados contribui para o(a)) A alternativa correta é a letra E: \"Identificação de padrões de disseminação de informações inverídicas.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-10-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Se a interferência de contas falsas em discussões políticas nas redes sociais já",
+      "statement": "[Questão 10 — ENEM 2023 / linguagens] (De acordo com o texto, a análise de características da linguagem empregada por perfis automatizados contribui para o(a)) A alternativa A é a resposta correta para a questão: \"Controle da atuação dos profissionais de TI.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Identificação de padrões de disseminação de informações inverídicas.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-11-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Maio foi colorido de amarelo, e o foi porque mundialmente amarelo é a cor conven",
+      "statement": "[Questão 11 — ENEM 2023 / linguagens] (Considerando os procedimentos argumentativos utilizados, infere-se que o objetivo desse texto é) A alternativa correta é a letra D: \"Sensibilizar o público para a importância de uma direção responsável.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-11-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Maio foi colorido de amarelo, e o foi porque mundialmente amarelo é a cor conven",
+      "statement": "[Questão 11 — ENEM 2023 / linguagens] (Considerando os procedimentos argumentativos utilizados, infere-se que o objetivo desse texto é) A alternativa A é a resposta correta para a questão: \"Enumerar as causas determinantes da violência no trânsito.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Sensibilizar o público para a importância de uma direção responsável.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-12-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Ainda daquela vez pude constatar a bizarrice dos costumes que constituíam as lei",
+      "statement": "[Questão 12 — ENEM 2023 / linguagens] (Pela voz de uma empregada da casa, a descrição de um dos membros da família exemplifica a renovação da ficção urbana nos anos 1950, aqui observada na) A alternativa correta é a letra C: \"Descrição impressionista do fetiche do personagem.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-12-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Ainda daquela vez pude constatar a bizarrice dos costumes que constituíam as lei",
+      "statement": "[Questão 12 — ENEM 2023 / linguagens] (Pela voz de uma empregada da casa, a descrição de um dos membros da família exemplifica a renovação da ficção urbana nos anos 1950, aqui observada na) A alternativa A é a resposta correta para a questão: \"Opção por termos e expressões de sentido ambíguo.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Descrição impressionista do fetiche do personagem.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-13-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Girassol da madrugada   Teu dedo curioso me segue lento no rosto   Os sulcos, as",
+      "statement": "[Questão 13 — ENEM 2023 / linguagens] (Perante o outro, o eu lírico revela, na força das memórias evocadas, a) A alternativa correta é a letra C: \"Serenidade sedimentada pela entrega pacifica ao desejo.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-13-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Girassol da madrugada   Teu dedo curioso me segue lento no rosto   Os sulcos, as",
+      "statement": "[Questão 13 — ENEM 2023 / linguagens] (Perante o outro, o eu lírico revela, na força das memórias evocadas, a) A alternativa A é a resposta correta para a questão: \"Vergonha das marcas provocadas pela passagem do tempo.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Serenidade sedimentada pela entrega pacifica ao desejo.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-14-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Dão Lalalão**   Do povoado do Ão, ou dos sítios perto, alguém precisava urgent",
+      "statement": "[Questão 14 — ENEM 2023 / linguagens] (Nesse trecho do conto, o gosto dos moradores do povoado por ouvir a novela de rádio recontada por Soropita deve-se ao(à)) A alternativa correta é a letra D: \"Jeito singular de falar aos ouvintes.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-14-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Dão Lalalão**   Do povoado do Ão, ou dos sítios perto, alguém precisava urgent",
+      "statement": "[Questão 14 — ENEM 2023 / linguagens] (Nesse trecho do conto, o gosto dos moradores do povoado por ouvir a novela de rádio recontada por Soropita deve-se ao(à)) A alternativa A é a resposta correta para a questão: \"Qualidade do som do rádio.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Jeito singular de falar aos ouvintes.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-15-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "As cinzas do Museu Nacional, no Rio de Janeiro, consumido pelas chamas no mês de",
+      "statement": "[Questão 15 — ENEM 2023 / linguagens] (A perda dos registros linguísticos no incêndio do Museu Nacional tem impacto potencializado, uma vez que) A alternativa correta é a letra B: \"Representa danos irreparáveis à memória e à identidade nacionais.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-15-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "As cinzas do Museu Nacional, no Rio de Janeiro, consumido pelas chamas no mês de",
+      "statement": "[Questão 15 — ENEM 2023 / linguagens] (A perda dos registros linguísticos no incêndio do Museu Nacional tem impacto potencializado, uma vez que) A alternativa A é a resposta correta para a questão: \"Exige a retomada das pesquisas por especialistas de diferentes áreas.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Representa danos irreparáveis à memória e à identidade nacionais.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-16-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 16 — ENEM 2023 / linguagens] (Mandioca, macaxeira, aipim e castelinha são nomes diferentes da mesma planta. Semáforo, sinaleiro e farol também significam a mesma coisa. O que muda é só o hábito cultural de cada região. A mesma coisa acontece com a Língua Brasileira de Sinais (Libras). Embora ela seja a comunicação oficial da comunidade surda no Brasil, existem sinais que variam em relação à região, à idade e até ao gênero de quem se comunica. A cor verde, por exemplo, possui sinais diferentes no Rio de Janeiro, Paraná e São Paulo. São os regionalismos na língua de sinais.\nEssas variações são um dos temas da disciplina Linguística na língua de sinais, oferecida pela Universidade Estadual Paulista (Unesp) ao longo do segundo semestre. “Muitas pessoas pensam que a língua de sinais é universal, o que não é verdade”, explica a professora e chefe do Departamento de Linguística, Literatura e Letras Clássicas da Unesp. “Mesmo dentro de um mesmo país, ela sofre variação em relação à localização geográfica, à faixa etária e até ao gênero dos usuários” completa a especialista.\nOs surdos podem criar sinais diferentes para identificar lugares, objetos e conceitos. Em São Paulo, o sinal de “cerveja” é feito com um giro do punho como uma meia- volta. Em Minas, a bebida é citada quando os dedos in- dicador e médio batem no lado do rosto. Também ocorrem mudanças históricas. Um sinal pode sofrer alterações decorrentes dos costumes da geração que o utiliza.\nDisponível em: www.educacao.sp.gov.br. Acesso em 1 nov. 2021 (adaptado)\nNesse texto, a Língua Brasileira de Sinais (Libras)) A alternativa correta é a letra A: \"Passa por fenômenos de variação linguística como qualquer outra língua.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-16-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 16 — ENEM 2023 / linguagens] (Mandioca, macaxeira, aipim e castelinha são nomes diferentes da mesma planta. Semáforo, sinaleiro e farol também significam a mesma coisa. O que muda é só o hábito cultural de cada região. A mesma coisa acontece com a Língua Brasileira de Sinais (Libras). Embora ela seja a comunicação oficial da comunidade surda no Brasil, existem sinais que variam em relação à região, à idade e até ao gênero de quem se comunica. A cor verde, por exemplo, possui sinais diferentes no Rio de Janeiro, Paraná e São Paulo. São os regionalismos na língua de sinais.\nEssas variações são um dos temas da disciplina Linguística na língua de sinais, oferecida pela Universidade Estadual Paulista (Unesp) ao longo do segundo semestre. “Muitas pessoas pensam que a língua de sinais é universal, o que não é verdade”, explica a professora e chefe do Departamento de Linguística, Literatura e Letras Clássicas da Unesp. “Mesmo dentro de um mesmo país, ela sofre variação em relação à localização geográfica, à faixa etária e até ao gênero dos usuários” completa a especialista.\nOs surdos podem criar sinais diferentes para identificar lugares, objetos e conceitos. Em São Paulo, o sinal de “cerveja” é feito com um giro do punho como uma meia- volta. Em Minas, a bebida é citada quando os dedos in- dicador e médio batem no lado do rosto. Também ocorrem mudanças históricas. Um sinal pode sofrer alterações decorrentes dos costumes da geração que o utiliza.\nDisponível em: www.educacao.sp.gov.br. Acesso em 1 nov. 2021 (adaptado)\nNesse texto, a Língua Brasileira de Sinais (Libras)) A alternativa B é a resposta correta para a questão: \"Apresenta variações regionais, assumindo novo sentido para algumas palavras.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Passa por fenômenos de variação linguística como qualquer outra língua.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-17-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Como é bom reencontrar os leitores da _Revista da Cultura_ por meio de uma publi",
+      "statement": "[Questão 17 — ENEM 2023 / linguagens] (O uso não padrão dos colchetes para nomear a revista atribui-lhes uma nova função e está correlacionado ao(à)) A alternativa correta é a letra D: \"Identidade da revista, voltada para a recepção e a promoção de ideias circulantes em livros.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-17-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Como é bom reencontrar os leitores da _Revista da Cultura_ por meio de uma publi",
+      "statement": "[Questão 17 — ENEM 2023 / linguagens] (O uso não padrão dos colchetes para nomear a revista atribui-lhes uma nova função e está correlacionado ao(à)) A alternativa A é a resposta correta para a questão: \"Perfil de público-alvo, constituído por leitores exigentes e especializados em leitura acadêmica.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Identidade da revista, voltada para a recepção e a promoção de ideias circulantes em livros.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-18-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**TEXTO I**  **Alegria, alegria**   O sol nas bancas de revista   Me enche de al",
+      "statement": "[Questão 18 — ENEM 2023 / linguagens] (Embora oriundas de momentos históricos diferentes essas letras de canção têm em comum a) A alternativa correta é a letra B: \"Percepção da profusão de informações gerada pela tecnologia.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-18-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**TEXTO I**  **Alegria, alegria**   O sol nas bancas de revista   Me enche de al",
+      "statement": "[Questão 18 — ENEM 2023 / linguagens] (Embora oriundas de momentos históricos diferentes essas letras de canção têm em comum a) A alternativa A é a resposta correta para a questão: \"Referência às cores como elemento de crítica a hábitos contemporâneos.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Percepção da profusão de informações gerada pela tecnologia.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-19-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 19 — ENEM 2023 / linguagens] (“São tantas formas de matar um preto\nQue para alguns sua morte é justificada\nDevia tá fazendo coisa errada\nSe não era bandido, um dia ia ser\nPor ser PRETO sua morte é defendida\nO PRETO sempre merece morrer”.\nA estrofe acima é do poeta e educador social Baticum Proletário, que atua na periferia de Fortaleza, no Ceará, preparando jovens — em quase sua totalidade negros – para enfrentar as dificuldades impostas pelo racismo estrutural no país.\nÉ a partir da arte que Baticum consegue envolver a juventude em um projeto de fortalecimento dessa população ao promover batalhas de rimas, slams e saraus com temáticas que discutem os problemas sociais. Não por acaso, o tema mais explorado nas rimas, versos e prosas é a violência. De acordo com o mais recente Atlas da violência, em 2019, os negros representaram 77% das vítimas de homicídios, quase 30 assassinatos por 100 mil habitantes, a maioria deles jovens.\nO Atlas revela ainda que um negro tem quase 2,7 vezes mais chance de ser morto do que um branco, o que justifica o movimento de resistência crescente no Brasil.\nMENDONÇA. F. Disponível em: www.cartacapital.com.br. Acesso em: 22 nov. 2021 (adaptado).\nO uso de citação e de dados estatísticos nesse texto tem o objetivo de) A alternativa correta é a letra D: \"Evidenciar argumentos que reforçam a ideia de que os negros são vítimas em potencial da violência.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-19-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 19 — ENEM 2023 / linguagens] (“São tantas formas de matar um preto\nQue para alguns sua morte é justificada\nDevia tá fazendo coisa errada\nSe não era bandido, um dia ia ser\nPor ser PRETO sua morte é defendida\nO PRETO sempre merece morrer”.\nA estrofe acima é do poeta e educador social Baticum Proletário, que atua na periferia de Fortaleza, no Ceará, preparando jovens — em quase sua totalidade negros – para enfrentar as dificuldades impostas pelo racismo estrutural no país.\nÉ a partir da arte que Baticum consegue envolver a juventude em um projeto de fortalecimento dessa população ao promover batalhas de rimas, slams e saraus com temáticas que discutem os problemas sociais. Não por acaso, o tema mais explorado nas rimas, versos e prosas é a violência. De acordo com o mais recente Atlas da violência, em 2019, os negros representaram 77% das vítimas de homicídios, quase 30 assassinatos por 100 mil habitantes, a maioria deles jovens.\nO Atlas revela ainda que um negro tem quase 2,7 vezes mais chance de ser morto do que um branco, o que justifica o movimento de resistência crescente no Brasil.\nMENDONÇA. F. Disponível em: www.cartacapital.com.br. Acesso em: 22 nov. 2021 (adaptado).\nO uso de citação e de dados estatísticos nesse texto tem o objetivo de) A alternativa A é a resposta correta para a questão: \"Ressaltar a importância da poesia para denunciar a morte de negros, que cresce a cada dia.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Evidenciar argumentos que reforçam a ideia de que os negros são vítimas em potencial da violência.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-20-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 20 — ENEM 2023 / linguagens] (No princípio era o verbo. A frase que abre o primeiro capítulo do Evangelho de João e remete à criação do mundo, assim como também faz o Gênesis, é a mais famosa da Bíblia. A ideia de que o mundo é criado pela palavra, porém, é tão estruturante que está presente em outras religiões, para muito além das fundadas no cristianismo. Como humanos, a linguagem é o mundo que habitamos. Basta tentar imaginar um mundo em que não podemos usar palavras para dizer de nós e dos outros para compreender o que isso significa. Ou um mundo em que aquilo que você diz não é entendido pelo outro, e o que o outro diz não é entendido por você.\nO que acontece então quando a palavra é destruída e, com ela, a linguagem?\nDurante séculos, em diferentes sociedades e línguas, é importante lembrar, a linguagem serviu — e ainda serve — para manter privilégios de grupos de poder e deixar todos os outros de fora. Quem entende linguagem de advogados, juízes e promotores, linguagem de médicos, linguagem de burocratas, linguagem de cientistas? A maior parte da população foi submetida à violência de proposital mente ser impedida de compreender a linguagem daqueles que determinam seus destinos.\nSe o princípio é o verbo, o fim pode ser o silenciamento. Mesmo que ele seja cheio de gritos entre aqueles que já não têm linguagem comum para compreender uns aos outros.\nBRUM, E. Disponível em: https://brasil.elpais.com. Acesso em: 5 nov. 2021.\nNesse texto, a estratégia usada para convencer o leitor de que uma grande parcela da população não compreende a linguagem daqueles que detêm o poder foi) A alternativa correta é a letra E: \"Criticar o obstáculo promovido pelos usos especializa- dos da linguagem.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-20-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 20 — ENEM 2023 / linguagens] (No princípio era o verbo. A frase que abre o primeiro capítulo do Evangelho de João e remete à criação do mundo, assim como também faz o Gênesis, é a mais famosa da Bíblia. A ideia de que o mundo é criado pela palavra, porém, é tão estruturante que está presente em outras religiões, para muito além das fundadas no cristianismo. Como humanos, a linguagem é o mundo que habitamos. Basta tentar imaginar um mundo em que não podemos usar palavras para dizer de nós e dos outros para compreender o que isso significa. Ou um mundo em que aquilo que você diz não é entendido pelo outro, e o que o outro diz não é entendido por você.\nO que acontece então quando a palavra é destruída e, com ela, a linguagem?\nDurante séculos, em diferentes sociedades e línguas, é importante lembrar, a linguagem serviu — e ainda serve — para manter privilégios de grupos de poder e deixar todos os outros de fora. Quem entende linguagem de advogados, juízes e promotores, linguagem de médicos, linguagem de burocratas, linguagem de cientistas? A maior parte da população foi submetida à violência de proposital mente ser impedida de compreender a linguagem daqueles que determinam seus destinos.\nSe o princípio é o verbo, o fim pode ser o silenciamento. Mesmo que ele seja cheio de gritos entre aqueles que já não têm linguagem comum para compreender uns aos outros.\nBRUM, E. Disponível em: https://brasil.elpais.com. Acesso em: 5 nov. 2021.\nNesse texto, a estratégia usada para convencer o leitor de que uma grande parcela da população não compreende a linguagem daqueles que detêm o poder foi) A alternativa A é a resposta correta para a questão: \"Revelar a origem religiosa da linguagem.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Criticar o obstáculo promovido pelos usos especializa- dos da linguagem.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-21-d",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 21 — ENEM 2023 / linguagens] (Um grupo de pesquisadores da Universidade Federal do Ceará desenvolveu um dicionário para traduzir sintomas de doenças da linguagem popular para os termos médicos. Defruço, chanha e piloura, por exemplo, podem ser termos conhecidos para muitos, mas, durante uma consulta médica, o desconhecimento pode significar um diagnóstico errado.\n“Isso é um registro histórico e pode ser muito útil para estudos dessas comunidades, na abordagem médica delas. É de certa forma pioneiro no Brasil e, sem dúvida, um instrumento de trabalho importante, porque a comunicação é fundamental na relação médico-paciente”, avalia o reitor da instituição.\nDisponível em: https://gl.globo.com. Acesso em: 1 nov. 2021 (adaptado).\nAo registrarem usos regionais de termos da área médica, Pesquisadores) A alternativa correta é a letra D: \"Propiciaram melhor compreensão dos sintomas dos pacientes.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-21-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 21 — ENEM 2023 / linguagens] (Um grupo de pesquisadores da Universidade Federal do Ceará desenvolveu um dicionário para traduzir sintomas de doenças da linguagem popular para os termos médicos. Defruço, chanha e piloura, por exemplo, podem ser termos conhecidos para muitos, mas, durante uma consulta médica, o desconhecimento pode significar um diagnóstico errado.\n“Isso é um registro histórico e pode ser muito útil para estudos dessas comunidades, na abordagem médica delas. É de certa forma pioneiro no Brasil e, sem dúvida, um instrumento de trabalho importante, porque a comunicação é fundamental na relação médico-paciente”, avalia o reitor da instituição.\nDisponível em: https://gl.globo.com. Acesso em: 1 nov. 2021 (adaptado).\nAo registrarem usos regionais de termos da área médica, Pesquisadores) A alternativa A é a resposta correta para a questão: \"Apontaram erros motivados pelo desconhecimento da variedade linguística local.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Propiciaram melhor compreensão dos sintomas dos pacientes.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-22-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Alguém muito recentemente cortara o mato, que na época das chuvas crescia e rode",
+      "statement": "[Questão 22 — ENEM 2023 / linguagens] (A leitura do texto permite reconhecer a “cantiga de voltar” como patrimônio linguístico que) A alternativa correta é a letra C: \"Preserva a ancestralidade africana por meio da tradição oral.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-22-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Alguém muito recentemente cortara o mato, que na época das chuvas crescia e rode",
+      "statement": "[Questão 22 — ENEM 2023 / linguagens] (A leitura do texto permite reconhecer a “cantiga de voltar” como patrimônio linguístico que) A alternativa A é a resposta correta para a questão: \"Representa a memória de uma língua africana extinta.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Preserva a ancestralidade africana por meio da tradição oral.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-23-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "TEXTO I   Zapeei os canais, como há dezenas de anos faço, e pá: parei num que ex",
+      "statement": "[Questão 23 — ENEM 2023 / linguagens] (A representação da mulher apresentada no Texto I pode ser explicada pelo Texto II no que diz respeito à(às)) A alternativa correta é a letra C: \"Construções imaginárias cristalizadas na sociedade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-23-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "TEXTO I   Zapeei os canais, como há dezenas de anos faço, e pá: parei num que ex",
+      "statement": "[Questão 23 — ENEM 2023 / linguagens] (A representação da mulher apresentada no Texto I pode ser explicada pelo Texto II no que diz respeito à(às)) A alternativa A é a resposta correta para a questão: \"Censura a formas de expressão femininas.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Construções imaginárias cristalizadas na sociedade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-24-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2023/questions/24/78918e1a-00e2-4972-b8f7-9cc17a935ec2.png)",
+      "statement": "[Questão 24 — ENEM 2023 / linguagens] (Esse anúncio publicitário, veiculado durante o contexto da pandemia de covid-19, tem por finalidade) A alternativa correta é a letra E: \"Incentivar o público feminino a denunciar crimes de violência contra a mulher durante o período de isolamento\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-24-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2023/questions/24/78918e1a-00e2-4972-b8f7-9cc17a935ec2.png)",
+      "statement": "[Questão 24 — ENEM 2023 / linguagens] (Esse anúncio publicitário, veiculado durante o contexto da pandemia de covid-19, tem por finalidade) A alternativa A é a resposta correta para a questão: \"Divulgar o canal telefônico de atendimento a casos de violência contra a mulher.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Incentivar o público feminino a denunciar crimes de violência contra a mulher durante o período de isolamento\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-25-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Passado muito tempo, resolvi tentar falar, porque estava sozinha me embrenhando",
+      "statement": "[Questão 25 — ENEM 2023 / linguagens] (Com a perda de parte da língua na infância, a narradora tenta voltar a falar. Essa tentativa revela uma experiência que) A alternativa correta é a letra B: \"Metaforiza a linguagem como ferramenta de lavoura.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-25-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Passado muito tempo, resolvi tentar falar, porque estava sozinha me embrenhando",
+      "statement": "[Questão 25 — ENEM 2023 / linguagens] (Com a perda de parte da língua na infância, a narradora tenta voltar a falar. Essa tentativa revela uma experiência que) A alternativa A é a resposta correta para a questão: \"Reflete o olhar do pai sobre as etapas do plantio.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Metaforiza a linguagem como ferramenta de lavoura.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-26-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**A escravidão**  Esses meninos que aí andam jogando peteca não viram nunca um e",
+      "statement": "[Questão 26 — ENEM 2023 / linguagens] (Publicado em 1902, o texto de Olavo Bilac enfatiza as mazelas da escravidão no Brasil ao) A alternativa correta é a letra C: \"Antecipar o futuro apagamento das marcas da escravidão no contexto social.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-26-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**A escravidão**  Esses meninos que aí andam jogando peteca não viram nunca um e",
+      "statement": "[Questão 26 — ENEM 2023 / linguagens] (Publicado em 1902, o texto de Olavo Bilac enfatiza as mazelas da escravidão no Brasil ao) A alternativa A é a resposta correta para a questão: \"Descrever de modo impessoal as consequências da exploração racial sobre as gerações futuras.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Antecipar o futuro apagamento das marcas da escravidão no contexto social.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-27-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 27 — ENEM 2023 / linguagens] (E assim as coisas continuaram acontecendo entre os dois, em quase sustos, um grande por acaso com cacoetes de gestos definitivos. Com o Nunca Mais se oferecendo o tempo todo, bastaria dizer foi um prazer ter te conhecido, bastaria não trocar telefones nem e-mails e enterrar a casualidade com a cal da sabedoria – nada poderia ser definitivo, os encontros duravam duas horas ou duas décadas ou duas vezes isso, mas em algum momento necessariamente seria o fim. De todos os grandes amores, De todos os pequenos. De todas as juras, das promessas, de todos os na-alegria-e-na-tristeza. De todos os não amores, os desamores, os casamentos para sempre, os rancores para sempre, de todas as paralelas que só se viabilizam na abstração da geometria, de todas as pequenas paixões e de todas as grandes paixões, de tudo que para na antessala da paixão, de todos os vínculos não experimentados, de todos.\nLISBOA, A. Rahushisha. Rio de Janeiro Objetiva 2014.\nO recurso que promove a progressão textual, contribuindo para a construção da ideia de que as relações amorosas têm um enredo comum, é a) A alternativa correta é a letra A: \"Repetição do pronome indefinido \"todos\".\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-27-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 27 — ENEM 2023 / linguagens] (E assim as coisas continuaram acontecendo entre os dois, em quase sustos, um grande por acaso com cacoetes de gestos definitivos. Com o Nunca Mais se oferecendo o tempo todo, bastaria dizer foi um prazer ter te conhecido, bastaria não trocar telefones nem e-mails e enterrar a casualidade com a cal da sabedoria – nada poderia ser definitivo, os encontros duravam duas horas ou duas décadas ou duas vezes isso, mas em algum momento necessariamente seria o fim. De todos os grandes amores, De todos os pequenos. De todas as juras, das promessas, de todos os na-alegria-e-na-tristeza. De todos os não amores, os desamores, os casamentos para sempre, os rancores para sempre, de todas as paralelas que só se viabilizam na abstração da geometria, de todas as pequenas paixões e de todas as grandes paixões, de tudo que para na antessala da paixão, de todos os vínculos não experimentados, de todos.\nLISBOA, A. Rahushisha. Rio de Janeiro Objetiva 2014.\nO recurso que promove a progressão textual, contribuindo para a construção da ideia de que as relações amorosas têm um enredo comum, é a) A alternativa B é a resposta correta para a questão: \"Utilização do travessão na marcação do oposto.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Repetição do pronome indefinido \"todos\".\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-28-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 28 — ENEM 2023 / linguagens] (A garganta é a gruta que guarda o som\nA garganta está entre a mente e o coração\nVem coisa de cima, vem coisa de baixo e de \n[repente um nó (e o que eu quero dizer?)\nÀs vezes, acontece um negócio esquisito\nQuando eu quero falar eu grito, quando eu quero\n[gritar eu falo, o resultado\nCalo.\nESTRELA D’ALVA, R. Disponível em: https://claudia.abril.com.br. Acesso em: 23 nov. 2021 (fragmento).\nA função emotiva presente no poema cumpre o propósito do eu lírico de) A alternativa correta é a letra C: \"Expressar a dificuldade de comunicação.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-28-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 28 — ENEM 2023 / linguagens] (A garganta é a gruta que guarda o som\nA garganta está entre a mente e o coração\nVem coisa de cima, vem coisa de baixo e de \n[repente um nó (e o que eu quero dizer?)\nÀs vezes, acontece um negócio esquisito\nQuando eu quero falar eu grito, quando eu quero\n[gritar eu falo, o resultado\nCalo.\nESTRELA D’ALVA, R. Disponível em: https://claudia.abril.com.br. Acesso em: 23 nov. 2021 (fragmento).\nA função emotiva presente no poema cumpre o propósito do eu lírico de) A alternativa A é a resposta correta para a questão: \"Revelar as desilusões amorosas.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Expressar a dificuldade de comunicação.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-29-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Era um gato preto, como convinha a um cultor das boas letras, que já lera Poe tr",
+      "statement": "[Questão 29 — ENEM 2023 / linguagens] (Descrevendo seu gato, o narrador remete ao contexto e a protagonistas da Inconfidência para criar um efeito desconcertante centrado no) A alternativa correta é a letra E: \"Contraste entre austeridade pomposa e imagem repugnante.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-29-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Era um gato preto, como convinha a um cultor das boas letras, que já lera Poe tr",
+      "statement": "[Questão 29 — ENEM 2023 / linguagens] (Descrevendo seu gato, o narrador remete ao contexto e a protagonistas da Inconfidência para criar um efeito desconcertante centrado no) A alternativa A é a resposta correta para a questão: \"Desenho imaginativo do casario colonial de Ouro Preto.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Contraste entre austeridade pomposa e imagem repugnante.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-31-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Migalhas**  Entre a toalha branca e um bule de café  seria inapropriado dizer",
+      "statement": "[Questão 31 — ENEM 2023 / linguagens] (Nesse poema, a representação do sentimento amoroso recupera a tradição lírica, mas se ajusta à visão contemporânea ao) A alternativa correta é a letra C: \"Diluir em banalidade a comoção de um amor frustrado.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-31-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Migalhas**  Entre a toalha branca e um bule de café  seria inapropriado dizer",
+      "statement": "[Questão 31 — ENEM 2023 / linguagens] (Nesse poema, a representação do sentimento amoroso recupera a tradição lírica, mas se ajusta à visão contemporânea ao) A alternativa A é a resposta correta para a questão: \"Invocar o interlocutor para uma tomada de posição.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Diluir em banalidade a comoção de um amor frustrado.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-32-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 32 — ENEM 2023 / linguagens] (O sol começa a descer por trás da vegetação da Ilha da Restinga, na outra margem do rio Paraíba, colorindo o céu de amarelo, laranja e lilás. Então se ouvem as primeiras notas do Bolero, do compositor francês Maurice Ravel, executadas pelo saxofonista Jurandy. É assim o pôr do sol da praia do Jacaré, em Cabedelo (Grande João Pessoa). Depois do Bolero, Jurandy toca Asa branca, de Luiz Gonzaga, e Meu sublime torrão, de Genival Macedo, espécie de hino não oficial da Paraíba.\nPINHEIRO, A. Sol se põe embaiado pelo Bolero de Ravel. Disponível em: http://tools.folha.com.br. Acesso em: 16 set. 20212 (adaptado).\nA interpretação musical de Jurandy do Sax, codinome de José Jurandy Félix, apresenta caracterizado pela) A alternativa correta é a letra A: \"Inter-relação de referenciais estéticos aparentemente distanciados.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-32-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 32 — ENEM 2023 / linguagens] (O sol começa a descer por trás da vegetação da Ilha da Restinga, na outra margem do rio Paraíba, colorindo o céu de amarelo, laranja e lilás. Então se ouvem as primeiras notas do Bolero, do compositor francês Maurice Ravel, executadas pelo saxofonista Jurandy. É assim o pôr do sol da praia do Jacaré, em Cabedelo (Grande João Pessoa). Depois do Bolero, Jurandy toca Asa branca, de Luiz Gonzaga, e Meu sublime torrão, de Genival Macedo, espécie de hino não oficial da Paraíba.\nPINHEIRO, A. Sol se põe embaiado pelo Bolero de Ravel. Disponível em: http://tools.folha.com.br. Acesso em: 16 set. 20212 (adaptado).\nA interpretação musical de Jurandy do Sax, codinome de José Jurandy Félix, apresenta caracterizado pela) A alternativa B é a resposta correta para a questão: \"Valorização de músicas que revelam mensagens de serenidade.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Inter-relação de referenciais estéticos aparentemente distanciados.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-33-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "**Texto I**  ![](https://enem.dev/2023/questions/33/d3f9dfc2-3337-498f-8dcd-67a7",
+      "statement": "[Questão 33 — ENEM 2023 / linguagens] (Quase cinquenta obras de Lasar Segall foram confiscadas pelo regime totalitário alemão na primeira metade do século XX, entre elas a obra Eternos caminhantes, considerada degenerada por) A alternativa correta é a letra A: \"Representar uma estética tida como inconveniente para o ideário político vigente.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-33-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "**Texto I**  ![](https://enem.dev/2023/questions/33/d3f9dfc2-3337-498f-8dcd-67a7",
+      "statement": "[Questão 33 — ENEM 2023 / linguagens] (Quase cinquenta obras de Lasar Segall foram confiscadas pelo regime totalitário alemão na primeira metade do século XX, entre elas a obra Eternos caminhantes, considerada degenerada por) A alternativa B é a resposta correta para a questão: \"Manifestar um posicionamento político-cultural concebido por grupos de oposição.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Representar uma estética tida como inconveniente para o ideário político vigente.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-35-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "A indústria do esporte eletrônico é um mercado que está crescendo em um ritmo ma",
+      "statement": "[Questão 35 — ENEM 2023 / linguagens] (O contexto em que o esporte eletrônico é apresentado no texto demonstra o(a)) A alternativa correta é a letra A: \"Condição favorável à expansão dessa modalidade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-35-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "A indústria do esporte eletrônico é um mercado que está crescendo em um ritmo ma",
+      "statement": "[Questão 35 — ENEM 2023 / linguagens] (O contexto em que o esporte eletrônico é apresentado no texto demonstra o(a)) A alternativa B é a resposta correta para a questão: \"Promoção dessa prática por jogadores profissionais.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Condição favorável à expansão dessa modalidade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-36-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "Marabaixo é uma expressão artistico-cultural formada nas tradições e na identifi",
+      "statement": "[Questão 36 — ENEM 2023 / linguagens] (A manifestação do Marabaixo se constituiu em expressão de arte e cultura, exercendo função de) A alternativa correta é a letra A: \"Ressignificar episódios dramáticos em novas práticas culturais.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-36-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "Marabaixo é uma expressão artistico-cultural formada nas tradições e na identifi",
+      "statement": "[Questão 36 — ENEM 2023 / linguagens] (A manifestação do Marabaixo se constituiu em expressão de arte e cultura, exercendo função de) A alternativa B é a resposta correta para a questão: \"Adaptar coreografias como imitação dos movimentos do mar.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Ressignificar episódios dramáticos em novas práticas culturais.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-37-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "O uso das redes sociais como forma de ampliar universos foi uma descoberta recen",
+      "statement": "[Questão 37 — ENEM 2023 / linguagens] (O artista goiano Wolney Fernandes busca expor seu trabalho por meio de plataformas virtuais com o objetivo de) A alternativa correta é a letra C: \"Oferecer uma vitrine internacional para sua produção artística, a fim de dar mais visibilidade a suas obras.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-37-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "O uso das redes sociais como forma de ampliar universos foi uma descoberta recen",
+      "statement": "[Questão 37 — ENEM 2023 / linguagens] (O artista goiano Wolney Fernandes busca expor seu trabalho por meio de plataformas virtuais com o objetivo de) A alternativa A é a resposta correta para a questão: \"Dar suporte à técnica de colagem em Artes Visuais, contornando dificuldades práticas.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Oferecer uma vitrine internacional para sua produção artística, a fim de dar mais visibilidade a suas obras.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-38-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 38 — ENEM 2023 / linguagens] (O mais antigo grupo de rap indígena do país, Brô MCs, surgiu em 2009, na aldeia Jaguapiru, em Dourados, Mato Grosso do Sul. Os integrantes conheceram o rap pelo rádio, ouvindo um programa que apresentava cantores e grupos brasileiros desse gênero musical. O Brô MCs conseguiu influenciar outros a fazerem rap e a lutarem pelas causas indígenas. Um dos nomes do movimento, Kunumi MC, é um jovem de 16 anos, da aldeia Krukutu, em São Paulo.\nO adolescente enxerga o rap como uma cultura da defesa e começou a fazer rimas quando percebeu que a poesia, pela qual sempre se interessou, podia virar música.\nNas letras que cria, inspiradas tanto pelo rap quanto pelos ritmos indígenas, tenta incluir sempre assuntos aos quais acha importante dar voz, principalmente, a questão da demarcação de terras.\nDisponível em: www.correiobraziliense.com.br. Acesso em: 13 nov. 2021 (adaptado).\nO movimento rap dos povos originários do Brasil revela o(a)) A alternativa correta é a letra A: \"Fusão de manifestações artísticas urbanas contemporâneas com a cultura indígena.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-38-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 38 — ENEM 2023 / linguagens] (O mais antigo grupo de rap indígena do país, Brô MCs, surgiu em 2009, na aldeia Jaguapiru, em Dourados, Mato Grosso do Sul. Os integrantes conheceram o rap pelo rádio, ouvindo um programa que apresentava cantores e grupos brasileiros desse gênero musical. O Brô MCs conseguiu influenciar outros a fazerem rap e a lutarem pelas causas indígenas. Um dos nomes do movimento, Kunumi MC, é um jovem de 16 anos, da aldeia Krukutu, em São Paulo.\nO adolescente enxerga o rap como uma cultura da defesa e começou a fazer rimas quando percebeu que a poesia, pela qual sempre se interessou, podia virar música.\nNas letras que cria, inspiradas tanto pelo rap quanto pelos ritmos indígenas, tenta incluir sempre assuntos aos quais acha importante dar voz, principalmente, a questão da demarcação de terras.\nDisponível em: www.correiobraziliense.com.br. Acesso em: 13 nov. 2021 (adaptado).\nO movimento rap dos povos originários do Brasil revela o(a)) A alternativa B é a resposta correta para a questão: \"Contraposição das temáticas socioambientais indigenas as questões urbanas.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Fusão de manifestações artísticas urbanas contemporâneas com a cultura indígena.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-39-c",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "A petição on-line criada por um cidadão paulista surtiu efeito: casado há três a",
+      "statement": "[Questão 39 — ENEM 2023 / linguagens] (A notícia trata da mudança ocorrida em um dicionário da língua portuguesa. Segundo o texto, essa mudança foi impulsionada pela) A alternativa correta é a letra C: \"Utilização pública da petição pelos cidadãos.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-39-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "A petição on-line criada por um cidadão paulista surtiu efeito: casado há três a",
+      "statement": "[Questão 39 — ENEM 2023 / linguagens] (A notícia trata da mudança ocorrida em um dicionário da língua portuguesa. Segundo o texto, essa mudança foi impulsionada pela) A alternativa A é a resposta correta para a questão: \"Inclusão de informações no verbete.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Utilização pública da petição pelos cidadãos.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-40-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "A neozelandesa Laurel Hubbard fez história nos Jogos Olimpicos. Apesar de ter fi",
+      "statement": "[Questão 40 — ENEM 2023 / linguagens] (No texto, os limites do potencial inclusivo do esporte são dados pela) A alternativa correta é a letra B: \"Dependência de características biológicas padronizadas.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-40-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "A neozelandesa Laurel Hubbard fez história nos Jogos Olimpicos. Apesar de ter fi",
+      "statement": "[Questão 40 — ENEM 2023 / linguagens] (No texto, os limites do potencial inclusivo do esporte são dados pela) A alternativa A é a resposta correta para a questão: \"Dificuldade de conseguir bons resultados esportivos.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"Dependência de características biológicas padronizadas.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-41-b",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "“Ganhei 25 medalhas em mundiais, sete em Jogos Olímpicos, e sou uma sobrevivente",
+      "statement": "[Questão 41 — ENEM 2023 / linguagens] (O fato relatado na notícia chama a atenção acerca da necessidade de reflexão sobre a relação entre o esporte e) A alternativa correta é a letra B: \"A dimensão emocional dos atletas.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-41-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "“Ganhei 25 medalhas em mundiais, sete em Jogos Olímpicos, e sou uma sobrevivente",
+      "statement": "[Questão 41 — ENEM 2023 / linguagens] (O fato relatado na notícia chama a atenção acerca da necessidade de reflexão sobre a relação entre o esporte e) A alternativa A é a resposta correta para a questão: \"O desempenho atlético internacional.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"A dimensão emocional dos atletas.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-42-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "O acesso às Práticas Corporais/Atividades Físicas (PC/AF) é desigual no Brasil,",
+      "statement": "[Questão 42 — ENEM 2023 / linguagens] (O fator central que impacta a realização de práticas corporais/atividades fisicas no tempo de lazer no Brasil é a) A alternativa correta é a letra E: \"Desigualdade entre classes sociais.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-42-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "O acesso às Práticas Corporais/Atividades Físicas (PC/AF) é desigual no Brasil,",
+      "statement": "[Questão 42 — ENEM 2023 / linguagens] (O fator central que impacta a realização de práticas corporais/atividades fisicas no tempo de lazer no Brasil é a) A alternativa A é a resposta correta para a questão: \"Diferença entre homens e mulheres.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Desigualdade entre classes sociais.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-43-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 43 — ENEM 2023 / linguagens] (Mestre e companheiro, disse eu que nos íamos despedir. Mas disse mal. A morte não extingue: transforma; não aniquila; renova; não divorcia: aproxima. Um dia supuseste “morta e separada” a consorte dos teus sonhos e das tuas agonias, que te soubera “pôr um undo inteiro no recanto” do teu ninho; e, todavia, nunca ela te esteve mais presente, no íntimo de ti mesmo e na expressão do teu canto, no fundo do teu ser e na face de tuas ações. Esses catorze versos inimitáveis, em que o enlevo dos teus discípulos resume o valor de toda uma literatura, eram a aliança de ouro do teu segundo noivado, um anel de outras núpcias, para a vida nova do teu renascimento e da tua glorificação, com a sócia sem nódoa dos teus anos e de mocidade e madureza, da florescência e frutificação de tua alma. Para os eleitos do mundo das ideias a miséria está em decadência, e não na morte. A nobreza de uma nos preserva das ruínas de outra. Quando eles atravessavam essa passagem do invisível, que os conduz à região da verdade sem mescla, então é que entramos a sentir o começo do seu reino, o reino dos mortos sobre os vivos.\nBARBOSA, R. O adeus da Academia a Machado de Assis. Rio de Janeiro: Agir, 1962.\nEsse é um trecho do discurso de Rui Barbosa na Academia Brasileira de Letras em homenagem a Machado de Assis por ocasião de sua morte. Uma das características desse discurso de homenagem é a presença de) A alternativa correta é a letra A: \"Metáforas relacionadas à trajetória pessoal e criadora do homenageado.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-43-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 43 — ENEM 2023 / linguagens] (Mestre e companheiro, disse eu que nos íamos despedir. Mas disse mal. A morte não extingue: transforma; não aniquila; renova; não divorcia: aproxima. Um dia supuseste “morta e separada” a consorte dos teus sonhos e das tuas agonias, que te soubera “pôr um undo inteiro no recanto” do teu ninho; e, todavia, nunca ela te esteve mais presente, no íntimo de ti mesmo e na expressão do teu canto, no fundo do teu ser e na face de tuas ações. Esses catorze versos inimitáveis, em que o enlevo dos teus discípulos resume o valor de toda uma literatura, eram a aliança de ouro do teu segundo noivado, um anel de outras núpcias, para a vida nova do teu renascimento e da tua glorificação, com a sócia sem nódoa dos teus anos e de mocidade e madureza, da florescência e frutificação de tua alma. Para os eleitos do mundo das ideias a miséria está em decadência, e não na morte. A nobreza de uma nos preserva das ruínas de outra. Quando eles atravessavam essa passagem do invisível, que os conduz à região da verdade sem mescla, então é que entramos a sentir o começo do seu reino, o reino dos mortos sobre os vivos.\nBARBOSA, R. O adeus da Academia a Machado de Assis. Rio de Janeiro: Agir, 1962.\nEsse é um trecho do discurso de Rui Barbosa na Academia Brasileira de Letras em homenagem a Machado de Assis por ocasião de sua morte. Uma das características desse discurso de homenagem é a presença de) A alternativa B é a resposta correta para a questão: \"Recursos fonológicos empregados para a valorização do ritmo do texto.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Metáforas relacionadas à trajetória pessoal e criadora do homenageado.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-44-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/broken-image.svg)",
+      "statement": "[Questão 44 — ENEM 2023 / linguagens] (Essa campanha publicitária do Ministério da Saúde visa) A alternativa correta é a letra A: \"Divulgar um conjunto de benefícios proporcionados pela amamentação.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-44-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/broken-image.svg)",
+      "statement": "[Questão 44 — ENEM 2023 / linguagens] (Essa campanha publicitária do Ministério da Saúde visa) A alternativa B é a resposta correta para a questão: \"Apresentar tratamentos para infecções respiratórias em bebês.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Divulgar um conjunto de benefícios proporcionados pela amamentação.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-45-e",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 45 — ENEM 2023 / linguagens] (Carta aberta à população brasileira\nPrezados Cidadãos e Cidadãs, O envelhecimento populacional é um fenômeno mundial. Infelizmente, nosso país ainda não está preparado para atender às demandas dessa população.\nEste é o retrato da saúde pública no Brasil, que, apesar dos indiscutíveis avanços, apresenta um cenário de deficiências e falta de integração em todos os níveis de atenção à saúde: primária (atendimento deficiente nas unidades de saúde da atenção básica), secundária (carência de centros de referência com atendimento por especialistas) e terciária (atendimento hospitalar com abordagem ao idoso centrada na doença), ou seja, não há, na prática, uma rede de atenção à saúde do idoso.\nDiante desse cenário, a Sociedade Brasileira de Geriatria e Gerontologia (SBGG) vem a público manifestar suas preocupações com o presente e o futuro dos idosos no Brasil. É preciso garantir a saúde como direito universal.\nEsperamos que tanto nossos atuais quanto os futuros governantes e legisladores reflitam sobre a necessidade de investir na saúde e na qualidade de vida associada ao envelhecimento.\nDignidade à saúde do idoso!\nRio de Janeiro, 15 de setembro de 2014.\nDisponível em: www.sbgg.org.br. Acesso em: 20 out. 2021 (adaptado).\nO objetivo desse texto é) A alternativa correta é a letra E: \"Chamar a atenção da população sobre a qualidade dos serviços de saúde pública para o idoso.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-45-a",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 45 — ENEM 2023 / linguagens] (Carta aberta à população brasileira\nPrezados Cidadãos e Cidadãs, O envelhecimento populacional é um fenômeno mundial. Infelizmente, nosso país ainda não está preparado para atender às demandas dessa população.\nEste é o retrato da saúde pública no Brasil, que, apesar dos indiscutíveis avanços, apresenta um cenário de deficiências e falta de integração em todos os níveis de atenção à saúde: primária (atendimento deficiente nas unidades de saúde da atenção básica), secundária (carência de centros de referência com atendimento por especialistas) e terciária (atendimento hospitalar com abordagem ao idoso centrada na doença), ou seja, não há, na prática, uma rede de atenção à saúde do idoso.\nDiante desse cenário, a Sociedade Brasileira de Geriatria e Gerontologia (SBGG) vem a público manifestar suas preocupações com o presente e o futuro dos idosos no Brasil. É preciso garantir a saúde como direito universal.\nEsperamos que tanto nossos atuais quanto os futuros governantes e legisladores reflitam sobre a necessidade de investir na saúde e na qualidade de vida associada ao envelhecimento.\nDignidade à saúde do idoso!\nRio de Janeiro, 15 de setembro de 2014.\nDisponível em: www.sbgg.org.br. Acesso em: 20 out. 2021 (adaptado).\nO objetivo desse texto é) A alternativa A é a resposta correta para a questão: \"A sensibilizar o idoso a respeito dos cuidados com a saude.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Chamar a atenção da população sobre a qualidade dos serviços de saúde pública para o idoso.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-81-a",
+      "bloco": "Língua Portuguesa",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 81 — ENEM 2023 / linguagens] (A economia das ilegalidades se reestruturou com o desenvolvimento da sociedade capitalista. A ilegalidade dos bens foi separada da ilegalidade dos direitos. Divisão que corresponde a uma oposição de classes, pois, de um lado, a ilegalidade mais acessível às classes populares será a dos bens — transferência violenta das propriedades; de outro, à burguesia, então, se reservará a ilegalidade dos direitos: a possibilidade de desviar seus próprios regulamentos e suas próprias leis; e essa grande redistribuição das ilegalidades se traduzirá até por uma especialização dos circuitos judiciários; para as ilegalidades de bens — para o roubo — os tribunais ordinários e os castigos; para as ilegalidades de direitos — fraudes, evasões fiscais, operações comerciais irregulares — jurisdições especiais com transações, acomodações, multas atenuadas etc.\n FOUCAULT, M. Vigiar e punir: nascimento da prisão. Petropolis: Vozes, 1987 \nO texto apresenta uma relação de cálculo politico-econômico que caracteriza o poder punitivo por meio da • gestão das ilicitudes pelo sistema judicial. aplicação das sanções pelo modelo equânime. supressão dos crimes pela penalização severa. regulamentação dos privilégios pela justiça social. repartição de vantagens pela hierarquização cultural) A alternativa correta é a letra A: \"Gestão das ilicitudes pelo sistema judicial.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-81-b",
+      "bloco": "Língua Portuguesa",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 81 — ENEM 2023 / linguagens] (A economia das ilegalidades se reestruturou com o desenvolvimento da sociedade capitalista. A ilegalidade dos bens foi separada da ilegalidade dos direitos. Divisão que corresponde a uma oposição de classes, pois, de um lado, a ilegalidade mais acessível às classes populares será a dos bens — transferência violenta das propriedades; de outro, à burguesia, então, se reservará a ilegalidade dos direitos: a possibilidade de desviar seus próprios regulamentos e suas próprias leis; e essa grande redistribuição das ilegalidades se traduzirá até por uma especialização dos circuitos judiciários; para as ilegalidades de bens — para o roubo — os tribunais ordinários e os castigos; para as ilegalidades de direitos — fraudes, evasões fiscais, operações comerciais irregulares — jurisdições especiais com transações, acomodações, multas atenuadas etc.\n FOUCAULT, M. Vigiar e punir: nascimento da prisão. Petropolis: Vozes, 1987 \nO texto apresenta uma relação de cálculo politico-econômico que caracteriza o poder punitivo por meio da • gestão das ilicitudes pelo sistema judicial. aplicação das sanções pelo modelo equânime. supressão dos crimes pela penalização severa. regulamentação dos privilégios pela justiça social. repartição de vantagens pela hierarquização cultural) A alternativa B é a resposta correta para a questão: \"Aplicação das sanções pelo modelo equânime.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Gestão das ilicitudes pelo sistema judicial.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "linguagens"
+      }
+    },
+    {
+      "id": "enem-2023-128-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "É comum em viagens de avião sermos solicitados a desligar aparelhos cujo funcion",
+      "statement": "[Questão 128 — ENEM 2023 / matematica] (Essa interferência poderá ocorrer somente se as ondas emitidas pelo celular e as recebidas pelo rádio do avião) A alternativa correta é a letra C: \"Tiverem a mesma frequência.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-128-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "É comum em viagens de avião sermos solicitados a desligar aparelhos cujo funcion",
+      "statement": "[Questão 128 — ENEM 2023 / matematica] (Essa interferência poderá ocorrer somente se as ondas emitidas pelo celular e as recebidas pelo rádio do avião) A alternativa A é a resposta correta para a questão: \"Forem ambas audíveis.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Tiverem a mesma frequência.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-129-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O Aldrin é um inseticida agrícola organoclorado sintético de baixa polaridade, c",
+      "statement": "[Questão 129 — ENEM 2023 / matematica] (Em qual dos fluidos o pesquisador provavelmente encontrou a maior concentração dessa substância?) A alternativa correta é a letra E: \"Leite, por causa do alto teor de gorduras.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-129-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O Aldrin é um inseticida agrícola organoclorado sintético de baixa polaridade, c",
+      "statement": "[Questão 129 — ENEM 2023 / matematica] (Em qual dos fluidos o pesquisador provavelmente encontrou a maior concentração dessa substância?) A alternativa A é a resposta correta para a questão: \"Saliva, por consequência da atividade de enzimas.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Leite, por causa do alto teor de gorduras.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-130-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma cafeteria adotou copos fabricados a partir de uma composição de 50% de plást",
+      "statement": "[Questão 130 — ENEM 2023 / matematica] (Quais duas vantagens esse copo apresenta em comparação ao copo descartável?) A alternativa correta é a letra D: \"Ter baixa condutividade térmica e reduzir o resíduo não biodegradável na natureza.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-130-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma cafeteria adotou copos fabricados a partir de uma composição de 50% de plást",
+      "statement": "[Questão 130 — ENEM 2023 / matematica] (Quais duas vantagens esse copo apresenta em comparação ao copo descartável?) A alternativa A é a resposta correta para a questão: \"Ter a durabilidade de uma cerâmica e ser totalmente biodegradável.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Ter baixa condutividade térmica e reduzir o resíduo não biodegradável na natureza.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-131-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O consumo exagerado de refrigerantes é preocupante, pois contribui para o aument",
+      "statement": "[Questão 131 — ENEM 2023 / matematica] (Entre as duas versões apresentadas, o refrigerante comum possui) A alternativa correta é a letra A: \"Maior densidade.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-131-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O consumo exagerado de refrigerantes é preocupante, pois contribui para o aument",
+      "statement": "[Questão 131 — ENEM 2023 / matematica] (Entre as duas versões apresentadas, o refrigerante comum possui) A alternativa B é a resposta correta para a questão: \"Menor viscosidade.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Maior densidade.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-136-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um artista plástico esculpe uma escultura a partir de um bloco de madeira de lei",
+      "statement": "[Questão 136 — ENEM 2023 / matematica] (Qual é a massa, em grama, dessa escultura?) A alternativa correta é a letra B: \"1.296,0\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-136-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um artista plástico esculpe uma escultura a partir de um bloco de madeira de lei",
+      "statement": "[Questão 136 — ENEM 2023 / matematica] (Qual é a massa, em grama, dessa escultura?) A alternativa A é a resposta correta para a questão: \"1.198,8\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"1.296,0\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-137-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Os 100 funcionários de uma empresa estão distribuídos em dois setores: Produção",
+      "statement": "[Questão 137 — ENEM 2023 / matematica] (A média dos salários dos 100 funcionários dessa empresa, em real, é) A alternativa correta é a letra C: \"3.250,00.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-137-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Os 100 funcionários de uma empresa estão distribuídos em dois setores: Produção",
+      "statement": "[Questão 137 — ENEM 2023 / matematica] (A média dos salários dos 100 funcionários dessa empresa, em real, é) A alternativa A é a resposta correta para a questão: \"2.000,00.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"3.250,00.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-138-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Visando atrair mais clientes, o gerente de uma loja anunciou uma promoção em que",
+      "statement": "[Questão 138 — ENEM 2023 / matematica] (Qual é o número mínimo de bolinhas brancas que o gerente deve adicionar à urna B?) A alternativa correta é a letra C: \"64\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-138-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Visando atrair mais clientes, o gerente de uma loja anunciou uma promoção em que",
+      "statement": "[Questão 138 — ENEM 2023 / matematica] (Qual é o número mínimo de bolinhas brancas que o gerente deve adicionar à urna B?) A alternativa A é a resposta correta para a questão: \"20\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"64\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-139-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O gerente de uma fábrica pretende comparar a evolução das vendas de dois produto",
+      "statement": "[Questão 139 — ENEM 2023 / matematica] (Em qual mês o produto II parou de ser produzido?) A alternativa correta é a letra D: \"Setembro.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-139-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O gerente de uma fábrica pretende comparar a evolução das vendas de dois produto",
+      "statement": "[Questão 139 — ENEM 2023 / matematica] (Em qual mês o produto II parou de ser produzido?) A alternativa A é a resposta correta para a questão: \"Junho.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Setembro.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-140-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma empresa de transporte faz regularmente um levantamento do número de viagens",
+      "statement": "[Questão 140 — ENEM 2023 / matematica] (Comparando os valores da média, da mediana e da moda da distribuição das quantidades de viagens realizadas pelos motoristas cadastrados nessa empresa, obtém-se) A alternativa correta é a letra E: \"Moda < mediana < média.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-140-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma empresa de transporte faz regularmente um levantamento do número de viagens",
+      "statement": "[Questão 140 — ENEM 2023 / matematica] (Comparando os valores da média, da mediana e da moda da distribuição das quantidades de viagens realizadas pelos motoristas cadastrados nessa empresa, obtém-se) A alternativa A é a resposta correta para a questão: \"Mediana = média < moda.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Moda < mediana < média.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-142-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 142 — ENEM 2023 / matematica] (Qual é a quantidade mínima de água, em litro, que cada morador, em média, deverá economizar por dia, de modo que o reservatório não fique sem água nos próximos 10 dias?) A alternativa correta é a letra A: \"50\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-142-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 142 — ENEM 2023 / matematica] (Qual é a quantidade mínima de água, em litro, que cada morador, em média, deverá economizar por dia, de modo que o reservatório não fique sem água nos próximos 10 dias?) A alternativa B é a resposta correta para a questão: \"60\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"50\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-143-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Em janeiro do ano passado, a direção de uma fábrica abriu uma creche para os fil",
+      "statement": "[Questão 143 — ENEM 2023 / matematica] (O número mínimo de salas que deverão ser construídas é) A alternativa correta é a letra B: \"11\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-143-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Em janeiro do ano passado, a direção de uma fábrica abriu uma creche para os fil",
+      "statement": "[Questão 143 — ENEM 2023 / matematica] (O número mínimo de salas que deverão ser construídas é) A alternativa A é a resposta correta para a questão: \"10\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"11\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-144-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "A foto mostra a construção de uma cisterna destinada ao armazenamento de água. U",
+      "statement": "[Questão 144 — ENEM 2023 / matematica] (Qual foi a vazão, em metro cúbico por hora, do curso-d’água que abasteceu a cisterna?) A alternativa correta é a letra C: \"0,9\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-144-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "A foto mostra a construção de uma cisterna destinada ao armazenamento de água. U",
+      "statement": "[Questão 144 — ENEM 2023 / matematica] (Qual foi a vazão, em metro cúbico por hora, do curso-d’água que abasteceu a cisterna?) A alternativa A é a resposta correta para a questão: \"0,3\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"0,9\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-146-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "![](https://enem.dev/2023/questions/146/74e0c851-b2af-410d-9f19-3348dd8f883a.jpg",
+      "statement": "[Questão 146 — ENEM 2023 / matematica] (Considere que os números colocados nos vértices do triângulo estejam em progressão aritmética de razão igual a 2.\nNas condições propostas, quais as possíveis soluções para as somas dos números que formam os lados do triângulo?) A alternativa correta é a letra E: \"Há somente duas soluções possíveis, uma em que as somas em cada lado do triângulo são iguais a 10 e outra em que as somas são iguais a 11.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-146-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "![](https://enem.dev/2023/questions/146/74e0c851-b2af-410d-9f19-3348dd8f883a.jpg",
+      "statement": "[Questão 146 — ENEM 2023 / matematica] (Considere que os números colocados nos vértices do triângulo estejam em progressão aritmética de razão igual a 2.\nNas condições propostas, quais as possíveis soluções para as somas dos números que formam os lados do triângulo?) A alternativa A é a resposta correta para a questão: \"Há somente uma solução possível, e as somas em cada lado do triângulo são iguais a 7.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"Há somente duas soluções possíveis, uma em que as somas em cada lado do triângulo são iguais a 10 e outra em que as somas são iguais a 11.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-147-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": null,
+      "statement": "[Questão 147 — ENEM 2023 / matematica] (Alguns estudos comprovam que os carboidratos fornecem energia ao corpo, preservam as proteínas estruturais dos músculos durante a prática de atividade física e ainda dão força para o cérebro coordenar os movimentos, o que de fato tem impacto positivo no desenvolvimento do praticante. O ideal é consumir 1 grama de carboidrato para cada minuto de caminhada.\nCIRINO, C. Boa pergunta: consumir carboidratos antes dos exercícios melhora o desempenho do atleta? Revista Saúde! É Vital, n. 330, nov. 2010 (adaptado).\nUm casal realizará diariamente 30 minutos de caminhada, ingerindo, antes dessa atividade, a quantidade ideal de carboidratos recomendada. Para ter o consumo ideal apenas por meio do consumo de pão de fôrma integral, o casal planeja garantir o suprimento de pães para um período de 30 dias ininterruptos. Sabe-se que cada pacote desse pão vem com 18 fatias, e que cada uma delas tem 15 gramas de carboidratos.\nA quantidade mínima de pacotes de pão de fôrma necessários para prover o suprimento a esse casal é) A alternativa correta é a letra D: \"7\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-147-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": null,
+      "statement": "[Questão 147 — ENEM 2023 / matematica] (Alguns estudos comprovam que os carboidratos fornecem energia ao corpo, preservam as proteínas estruturais dos músculos durante a prática de atividade física e ainda dão força para o cérebro coordenar os movimentos, o que de fato tem impacto positivo no desenvolvimento do praticante. O ideal é consumir 1 grama de carboidrato para cada minuto de caminhada.\nCIRINO, C. Boa pergunta: consumir carboidratos antes dos exercícios melhora o desempenho do atleta? Revista Saúde! É Vital, n. 330, nov. 2010 (adaptado).\nUm casal realizará diariamente 30 minutos de caminhada, ingerindo, antes dessa atividade, a quantidade ideal de carboidratos recomendada. Para ter o consumo ideal apenas por meio do consumo de pão de fôrma integral, o casal planeja garantir o suprimento de pães para um período de 30 dias ininterruptos. Sabe-se que cada pacote desse pão vem com 18 fatias, e que cada uma delas tem 15 gramas de carboidratos.\nA quantidade mínima de pacotes de pão de fôrma necessários para prover o suprimento a esse casal é) A alternativa A é a resposta correta para a questão: \"1\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"7\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-150-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma",
+      "statement": "[Questão 150 — ENEM 2023 / matematica] (Nessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por) A alternativa correta é a letra A: \"C = 0,9q\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-150-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma",
+      "statement": "[Questão 150 — ENEM 2023 / matematica] (Nessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por) A alternativa B é a resposta correta para a questão: \"C = 0,1q\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"C = 0,9q\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-150-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma",
+      "statement": "[Questão 150 — ENEM 2023 / matematica] (Nessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por) A alternativa correta é a letra A: \"C = 0,9q\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-150-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Dirigir após ingerir bebidas alcoólicas é uma atitude extremamente perigosa, uma",
+      "statement": "[Questão 150 — ENEM 2023 / matematica] (Nessas condições, ao final da primeira hora após a ingestão da quantidade q de álcool, a concentração C dessa substância no sangue é expressa algebricamente por) A alternativa B é a resposta correta para a questão: \"C = 0,1q\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"C = 0,9q\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-151-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um investidor iniciante observou o gráfico que apresenta a evolução dos valores",
+      "statement": "[Questão 151 — ENEM 2023 / matematica] (Em quantos desses instantes a criptomoeda A estava mais valorizada do que a criptomoeda B?) A alternativa correta é a letra B: \"4\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-151-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um investidor iniciante observou o gráfico que apresenta a evolução dos valores",
+      "statement": "[Questão 151 — ENEM 2023 / matematica] (Em quantos desses instantes a criptomoeda A estava mais valorizada do que a criptomoeda B?) A alternativa A é a resposta correta para a questão: \"3\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"4\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-152-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "A exposição a alguns níveis sonoros pode causar lesões auditivas. Por isso, em u",
+      "statement": "[Questão 152 — ENEM 2023 / matematica] (O funcionário que operará a nova máquina deverá adotar a medida preventiva) A alternativa correta é a letra B: \"II.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-152-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "A exposição a alguns níveis sonoros pode causar lesões auditivas. Por isso, em u",
+      "statement": "[Questão 152 — ENEM 2023 / matematica] (O funcionário que operará a nova máquina deverá adotar a medida preventiva) A alternativa A é a resposta correta para a questão: \"I.\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"II.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-155-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Na planta baixa de um clube, a piscina é representada por um quadrado cuja área",
+      "statement": "[Questão 155 — ENEM 2023 / matematica] (Qual é a medida da área, em metro quadrado, ocupada pela calçada?) A alternativa correta é a letra D: \"500\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-155-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Na planta baixa de um clube, a piscina é representada por um quadrado cuja área",
+      "statement": "[Questão 155 — ENEM 2023 / matematica] (Qual é a medida da área, em metro quadrado, ocupada pela calçada?) A alternativa A é a resposta correta para a questão: \"1.000\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"500\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-156-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma pessoa caminha por 30 minutos e utiliza um aplicativo instalado em seu celul",
+      "statement": "[Questão 156 — ENEM 2023 / matematica] (Por quantos minutos, durante essa caminhada, o celular dessa pessoa ficou sem receber sinal de internet?) A alternativa correta é a letra A: \"6\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-156-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma pessoa caminha por 30 minutos e utiliza um aplicativo instalado em seu celul",
+      "statement": "[Questão 156 — ENEM 2023 / matematica] (Por quantos minutos, durante essa caminhada, o celular dessa pessoa ficou sem receber sinal de internet?) A alternativa B é a resposta correta para a questão: \"8\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"6\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-157-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um professor, para promover a aprendizagem dos estudantes em estatística, propôs",
+      "statement": "[Questão 157 — ENEM 2023 / matematica] (Qual é o percentual de estudantes dessa amostra com massa corporal abaixo da média e altura acima da média?) A alternativa correta é a letra B: \"20\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-157-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um professor, para promover a aprendizagem dos estudantes em estatística, propôs",
+      "statement": "[Questão 157 — ENEM 2023 / matematica] (Qual é o percentual de estudantes dessa amostra com massa corporal abaixo da média e altura acima da média?) A alternativa A é a resposta correta para a questão: \"10\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"20\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-158-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um pescador tem um custo fixo diário de R$ 900,00 com combustível, iscas, manute",
+      "statement": "[Questão 158 — ENEM 2023 / matematica] (A quantidade mínima de ajudantes que esse pescador precisa contratar para conseguir o lucro diário pretendido é) A alternativa correta é a letra D: \"4\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-158-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um pescador tem um custo fixo diário de R$ 900,00 com combustível, iscas, manute",
+      "statement": "[Questão 158 — ENEM 2023 / matematica] (A quantidade mínima de ajudantes que esse pescador precisa contratar para conseguir o lucro diário pretendido é) A alternativa A é a resposta correta para a questão: \"1\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"4\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-159-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um agricultor é informado sobre um método de proteção para sua lavoura que consi",
+      "statement": "[Questão 159 — ENEM 2023 / matematica] (Quantos dias após iniciado esse método o agricultor deverá aplicar o produto X?) A alternativa correta é a letra D: \"12\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-159-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um agricultor é informado sobre um método de proteção para sua lavoura que consi",
+      "statement": "[Questão 159 — ENEM 2023 / matematica] (Quantos dias após iniciado esse método o agricultor deverá aplicar o produto X?) A alternativa A é a resposta correta para a questão: \"2\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"12\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-160-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Ao realizar o cadastro em um aplicativo de investimentos, foi solicitado ao usuá",
+      "statement": "[Questão 160 — ENEM 2023 / matematica] (Nessas condições, o tipo de senha que apresenta a menor probabilidade de ser descoberta ao acaso, na primeira tentativa, é o) A alternativa correta é a letra A: \"Tipo I, pois p1 < p2 < p3.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-160-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Ao realizar o cadastro em um aplicativo de investimentos, foi solicitado ao usuá",
+      "statement": "[Questão 160 — ENEM 2023 / matematica] (Nessas condições, o tipo de senha que apresenta a menor probabilidade de ser descoberta ao acaso, na primeira tentativa, é o) A alternativa B é a resposta correta para a questão: \"Tipo I, pois tem menor quantidade de caracteres.\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"Tipo I, pois p1 < p2 < p3.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-161-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma loja vende seus produtos de duas formas: à vista ou financiado em três parce",
+      "statement": "[Questão 161 — ENEM 2023 / matematica] (A taxa mensal de juros compostos praticada nesse financiamento é de) A alternativa correta é a letra D: \"21,5%\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-161-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma loja vende seus produtos de duas formas: à vista ou financiado em três parce",
+      "statement": "[Questão 161 — ENEM 2023 / matematica] (A taxa mensal de juros compostos praticada nesse financiamento é de) A alternativa A é a resposta correta para a questão: \"6,7%\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"21,5%\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-162-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Para concretar a laje de sua residência, uma pessoa contratou uma construtora. T",
+      "statement": "[Questão 162 — ENEM 2023 / matematica] (A expressão que representa o preço y em função do volume x, em metro cúbico, é) A alternativa correta é a letra D: \"Y = 250x + 500\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-162-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Para concretar a laje de sua residência, uma pessoa contratou uma construtora. T",
+      "statement": "[Questão 162 — ENEM 2023 / matematica] (A expressão que representa o preço y em função do volume x, em metro cúbico, é) A alternativa A é a resposta correta para a questão: \"Y = 250x\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Y = 250x + 500\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-164-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O gráfico expõe alguns números da gripe A-H1N1. Entre as categorias que estão em",
+      "statement": "[Questão 164 — ENEM 2023 / matematica] (De acordo com o gráfico, entre as demais categorias, a que está mais exposta ao vírus da gripe A-H1N1 é a categoria de) A alternativa correta é a letra D: \"Adultos entre 20 e 29 anos.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-164-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O gráfico expõe alguns números da gripe A-H1N1. Entre as categorias que estão em",
+      "statement": "[Questão 164 — ENEM 2023 / matematica] (De acordo com o gráfico, entre as demais categorias, a que está mais exposta ao vírus da gripe A-H1N1 é a categoria de) A alternativa A é a resposta correta para a questão: \"Indígenas.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Adultos entre 20 e 29 anos.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-165-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "A figura representa uma escada com três degraus, construída em concreto maciço,",
+      "statement": "[Questão 165 — ENEM 2023 / matematica] (A área a ser revestida em cerâmica, em metro quadrado, mede) A alternativa correta é a letra E: \"1,95.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-165-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "A figura representa uma escada com três degraus, construída em concreto maciço,",
+      "statement": "[Questão 165 — ENEM 2023 / matematica] (A área a ser revestida em cerâmica, em metro quadrado, mede) A alternativa A é a resposta correta para a questão: \"1,20.\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"1,95.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-166-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Uma pessoa pratica quatro atividades físicas — caminhar, correr, andar de bicicl",
+      "statement": "[Questão 166 — ENEM 2023 / matematica] (O dia da semana em que será comemorado o aniversário é) A alternativa correta é a letra C: \"Quarta-feira.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-166-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Uma pessoa pratica quatro atividades físicas — caminhar, correr, andar de bicicl",
+      "statement": "[Questão 166 — ENEM 2023 / matematica] (O dia da semana em que será comemorado o aniversário é) A alternativa A é a resposta correta para a questão: \"Segunda-feira.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Quarta-feira.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-167-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "A cada bimestre, a diretora de uma escola compra uma quantidade de folhas de pap",
+      "statement": "[Questão 167 — ENEM 2023 / matematica] (O desconto necessário no preço final da compra, em porcentagem, pertence ao intervalo) A alternativa correta é a letra A: \"(5,0 ; 5,5).\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-167-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "A cada bimestre, a diretora de uma escola compra uma quantidade de folhas de pap",
+      "statement": "[Questão 167 — ENEM 2023 / matematica] (O desconto necessário no preço final da compra, em porcentagem, pertence ao intervalo) A alternativa B é a resposta correta para a questão: \"(8,0 ; 8,5).\".",
+      "justification": "Errado. A alternativa correta é a letra A: \"(5,0 ; 5,5).\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-170-d",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Analisando as vendas de uma empresa, o gerente concluiu que o montante diário ar",
+      "statement": "[Questão 170 — ENEM 2023 / matematica] (No caso analisado, qual seria a classificação do desempenho da empresa?) A alternativa correta é a letra D: \"Ruim.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-170-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Analisando as vendas de uma empresa, o gerente concluiu que o montante diário ar",
+      "statement": "[Questão 170 — ENEM 2023 / matematica] (No caso analisado, qual seria a classificação do desempenho da empresa?) A alternativa A é a resposta correta para a questão: \"Ótimo.\".",
+      "justification": "Errado. A alternativa correta é a letra D: \"Ruim.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-171-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O calendário maia apresenta duas contagens simultâneas de anos, o chamado ano Tz",
+      "statement": "[Questão 171 — ENEM 2023 / matematica] (De acordo com as informações fornecidas, durante quantos anos Tzolkim aquela comunidade maia foi governada por tal família?) A alternativa correta é a letra C: \"1 460\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-171-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O calendário maia apresenta duas contagens simultâneas de anos, o chamado ano Tz",
+      "statement": "[Questão 171 — ENEM 2023 / matematica] (De acordo com as informações fornecidas, durante quantos anos Tzolkim aquela comunidade maia foi governada por tal família?) A alternativa A é a resposta correta para a questão: \"741\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"1 460\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-172-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Sejam _a_, _b_ e _c_ as medidas dos lados de um triângulo retângulo, tendo a com",
+      "statement": "[Questão 172 — ENEM 2023 / matematica] (A área da pizza do professor de matemática é maior do que a soma das áreas das outras duas pizzas, pois) A alternativa correta é a letra C: \"90° < a < 180°\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-172-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Sejam _a_, _b_ e _c_ as medidas dos lados de um triângulo retângulo, tendo a com",
+      "statement": "[Questão 172 — ENEM 2023 / matematica] (A área da pizza do professor de matemática é maior do que a soma das áreas das outras duas pizzas, pois) A alternativa A é a resposta correta para a questão: \"0° < a < 90°\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"90° < a < 180°\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-175-b",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "O metrô de um município oferece dois tipos de tíquetes com colorações diferentes",
+      "statement": "[Questão 175 — ENEM 2023 / matematica] (Qual o preço, em real, de uma cartela de tíquetes vermelhos?) A alternativa correta é a letra B: \"6,30\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-175-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "O metrô de um município oferece dois tipos de tíquetes com colorações diferentes",
+      "statement": "[Questão 175 — ENEM 2023 / matematica] (Qual o preço, em real, de uma cartela de tíquetes vermelhos?) A alternativa A é a resposta correta para a questão: \"4,68\".",
+      "justification": "Errado. A alternativa correta é a letra B: \"6,30\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-176-e",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Os números figurados pentagonais provavelmente foram introduzidos pelos pitagóri",
+      "statement": "[Questão 176 — ENEM 2023 / matematica] (O oitavo número pentagonal é) A alternativa correta é a letra E: \"92\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-176-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Os números figurados pentagonais provavelmente foram introduzidos pelos pitagóri",
+      "statement": "[Questão 176 — ENEM 2023 / matematica] (O oitavo número pentagonal é) A alternativa A é a resposta correta para a questão: \"59\".",
+      "justification": "Errado. A alternativa correta é a letra E: \"92\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-179-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "As características culturais variam de povo para povo. Há notícias de um povo qu",
+      "statement": "[Questão 179 — ENEM 2023 / matematica] (Segundo o padrão de contagem indicado na figura, as representações dos numerais cinco e sete, nessa cultura, devem ser, respectivamente,) A alternativa correta é a letra C: \"Okosa okosa urapum e okosa okosa okosa urapum.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-179-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "As características culturais variam de povo para povo. Há notícias de um povo qu",
+      "statement": "[Questão 179 — ENEM 2023 / matematica] (Segundo o padrão de contagem indicado na figura, as representações dos numerais cinco e sete, nessa cultura, devem ser, respectivamente,) A alternativa A é a resposta correta para a questão: \"Okosa urapum urapum urapum e okosa okosa urapum urapum urapum.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Okosa okosa urapum e okosa okosa okosa urapum.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-180-c",
+      "bloco": "Raciocínio Analítico",
+      "key": "C",
+      "subtopic": "Um tipo de semente necessita de bastante água nos dois primeiros meses após o pl",
+      "statement": "[Questão 180 — ENEM 2023 / matematica] (No início de qual desses meses o produtor deverá plantar esse tipo de semente?) A alternativa correta é a letra C: \"Dezembro.\".",
+      "justification": null,
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "id": "enem-2023-180-a",
+      "bloco": "Raciocínio Analítico",
+      "key": "E",
+      "subtopic": "Um tipo de semente necessita de bastante água nos dois primeiros meses após o pl",
+      "statement": "[Questão 180 — ENEM 2023 / matematica] (No início de qual desses meses o produtor deverá plantar esse tipo de semente?) A alternativa A é a resposta correta para a questão: \"Outubro.\".",
+      "justification": "Errado. A alternativa correta é a letra C: \"Dezembro.\"",
+      "source": {
+        "banca": "INEP/ENEM",
+        "concurso": "ENEM_2023",
+        "ano": 2023,
+        "cargo": null,
+        "caderno": "matematica"
+      }
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-1",
+      "subtopic": "conceito e formas de controle",
+      "key": "C",
+      "statement": "Quanto ao momento de exercício, o controle da Administração Pública pode ser prévio (a priori), concomitante ou subsequente (a posteriori).",
+      "justification": "Classificação clássica do controle quanto ao momento; as três modalidades coexistem no ordenamento.",
+      "source": "Doutrina de Direito Administrativo (classificação do controle)"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-2",
+      "subtopic": "controle externo da União",
+      "key": "C",
+      "statement": "O controle externo da União é exercido pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União.",
+      "justification": "Correto. É a literalidade do art. 71, caput, da CF/88.",
+      "source": "CF/88, art. 71, caput"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-3",
+      "subtopic": "controle interno",
+      "key": "E",
+      "statement": "O sistema de controle interno é mantido exclusivamente pelo Poder Executivo, não havendo dever de controle interno nos Poderes Legislativo e Judiciário.",
+      "justification": "Falso. O art. 74 da CF/88 impõe a manutenção de sistema de controle interno de forma integrada aos três Poderes.",
+      "source": "CF/88, art. 74, caput"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-4",
+      "subtopic": "natureza do TCU",
+      "key": "E",
+      "statement": "O Tribunal de Contas da União integra a estrutura do Poder Legislativo, ao qual é hierarquicamente subordinado.",
+      "justification": "Falso. O TCU é órgão constitucional autônomo; auxilia o Congresso Nacional no controle externo, mas não lhe é hierarquicamente subordinado.",
+      "source": "CF/88, art. 71; jurisprudência STF (ADI 4190)"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-5",
+      "subtopic": "contas do Presidente da República",
+      "key": "E",
+      "statement": "Compete ao Tribunal de Contas da União julgar, anualmente, as contas prestadas pelo Presidente da República.",
+      "justification": "Falso. O TCU APRECIA as contas do Presidente mediante parecer prévio (art. 71, I); o JULGAMENTO cabe ao Congresso Nacional (art. 49, IX).",
+      "source": "CF/88, art. 71, I, e art. 49, IX"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-6",
+      "subtopic": "contas dos administradores",
+      "key": "C",
+      "statement": "Compete ao TCU julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos da administração direta e indireta.",
+      "justification": "Correto. É a competência de julgamento de contas do art. 71, II, da CF/88 (distinta da mera apreciação das contas do Presidente).",
+      "source": "CF/88, art. 71, II"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-7",
+      "subtopic": "sustação de atos e contratos",
+      "key": "E",
+      "statement": "Constatada ilegalidade, o TCU pode sustar diretamente a execução do contrato administrativo impugnado.",
+      "justification": "Falso. A sustação do CONTRATO é ato do Congresso Nacional (art. 71, §1º). O TCU susta diretamente o ATO; quanto ao contrato, só age se Congresso e Executivo se omitirem em 90 dias (art. 71, §2º).",
+      "source": "CF/88, art. 71, §§1º e 2º"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-8",
+      "subtopic": "contraditório no TCU (SV 3)",
+      "key": "C",
+      "statement": "Nos processos do TCU asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, excetuada a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão.",
+      "justification": "Correto. É o enunciado da Súmula Vinculante 3 do STF.",
+      "source": "STF, Súmula Vinculante 3"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-9",
+      "subtopic": "controle parlamentar",
+      "key": "C",
+      "statement": "É da competência exclusiva do Congresso Nacional sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa.",
+      "justification": "Correto. Hipótese de controle político-parlamentar do art. 49, V, da CF/88.",
+      "source": "CF/88, art. 49, V"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-10",
+      "subtopic": "controle administrativo (autotutela)",
+      "key": "C",
+      "statement": "Pela autotutela, a Administração pode anular seus próprios atos quando eivados de vícios que os tornem ilegais e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos.",
+      "justification": "Correto. Consolida o enunciado da Súmula 473 do STF.",
+      "source": "STF, Súmula 473"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-11",
+      "subtopic": "controle jurisdicional",
+      "key": "E",
+      "statement": "No sistema de jurisdição una, o Poder Judiciário pode revisar o mérito do ato administrativo discricionário, substituindo o juízo de conveniência e oportunidade do administrador pelo seu próprio.",
+      "justification": "Falso. O controle jurisdicional alcança a legalidade e a legitimidade do ato; não substitui o mérito (conveniência e oportunidade) da decisão discricionária.",
+      "source": "CF/88, art. 5º, XXXV; doutrina sobre mérito administrativo"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-12",
+      "subtopic": "improbidade — espécies (Lei 8.429/92)",
+      "key": "C",
+      "statement": "A Lei de Improbidade Administrativa tipifica atos que importam enriquecimento ilícito, que causam prejuízo ao erário e que atentam contra os princípios da Administração Pública.",
+      "justification": "Correto. São as três espécies dos arts. 9º, 10 e 11 da Lei 8.429/92.",
+      "source": "Lei 8.429/92, arts. 9º, 10 e 11"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-13",
+      "subtopic": "improbidade — elemento subjetivo",
+      "key": "C",
+      "statement": "Após a Lei nº 14.230/2021, a configuração de ato de improbidade administrativa exige dolo, não bastando a conduta meramente culposa.",
+      "justification": "Correto. A reforma de 2021 passou a exigir dolo, afastando a modalidade culposa de dano ao erário antes admitida.",
+      "source": "Lei 8.429/92, art. 1º, §§1º a 3º (red. Lei 14.230/21)"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-14",
+      "subtopic": "abrangência da fiscalização",
+      "key": "C",
+      "statement": "A fiscalização exercida pelo controle externo abrange os aspectos contábil, financeiro, orçamentário, operacional e patrimonial, quanto à legalidade, legitimidade e economicidade.",
+      "justification": "Correto. É o alcance da fiscalização previsto no art. 70, caput, da CF/88.",
+      "source": "CF/88, art. 70, caput"
+    },
+    {
+      "bloco": "Controle Externo",
+      "id": "ce-15",
+      "subtopic": "simetria TCU / TCEs / TCDF",
+      "key": "E",
+      "statement": "As normas constitucionais relativas ao TCU não se aplicam aos Tribunais de Contas dos Estados, que se organizam segundo regramento integralmente próprio de cada ente federativo.",
+      "justification": "Falso. O art. 75 da CF/88 determina que as normas sobre o TCU se aplicam, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos Estados e do DF.",
+      "source": "CF/88, art. 75"
     }
   ],
   "state": [
