@@ -10,6 +10,7 @@ Regra de semeadura (ver README.md, rastreável ao docs/estado-dominio.md):
 NÃO faz parte do runtime do app — é ferramenta de build. Idempotente: rode sempre que
 atoms.json/items.json mudarem.  Uso:  python build_seed.py
 """
+import argparse
 import json
 import os
 
@@ -36,10 +37,12 @@ OVERRIDES = {
 }
 
 
-def build_state(atoms):
+def build_state(atoms, neutral=False):
+    # neutral=True: semente zerada (visitante começa do zero) — usada na versão
+    # pública/demo, para não expor os níveis do diagnóstico pessoal (E-01/E-02).
     state = []
     for a in atoms:
-        nivel = OVERRIDES.get(a["id"], NIVEL_POR_TIER[a["tier"]])
+        nivel = 0 if neutral else OVERRIDES.get(a["id"], NIVEL_POR_TIER[a["tier"]])
         state.append({
             "atomId": a["id"],
             "nivel": nivel,
@@ -53,9 +56,14 @@ def build_state(atoms):
 
 
 def main():
+    ap = argparse.ArgumentParser(description="Gera state.json + seed.js do app.")
+    ap.add_argument("--neutral", action="store_true",
+                    help="semente zerada (nível 0) p/ a versão pública/demo; sem --neutral usa o diagnóstico")
+    args = ap.parse_args()
+
     atoms = load("atoms.json")
     items = load("items.json")
-    state = build_state(atoms)
+    state = build_state(atoms, neutral=args.neutral)
 
     dump("state.json", state)
     dump(
@@ -81,7 +89,7 @@ def main():
     orfaos = blocos_items - set(blocos_atoms)
     assert not orfaos, f"Itens com bloco sem átomo correspondente: {orfaos}"
 
-    print(f"OK  atoms={len(atoms)}  items={len(items)}  state={len(state)}")
+    print(f"OK{' [NEUTRAL]' if args.neutral else ''}  atoms={len(atoms)}  items={len(items)}  state={len(state)}")
     print(f"blocos ({len(blocos_atoms)}):")
     for b in blocos_atoms:
         n_at = sum(1 for a in atoms if a["bloco"] == b)
